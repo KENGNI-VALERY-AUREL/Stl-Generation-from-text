@@ -1,0 +1,20 @@
+seed: 42
+
+model:
+  name: Qwen/Qwen2.5-Coder-1.5B-Instruct
+
+generation:             # frozen: identical for the original and fine-tuned model
+  do_sample: false      # greedy decoding for reproducibility (one attempt per prompt)
+  max_new_tokens: 512
+
+executor:
+  timeout_s: 30         # time limit for running generated code
+
+checker:
+  tol_mm: 0.1           # tolerance for dimensions and coordinates
+
+benchmark:
+  path: benchmark/plates_50.json
+  n_prompts: 50
+
+results_dir: results

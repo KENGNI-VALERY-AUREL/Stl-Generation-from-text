@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Heavy files (do not push)
+data/
+checkpoints/
+adapters/
+*.safetensors
+*.bin
+*.pt
+
+# Generated outputs
+outputs/
+*.stl
+
+# Misc
+.env
+.DS_Store
+.vscode/
+.ipynb_checkpoints/
