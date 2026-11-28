@@ -17,4 +17,9 @@ benchmark:
   path: benchmark/plates_50.json
   n_prompts: 50
 
+data:
+  dataset: gudo7208/CAD-Coder   # training and validation source (Hugging Face)
+  cache_dir: data               # local cache, ignored by Git
+  pipeline_check_samples: 8177  # size of the high-quality file used to test the pipeline
+  
 results_dir: results
