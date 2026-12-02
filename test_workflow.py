@@ -32,6 +32,8 @@ PRACTICE = [
 cfg = load_config()
 set_seed(cfg["seed"])
 device = get_device()
+print("Device:", device)
+assert device == "cuda", "Switch the Colab runtime to a T4 GPU (generation is far too slow on CPU)"
 model, tokenizer = load_model(cfg["model"]["name"], device)
 os.makedirs("outputs/practice", exist_ok=True)
 

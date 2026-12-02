@@ -2,12 +2,18 @@ import re
 
 # Proposal, to be confirmed in task C2: appended to every benchmark description so that
 # the checker's conventions are stated identically for both models.
-CONVENTION = (
+# Proposal, to be confirmed in task C2: stated identically for both models
+ORIENTATION = (
     "Use millimeters. The plate is centered at the origin, with its length along the X "
     "axis, its width along the Y axis and its thickness along the Z axis. "
-    "Hole centers are given relative to the center of the plate. "
     "Assign the final shape to a variable named r."
 )
+HOLES = "Hole centers are given relative to the center of the plate."
+
+
+def add_convention(description: str, has_holes: bool) -> str:
+    """Append the conventions; the hole sentence only when the plate has holes."""
+    return f"{description} {ORIENTATION}" + (f" {HOLES}" if has_holes else "")
 
 # Matches a fenced code block with any language tag; also accepts one cut off by the token limit
 FENCE = re.compile(r"```[\w+-]*[ \t]*\n(.*?)(?:```|\Z)", re.DOTALL)
