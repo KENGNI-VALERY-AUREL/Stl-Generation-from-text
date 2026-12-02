@@ -8,7 +8,7 @@ import torch
 from src.checker import check_spec
 from src.executor import run_code
 from src.model import generate_one, load_model
-from src.prompt import CONVENTION, build_messages, extract_code
+from src.prompt import add_convention, build_messages, extract_code
 from src.utils import get_device, load_config, set_seed
 
 # Practice examples (NOT the final benchmark): (description, specification)
@@ -38,7 +38,7 @@ model, tokenizer = load_model(cfg["model"]["name"], device)
 os.makedirs("outputs/practice", exist_ok=True)
 
 for i, (description, spec) in enumerate(PRACTICE):
-    messages = build_messages(f"{description} {CONVENTION}", cfg["prompt"]["prefix"])
+    messages = build_messages(add_convention(description, bool(spec["holes"])), cfg["prompt"]["prefix"])
     gen = generate_one(model, tokenizer, messages, cfg["generation"], device)
     with open(f"outputs/practice/p{i}_raw.txt", "w") as f:
         f.write(gen["text"])
