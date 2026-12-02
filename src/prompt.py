@@ -1,4 +1,6 @@
 import re
+import hashlib
+
 
 # Proposal, to be confirmed in task C2: appended to every benchmark description so that
 # the checker's conventions are stated identically for both models.
@@ -32,3 +34,8 @@ def extract_code(text: str) -> str:
         if "cadquery" in block:
             return block.strip()
     return blocks[0].strip()
+
+
+def prompt_fingerprint(prefix: str) -> str:
+    """Short hash of every frozen prompt string, stored with the results."""
+    return hashlib.sha256((prefix + ORIENTATION + HOLES).encode()).hexdigest()[:12]
