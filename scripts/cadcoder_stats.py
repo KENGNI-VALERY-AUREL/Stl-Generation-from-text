@@ -56,6 +56,12 @@ with ThreadPoolExecutor(max_workers=4) as pool:
 stages = Counter(r["stage"] for r in results)
 print(f"\nExecution of {args.n} target programs: {dict(stages)}")
 print(f"Success rate: {stages['success'] / args.n:.1%}")
+# Show the first failure message of each stage, to diagnose problems
+shown = set()
+for r in results:
+    if not r["ok"] and r["stage"] not in shown:
+        shown.add(r["stage"])
+        print(f"  first '{r['stage']}' message: {r['message'][:300]}")
 
 # 3) Scale and orientation of the successful solids
 boxes = [r["bbox"] for r in results if r["ok"]]
