@@ -9,9 +9,8 @@ CONVENTION = (
     "Assign the final shape to a variable named r."
 )
 
-# Matches a fenced code block; also accepts one cut off by the token limit
-FENCE = re.compile(r"```(?:python|py)?[ \t]*\n(.*?)(?:```|\Z)", re.DOTALL)
-
+# Matches a fenced code block with any language tag; also accepts one cut off by the token limit
+FENCE = re.compile(r"```[\w+-]*[ \t]*\n(.*?)(?:```|\Z)", re.DOTALL)
 
 def build_messages(description: str, prefix: str) -> list:
     """Chat messages for one description (no system message, as in CAD-Coder)."""
