@@ -4,8 +4,12 @@ model:
   name: Qwen/Qwen2.5-Coder-1.5B-Instruct
 
 generation:             # frozen: identical for the original and fine-tuned model
-  do_sample: false      # greedy decoding for reproducibility (one attempt per prompt)
+  do_sample: false      # greedy decoding, one attempt per prompt
   max_new_tokens: 512
+  repetition_penalty: 1.0   # explicit: Qwen's own default (1.1) would otherwise apply
+
+prompt:
+  prefix: "Please based on the following description, create a CAD-Query Code to generate a model:"
 
 executor:
   timeout_s: 30         # time limit for running generated code

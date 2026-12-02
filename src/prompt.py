@@ -1,0 +1,29 @@
+import re
+
+# Proposal, to be confirmed in task C2: appended to every benchmark description so that
+# the checker's conventions are stated identically for both models.
+CONVENTION = (
+    "Use millimeters. The plate is centered at the origin, with its length along the X "
+    "axis, its width along the Y axis and its thickness along the Z axis. "
+    "Hole centers are given relative to the center of the plate. "
+    "Assign the final shape to a variable named r."
+)
+
+# Matches a fenced code block; also accepts one cut off by the token limit
+FENCE = re.compile(r"```(?:python|py)?[ \t]*\n(.*?)(?:```|\Z)", re.DOTALL)
+
+
+def build_messages(description: str, prefix: str) -> list:
+    """Chat messages for one description (no system message, as in CAD-Coder)."""
+    return [{"role": "user", "content": f"{prefix}\n{description}"}]
+
+
+def extract_code(text: str) -> str:
+    """Return the Python code of a model answer (fenced block if any, else raw text)."""
+    blocks = FENCE.findall(text)
+    if not blocks:
+        return text.strip()
+    for block in blocks:
+        if "cadquery" in block:
+            return block.strip()
+    return blocks[0].strip()
