@@ -1,0 +1,68 @@
+{
+  "files": {
+    "cad_data_train_all.json": {
+      "rows": 156954,
+      "unique_pairs": 156954,
+      "pairs_in_train_split": 156954,
+      "starts_with_import_cadquery": 0.9805293270639805,
+      "contains_code_fence": 0.0,
+      "median_chars": 614.0
+    },
+    "cad_data_train_cot.json": {
+      "rows": 1503,
+      "unique_pairs": 1503,
+      "pairs_in_train_split": 1503,
+      "starts_with_import_cadquery": 0.0,
+      "contains_code_fence": 1.0,
+      "median_chars": 1381
+    },
+    "cad_data_train_high.json": {
+      "rows": 8177,
+      "unique_pairs": 8177,
+      "pairs_in_train_split": 8177,
+      "starts_with_import_cadquery": 0.9904610492845787,
+      "contains_code_fence": 0.0,
+      "median_chars": 529
+    },
+    "cad_data_train_middle.json": {
+      "rows": 66534,
+      "unique_pairs": 66534,
+      "pairs_in_train_split": 66534,
+      "starts_with_import_cadquery": 0.985886914960772,
+      "contains_code_fence": 0.0,
+      "median_chars": 521.0
+    },
+    "cad_data_validation.json": {
+      "rows": 8817,
+      "unique_pairs": 8817,
+      "pairs_in_train_split": 0,
+      "starts_with_import_cadquery": 0.9808324827038676,
+      "contains_code_fence": 0.0,
+      "median_chars": 613
+    },
+    "cad_data_test_cot.json": {
+      "rows": 8046,
+      "unique_pairs": 8046,
+      "pairs_in_train_split": 0,
+      "starts_with_import_cadquery": 0.968928660203828,
+      "contains_code_fence": 0.0,
+      "median_chars": 611.5
+    }
+  },
+  "train": {
+    "rows_in_split": 233168,
+    "removed": {
+      "duplicate_pair": 74711
+    },
+    "rows_after_cleaning": 158457,
+    "unique_model_paths": 156954,
+    "model_paths_with_several_rows": 1503,
+    "max_rows_per_model_path": 2,
+    "rows_final": 158457
+  },
+  "leakage_vs_benchmark": {
+    "benchmark_prompts": 50,
+    "numeric_5grams_checked": 999,
+    "training_rows_flagged_and_removed": 0
+  }
+}
