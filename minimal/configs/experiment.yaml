@@ -1,0 +1,55 @@
+project:
+  name: text-to-cad-plates
+  seed: 42
+
+model:
+  base_id: Qwen/Qwen2.5-Coder-1.5B-Instruct
+  adaptation: LoRA
+
+data:
+  dataset_id: gudo7208/CAD-Coder
+  pipeline_check_file: cad_data_train_high.json
+  main_training_data: all_usable_training_split
+  validation_file: cad_data_validation.json
+  benchmark_file: benchmark/plates_50.json
+  benchmark_prompts: 50
+
+prompt:
+  format: "Qwen chat template"
+  system_message: |
+    Generate executable Python code using CadQuery for the described 3D part.
+    Return only code: no Markdown fences, explanations, calculations, display calls, or file exports.
+    Use millimeters and begin with import cadquery as cq.
+    Store the finished CadQuery object in a variable named r.
+    For through-holes, use cylindrical holes that pass through the part.
+    For rectangular plates, the plate center is (0, 0) in the XY plane.
+
+    Example description: A 60 x 30 x 5 mm plate with two 6 mm through-holes at (-15, 0) and (15, 0), measured from the plate center.
+    Example code:
+    import cadquery as cq
+    r = (
+        cq.Workplane("XY")
+        .box(60, 30, 5)
+        .faces(">Z")
+        .workplane()
+        .pushPoints([(-15, 0), (15, 0)])
+        .hole(6)
+    )
+
+    For the requested part, output only executable Python code.
+
+generation:
+  do_sample: false
+  max_new_tokens: 512
+  attempts_per_prompt: 1
+
+evaluation:
+  tolerance_mm: 0.1
+  metrics:
+    - valid_stl_rate
+    - exact_specification_rate
+    - generation_time
+    - peak_gpu_memory
+
+efficiency:
+  planned_optimization: 4-bit quantization
