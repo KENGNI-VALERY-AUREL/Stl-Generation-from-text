@@ -12,6 +12,7 @@ Usage (from the repository root, on a GPU runtime):
     python run_eval.py --name baseline_original
     python run_eval.py --name lora_v1 --adapter adapters/lora_v1
     python run_eval.py --name quick_test --limit 5
+    python run_eval.py --name baseline_example --example   # original model, prompt with an example
 """
 import argparse
 import hashlib
@@ -27,7 +28,8 @@ from src.checker import check_spec
 from src.executor import run_code
 from src.metrics import PROPS, summarize
 from src.model import generate_one, load_model
-from src.prompt import add_convention, build_messages, extract_code, prompt_fingerprint
+from src.prompt import (add_convention, build_messages, build_messages_with_example,
+                        extract_code, prompt_fingerprint)
 from src.utils import get_device, load_config, set_seed
 
 BENCH = "benchmark/plates_50.json"
@@ -38,6 +40,8 @@ parser.add_argument("--name", default="baseline_original", help="run name (outpu
 parser.add_argument("--adapter", default=None, help="path of a LoRA adapter (default: none)")
 parser.add_argument("--limit", type=int, default=None, help="use only the first N prompts")
 parser.add_argument("--workers", type=int, default=4, help="parallel code executions")
+parser.add_argument("--example", action="store_true",
+                    help="put one example of valid CadQuery code in the prompt (configuration B)")
 parser.add_argument("--allow-cpu", action="store_true", help="run without a GPU (very slow)")
 args = parser.parse_args()
 
@@ -65,6 +69,7 @@ if args.limit:
     records = records[:args.limit]
 
 prefix = cfg["prompt"]["prefix"]
+build = build_messages_with_example if args.example else build_messages
 model, tokenizer = load_model(cfg["model"]["name"], device, args.adapter)
 
 # Warm-up on a prompt that is not in the benchmark, so GPU initialization is not timed
@@ -76,7 +81,7 @@ if device == "cuda":
 # Phase 1: generation, one prompt at a time (clean timings, nothing else running)
 rows = []
 for i, rec in enumerate(records, 1):
-    messages = build_messages(add_convention(rec["prompt"], bool(rec["spec"]["holes"])), prefix)
+    messages = build(add_convention(rec["prompt"], bool(rec["spec"]["holes"])), prefix)
     gen = generate_one(model, tokenizer, messages, cfg["generation"], device)
     rows.append({"id": rec["id"], "category": rec["category"], "raw": gen["text"],
                  "gen_time_s": gen["gen_time_s"], "n_new_tokens": gen["n_new_tokens"]})
@@ -122,7 +127,8 @@ summary["meta"] = {
     "device": torch.cuda.get_device_name(0) if device == "cuda" else "cpu",
     "dtype": "float16" if device == "cuda" else "float32",
     "generation": cfg["generation"],
-    "prompt_fingerprint": prompt_fingerprint(prefix),
+    "prompt_variant": "with_example" if args.example else "standard",
+    "prompt_fingerprint": prompt_fingerprint(prefix, with_example=args.example),
     "benchmark_sha256": bench_hash,
     "git_commit": commit,
     # Two runs with identical settings must give the same hash (greedy decoding)
