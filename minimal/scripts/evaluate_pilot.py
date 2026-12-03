@@ -9,7 +9,9 @@ from pathlib import Path
 
 
 MINIMAL_DIR = Path(__file__).resolve().parents[1]
-INPUT_PATH = MINIMAL_DIR / "results" / "pilot_base_v3.jsonl"
+INPUT_PATH = MINIMAL_DIR / "results" / "pilot_base_v6.jsonl"
+PROMPTS_PATH = MINIMAL_DIR / "data" / "dev_prompts.json"
+TOLERANCE_MM = 0.1
 RESULTS_DIR = MINIMAL_DIR / "results"
 STL_DIR = RESULTS_DIR / "pilot_cad"
 OUTPUT_PATH = RESULTS_DIR / "pilot_cad_results.jsonl"
@@ -133,7 +135,26 @@ def run_worker(code_path, stl_path):
         cq.exporters.export(shape, str(stl_path))
 
         bounds = solid.BoundingBox()
+        # Find circular edges on the top face. These represent the plate holes.
+        top_z = bounds.zmax
+        top_faces = [
+            face for face in solid.Faces()
+            if face.geomType() == "PLANE"
+            and abs(face.Center().z - top_z) < 0.01
+        ]
+
+        hole_features = []
+        for face in top_faces:
+            for edge in face.Edges():
+                if edge.geomType() == "CIRCLE":
+                    center = edge.Center()
+                    hole_features.append({
+                        "x": round(center.x, 3),
+                        "y": round(center.y, 3),
+                        "diameter": round(2 * edge.radius(), 3),
+                    })
         result = {
+            "hole_features": hole_features,
             "stage": "success",
             "valid_stl": Path(stl_path).is_file() and Path(stl_path).stat().st_size > 0,
             "solid_count": len(solids),
@@ -162,7 +183,51 @@ def run_worker(code_path, stl_path):
     print(json.dumps(result))
     return 0 if result["stage"] == "success" else 1
 
+def compare_spec(result, spec):
+    expected = spec["dimensions_mm"]
+    actual = result.get("dimensions_mm", [])
 
+    dimension_checks = {
+        axis: (
+            len(actual) == 3
+            and abs(actual[index] - expected[axis]) <= TOLERANCE_MM
+        )
+        for index, axis in enumerate(("x", "y", "z"))
+    }
+
+    expected_holes = spec["holes"]
+    remaining_holes = list(result.get("hole_features", []))
+    matched_holes = True
+
+    for expected_hole in expected_holes:
+        match_index = next(
+            (
+                index for index, actual_hole in enumerate(remaining_holes)
+                if all(
+                    abs(actual_hole[key] - expected_hole[key]) <= TOLERANCE_MM
+                    for key in ("x", "y", "diameter")
+                )
+            ),
+            None,
+        )
+
+        if match_index is None:
+            matched_holes = False
+            break
+
+        remaining_holes.pop(match_index)
+
+    hole_checks = {
+        "count": len(result.get("hole_features", [])) == len(expected_holes),
+        "positions_and_diameters": matched_holes and not remaining_holes,
+    }
+
+    checks = {
+        "dimensions": dimension_checks,
+        "holes": hole_checks,
+    }
+    exact = all(dimension_checks.values()) and all(hole_checks.values())
+    return checks, exact
 def run_pilot():
     if not INPUT_PATH.is_file():
         raise FileNotFoundError(f"Pilot output not found: {INPUT_PATH}")
@@ -175,6 +240,8 @@ def run_pilot():
         for line in INPUT_PATH.read_text(encoding="utf-8").splitlines()
         if line.strip()
     ]
+    prompt_records = json.loads(PROMPTS_PATH.read_text(encoding="utf-8"))
+    specs_by_id = {item["id"]: item["spec"] for item in prompt_records}
 
     results = []
     with tempfile.TemporaryDirectory(prefix="cad_pilot_") as temporary_folder:
@@ -221,7 +288,13 @@ def run_pilot():
                     "valid_stl": False,
                     "message": f"Worker exceeded {WORKER_TIMEOUT_SECONDS} seconds.",
                 }
-
+            if result.get("stage") == "success":
+                checks, exact = compare_spec(result, specs_by_id[case_id])
+                result["checks"] = checks
+                result["exact_spec"] = exact
+            else:
+                result["checks"] = {}
+                result["exact_spec"] = False
             result.update({
                 "id": case_id,
                 "generation_time_seconds": record.get("generation_time_seconds"),
@@ -237,6 +310,8 @@ def run_pilot():
 
     passed = sum(result["stage"] == "success" for result in results)
     print(f"\nPilot results: {passed}/{len(results)} exported successfully.")
+    exact_count = sum(result.get("exact_spec", False) for result in results)
+    print(f"Exact specifications: {exact_count}/{len(results)}")
     print(f"Details saved to: {OUTPUT_PATH}")
 
 

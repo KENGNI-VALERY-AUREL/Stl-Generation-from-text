@@ -23,7 +23,17 @@ prompt:
     Store the finished CadQuery object in a variable named r.
     For through-holes, use cylindrical holes that pass through the part.
     For rectangular plates, the plate center is (0, 0) in the XY plane.
-
+    For a single centered hole, use `.faces(">Z").workplane().hole(diameter)` directly; do not call `.center()`.
+    Example description: A 84 x 40 x 5 mm plate with one 8 mm centered through-hole.
+    Example code:
+    import cadquery as cq
+    r = (
+        cq.Workplane("XY")
+        .box(84, 40, 5)
+        .faces(">Z")
+        .workplane()
+        .hole(8)
+    )
     Example description: A 60 x 30 x 5 mm plate with two 6 mm through-holes at (-15, 0) and (15, 0), measured from the plate center.
     Example code:
     import cadquery as cq
@@ -37,6 +47,7 @@ prompt:
     )
 
     For the requested part, output only executable Python code.
+    The code must end immediately after assigning the final CadQuery object to r; do not add show(r), display calls, or any other statements.
 
 generation:
   do_sample: false

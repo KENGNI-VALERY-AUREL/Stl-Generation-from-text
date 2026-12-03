@@ -28,7 +28,7 @@ model = AutoModelForCausalLM.from_pretrained(
 model.to(device)
 model.eval()
 
-output_path = MINIMAL_DIR / "results" / "pilot_base_v3.jsonl"
+output_path = MINIMAL_DIR / "results" / "pilot_base_v6.jsonl"
 output_path.parent.mkdir(parents=True, exist_ok=True)
 
 with open(output_path, "w", encoding="utf-8") as output_file:
