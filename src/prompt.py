@@ -12,6 +12,29 @@ ORIENTATION = (
 )
 HOLES = "Hole centers are given relative to the center of the plate."
 
+EXAMPLE_INTRO = (
+    "Example of valid CadQuery code (a 60 x 30 x 5 mm plate with two 6 mm through-holes "
+    "at (-15, 0) and (15, 0) relative to the center of the plate):"
+)
+EXAMPLE_CODE = (
+    "import cadquery as cq\n\n"
+    "r = (\n"
+    '    cq.Workplane("XY")\n'
+    "    .box(60, 30, 5)\n"
+    '    .faces(">Z")\n'
+    "    .workplane()\n"
+    "    .pushPoints([(-15, 0), (15, 0)])\n"
+    "    .hole(6)\n"
+    ")\n"
+)
+
+
+def build_messages_with_example(description: str, prefix: str) -> list:
+    """Same prompt as build_messages, followed by one example of valid CadQuery code."""
+    content = f"{prefix}\n{description}\n\n{EXAMPLE_INTRO}\n```python\n{EXAMPLE_CODE}```"
+    return [{"role": "user", "content": content}]
+
+
 
 def add_convention(description: str, has_holes: bool) -> str:
     """Append the conventions; the hole sentence only when the plate has holes."""
@@ -36,6 +59,7 @@ def extract_code(text: str) -> str:
     return blocks[0].strip()
 
 
-def prompt_fingerprint(prefix: str) -> str:
+def prompt_fingerprint(prefix: str, with_example: bool = False) -> str:
     """Short hash of every frozen prompt string, stored with the results."""
-    return hashlib.sha256((prefix + ORIENTATION + HOLES).encode()).hexdigest()[:12]
+    text = prefix + ORIENTATION + HOLES + (EXAMPLE_INTRO + EXAMPLE_CODE if with_example else "")
+    return hashlib.sha256(text.encode()).hexdigest()[:12]
