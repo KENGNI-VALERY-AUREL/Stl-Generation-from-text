@@ -50,6 +50,18 @@ def sha256_bytes(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
 
 
+def library_versions() -> dict:
+    """Versions of the libraries that can change the results."""
+    from importlib import metadata
+    out = {}
+    for name in ("torch", "transformers", "cadquery", "peft", "trimesh"):
+        try:
+            out[name] = metadata.version(name)
+        except metadata.PackageNotFoundError:
+            out[name] = None
+    return out
+
+
 # The benchmark must be exactly the frozen one
 with open(BENCH, "rb") as f:
     bench_hash = sha256_bytes(f.read())
@@ -126,6 +138,7 @@ summary["meta"] = {
     "adapter": args.adapter,
     "device": torch.cuda.get_device_name(0) if device == "cuda" else "cpu",
     "dtype": "float16" if device == "cuda" else "float32",
+    "versions": library_versions(),
     "generation": cfg["generation"],
     "prompt_variant": "with_example" if args.example else "standard",
     "prompt_fingerprint": prompt_fingerprint(prefix, with_example=args.example),
