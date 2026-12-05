@@ -1,0 +1,53 @@
+{
+  "name": "lora_high",
+  "args": {
+    "name": "lora_high",
+    "source": "high",
+    "train_file": null,
+    "limit": null,
+    "val_n": 300,
+    "max_len": 2048,
+    "token_budget": 4096,
+    "accum": 4,
+    "epochs": 1,
+    "lr": 0.0002,
+    "rank": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "seed": null,
+    "eval_every": 50,
+    "save_every": 50,
+    "log_every": 5,
+    "max_steps": null,
+    "resume": false,
+    "out_dir": "/content/drive/MyDrive/stl_project/adapters/lora_high",
+    "ckpt_dir": "/content/drive/MyDrive/stl_project/checkpoints/lora_high"
+  },
+  "seed": 42,
+  "steps": 382,
+  "total_steps": 382,
+  "n_train": 8103,
+  "n_val": 288,
+  "train_rejected": {
+    "too_long": 74
+  },
+  "train_token_lengths": {
+    "median": 572,
+    "p90": 1139,
+    "p99": 2026,
+    "max": 4752
+  },
+  "trainable_parameters": 18464768,
+  "best_val_loss": 0.12337261856602552,
+  "best_step": 382,
+  "train_time_s": 5243.484871864319,
+  "tokens_per_s": 1045.4182922150792,
+  "supervised_tokens_per_s": 366.56728244103846,
+  "peak_gpu_mem_gb": 7.725963776,
+  "device": "Tesla T4",
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.0",
+    "peft": "0.22.0"
+  }
+}

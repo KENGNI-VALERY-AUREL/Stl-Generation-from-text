@@ -1,0 +1,51 @@
+{
+  "name": "smoke2",
+  "args": {
+    "name": "smoke2",
+    "source": "high",
+    "train_file": null,
+    "limit": 64,
+    "val_n": 32,
+    "max_len": 2048,
+    "token_budget": 4096,
+    "accum": 4,
+    "epochs": 1,
+    "lr": 0.0002,
+    "rank": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "seed": null,
+    "eval_every": 50,
+    "save_every": 2,
+    "log_every": 5,
+    "max_steps": null,
+    "resume": true,
+    "out_dir": null,
+    "ckpt_dir": null
+  },
+  "seed": 42,
+  "steps": 3,
+  "total_steps": 3,
+  "n_train": 64,
+  "n_val": 30,
+  "train_rejected": {},
+  "train_token_lengths": {
+    "median": 512.5,
+    "p90": 794,
+    "p99": 1033,
+    "max": 1033
+  },
+  "trainable_parameters": 18464768,
+  "best_val_loss": 0.46612214180759504,
+  "best_step": 3,
+  "train_time_s": 29.330456018447876,
+  "tokens_per_s": 1238.6442262319292,
+  "supervised_tokens_per_s": 435.6563700190364,
+  "peak_gpu_mem_gb": 3.383984128,
+  "device": "Tesla T4",
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.0",
+    "peft": "0.22.0"
+  }
+}
