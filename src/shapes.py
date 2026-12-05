@@ -28,18 +28,24 @@ def _cylinder(face):
 
 
 def classify_solid(step_path: str) -> dict:
-    """Return {"category", "n_holes", "dims", "face_types"} for the solid of a STEP file."""
+    """Return {"category", "n_holes", "dims", "face_types", "thickness_axis", "centered"}
+    for the solid of a STEP file."""
     shape = cq.importers.importStep(step_path).val()
     if len(shape.Solids()) != 1:
-        return {"category": "invalid", "n_holes": None, "dims": None, "face_types": {}}
+        return {"category": "invalid", "n_holes": None, "dims": None, "face_types": {},
+                "thickness_axis": None, "centered": None}
 
     bb = shape.BoundingBox()
     dims = [bb.xlen, bb.ylen, bb.zlen]
     ax = dims.index(min(dims))          # candidate thickness axis
     t, scale = dims[ax], max(dims)
+    center = [(bb.xmin + bb.xmax) / 2, (bb.ymin + bb.ymax) / 2, (bb.zmin + bb.zmax) / 2]
     faces = shape.Faces()
     types = Counter(f.geomType() for f in faces)
-    info = {"category": None, "n_holes": None, "dims": dims, "face_types": dict(types)}
+    info = {"category": None, "n_holes": None, "dims": dims, "face_types": dict(types),
+            # Smallest dimension axis, and whether the box is centered on the origin (1% of size)
+            "thickness_axis": "XYZ"[ax],
+            "centered": all(abs(c) <= 0.01 * scale for c in center)}
 
     if set(types) - {"PLANE", "CYLINDER"}:
         info["category"] = "curved"

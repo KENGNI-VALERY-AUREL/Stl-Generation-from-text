@@ -7,6 +7,7 @@ The share of "plate" tells how many training programs resemble the benchmark fam
 Usage (on Colab, from the repository root, after scripts/data_audit.py):
     python scripts/cadcoder_shapes.py --n 600
     python scripts/cadcoder_shapes.py --n 300 --workers 2     # quicker
+    python scripts/cadcoder_shapes.py --n 600 --reuse         # reclassify files of a previous run
 """
 import argparse
 import json
@@ -27,6 +28,8 @@ parser = argparse.ArgumentParser()
 parser.add_argument("--path", default="data/train_clean.jsonl")
 parser.add_argument("--n", type=int, default=600, help="programs to execute")
 parser.add_argument("--workers", type=int, default=4)
+parser.add_argument("--reuse", action="store_true",
+                    help="reuse the programs already executed in outputs/shapes (same --n as before)")
 args = parser.parse_args()
 
 cfg = load_config()
@@ -46,6 +49,13 @@ print(f"{total} programs in the file, {len(samples)} sampled")
 
 def run(sample):
     i, _, code = sample
+    base = f"outputs/shapes/s{i}"
+    if args.reuse and os.path.exists(base + ".json"):   # result of a previous execution
+        with open(base + ".json") as f:
+            res = json.load(f)
+        if res["ok"]:
+            res["step_path"] = base + ".step"
+        return res
     return run_code(code, out_dir="outputs/shapes", name=f"s{i}",
                     timeout_s=cfg["executor"]["timeout_s"])
 
@@ -57,13 +67,16 @@ with ThreadPoolExecutor(max_workers=args.workers) as pool:
 rows = []
 for (i, description, _), res in zip(samples, results):
     if not res["ok"]:
-        rows.append({"index": i, "category": f"failed: {res['stage']}", "n_holes": None})
+        rows.append({"index": i, "category": f"failed: {res['stage']}", "n_holes": None,
+                     "thickness_axis": None, "centered": None})
         continue
     try:
         info = classify_solid(res["step_path"])
     except Exception as e:  # keep the survey going; report the problem
-        info = {"category": f"classifier error: {type(e).__name__}", "n_holes": None}
+        info = {"category": f"classifier error: {type(e).__name__}", "n_holes": None,
+                "thickness_axis": None, "centered": None}
     rows.append({"index": i, "category": info["category"], "n_holes": info["n_holes"],
+                 "thickness_axis": info["thickness_axis"], "centered": info["centered"],
                  "description": description})
 
 counts = Counter(r["category"] for r in rows)
@@ -76,6 +89,13 @@ for cat, c in counts.most_common():
 plates = [r for r in rows if r["category"] == "plate"]
 print(f"\nPlates: {len(plates)} of {n}; holes per plate: "
       f"{dict(sorted(Counter(r['n_holes'] for r in plates).items()))}")
+if plates:
+    axes = Counter(r["thickness_axis"] for r in plates)
+    centered = sum(bool(r["centered"]) for r in plates)
+    ours = sum(r["thickness_axis"] == "Z" and bool(r["centered"]) for r in plates)
+    print("Thickness axis of the plates:", dict(sorted(axes.items())))
+    print(f"Centered on the origin: {centered}/{len(plates)} | "
+          f"thickness along Z AND centered (our convention): {ours}/{len(plates)}")
 for r in plates[:3]:
     print("  example description:", r["description"][:260].replace("\n", " "))
 

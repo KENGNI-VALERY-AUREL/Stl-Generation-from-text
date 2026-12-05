@@ -1,0 +1,3016 @@
+{
+  "n": 600,
+  "counts": {
+    "failed: invalid_solid": 73,
+    "round_part": 102,
+    "block": 58,
+    "other_prismatic": 249,
+    "plate": 102,
+    "failed: mesh_invalid": 8,
+    "curved": 2,
+    "failed: runtime_error": 2,
+    "failed: syntax_error": 4
+  },
+  "rows": [
+    {
+      "index": 106,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 149,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 443,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 565,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 850,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 929,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 1453,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 1545,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 1703,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 1885,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 2050,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 2441,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 2534,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 3009,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 3868,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 5105,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 5120,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 5514,
+      "category": "failed: mesh_invalid",
+      "n_holes": null
+    },
+    {
+      "index": 6203,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 6402,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 6497,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 6556,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 6956,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 7069,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 7235,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 7608,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 7811,
+      "category": "failed: mesh_invalid",
+      "n_holes": null
+    },
+    {
+      "index": 8234,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 8331,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 8414,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 9444,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 10028,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 10151,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 10418,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 10458,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 10965,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 11390,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 11557,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 11635,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 12012,
+      "category": "curved",
+      "n_holes": null
+    },
+    {
+      "index": 12114,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 12351,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 13144,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 13164,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 13261,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 13316,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 14200,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 14663,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 14910,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 14985,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 15184,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 15331,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 15370,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 15433,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 15889,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 15979,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 16322,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 16653,
+      "category": "plate",
+      "n_holes": 1
+    },
+    {
+      "index": 16784,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 16837,
+      "category": "block",
+      "n_holes": 2
+    },
+    {
+      "index": 17350,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 17668,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 17815,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 17962,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 18033,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 18143,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 18198,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 18233,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 18343,
+      "category": "plate",
+      "n_holes": 2
+    },
+    {
+      "index": 18574,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 18610,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 18717,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 19016,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 19091,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 19204,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 19724,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 19761,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 20311,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 20645,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 20656,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 20916,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 21000,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 21122,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 21491,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 22228,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 22453,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 22790,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 23831,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 24195,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 24312,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 24448,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 24480,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 24561,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 24726,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 25353,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 25409,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 25666,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 25799,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 26209,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 26476,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 26793,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 26868,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 26946,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 27154,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 27894,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 27941,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 28058,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 28336,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 28417,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 28644,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 28743,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 29184,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 29242,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 29325,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 29327,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 30029,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 30236,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 30258,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 30315,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 31427,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 31720,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 31813,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 32669,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 32722,
+      "category": "curved",
+      "n_holes": null
+    },
+    {
+      "index": 32967,
+      "category": "plate",
+      "n_holes": 2
+    },
+    {
+      "index": 33367,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 33409,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 33456,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 33657,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 34293,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 34308,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 34684,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 34722,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 34954,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 35203,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 36262,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 36273,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 36579,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 36603,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 36747,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 37452,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 38627,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 38684,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 38821,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 39073,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 39539,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 40056,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 40065,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 40066,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 40515,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 40579,
+      "category": "failed: runtime_error",
+      "n_holes": null
+    },
+    {
+      "index": 40749,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 40758,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 41270,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 41352,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 41460,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 41722,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 41732,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 41853,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 41938,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 42349,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 42357,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 42598,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 42638,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 42834,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 43158,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 43265,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 43287,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 43597,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 44483,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 44862,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 45620,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 46107,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 46413,
+      "category": "failed: mesh_invalid",
+      "n_holes": null
+    },
+    {
+      "index": 46810,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 46832,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 47018,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 48100,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 48712,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 49780,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 49828,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 49862,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 49914,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 50224,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 50289,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 50407,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 50627,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 50970,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 51651,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 52124,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 52143,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 52200,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 52316,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 52730,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 53371,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 53545,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 54220,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 54921,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 55070,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 55098,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 55215,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 55307,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 55521,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 55738,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 55877,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 56020,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 56032,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 56086,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 56160,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 56443,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 57068,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 57314,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 57367,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 57493,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 57520,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 57570,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 57728,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 57787,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 57812,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 58309,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 58438,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 58513,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 58888,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 58903,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 59662,
+      "category": "failed: runtime_error",
+      "n_holes": null
+    },
+    {
+      "index": 59742,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 60015,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 60043,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 60323,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 60623,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 60990,
+      "category": "block",
+      "n_holes": 1
+    },
+    {
+      "index": 61024,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 61471,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 61569,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 61657,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 61965,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 62059,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 62391,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 62570,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 62716,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 62770,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 63143,
+      "category": "failed: mesh_invalid",
+      "n_holes": null
+    },
+    {
+      "index": 63700,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 63959,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 64037,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 64175,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 64184,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 64196,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 64543,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 64651,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 64812,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 64986,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 65055,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 65183,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 65325,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 65412,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 65485,
+      "category": "plate",
+      "n_holes": 2
+    },
+    {
+      "index": 65829,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 65906,
+      "category": "failed: mesh_invalid",
+      "n_holes": null
+    },
+    {
+      "index": 66773,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 67945,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 68358,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 68475,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 68670,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 68876,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 69045,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 69201,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 69328,
+      "category": "plate",
+      "n_holes": 4
+    },
+    {
+      "index": 69342,
+      "category": "plate",
+      "n_holes": 1
+    },
+    {
+      "index": 69436,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 69483,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 69520,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 69521,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 69590,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 69629,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 69941,
+      "category": "failed: mesh_invalid",
+      "n_holes": null
+    },
+    {
+      "index": 69946,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 69986,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 70186,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 70765,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 71228,
+      "category": "plate",
+      "n_holes": 1
+    },
+    {
+      "index": 71394,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 71548,
+      "category": "plate",
+      "n_holes": 4
+    },
+    {
+      "index": 71984,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 72097,
+      "category": "block",
+      "n_holes": 1
+    },
+    {
+      "index": 72530,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 72695,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 72842,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 72869,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 72926,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 73001,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 73018,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 73034,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 73170,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 73860,
+      "category": "block",
+      "n_holes": 1
+    },
+    {
+      "index": 74392,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 74707,
+      "category": "failed: mesh_invalid",
+      "n_holes": null
+    },
+    {
+      "index": 74776,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 74901,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 75212,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 75861,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 76854,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 76939,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 77504,
+      "category": "plate",
+      "n_holes": 4
+    },
+    {
+      "index": 77780,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 78235,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 78279,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 78480,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 78642,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 78727,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 78892,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 79303,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 79658,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 80003,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 80612,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 80808,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 81077,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 81374,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 81714,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 82209,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 82228,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 82291,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 82361,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 82490,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 82694,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 82883,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 82934,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 83177,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 83809,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 84475,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 84975,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 85008,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 85506,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 86051,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 86559,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 86619,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 86738,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 86808,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 87080,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 87439,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 87867,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 88040,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 88114,
+      "category": "plate",
+      "n_holes": 1
+    },
+    {
+      "index": 88236,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 88627,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 88946,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 89174,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 89194,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 89884,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 90165,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 90619,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 91490,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 91660,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 92050,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 92211,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 92714,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 92876,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 93132,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 93797,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 94104,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 94800,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 94895,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 95153,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 95478,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 95591,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 95638,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 96787,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 96869,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 97040,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 97889,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 98019,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 99230,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 99345,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 99390,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 99471,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 99595,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 99647,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 99714,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 100039,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 100281,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 100410,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 100657,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 100864,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 100976,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 101936,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 102099,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 102232,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 102346,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 103290,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 103712,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 103752,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 104455,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 104593,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 104700,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 104766,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 104773,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 105130,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 105162,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 105486,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 105544,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 105847,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 105989,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 106450,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 106529,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 106539,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 106708,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 106849,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 107057,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 107767,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 107928,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 108080,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 108643,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 108755,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 108992,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 109843,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 109897,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 109974,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 110138,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 110217,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 110593,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 110604,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 110666,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 110785,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 110888,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 110923,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 111037,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 111038,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 111449,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 111867,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 112115,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 112311,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 112666,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 112692,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 112997,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 113062,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 113918,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 113971,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 114251,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 114309,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 114398,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 114845,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 114867,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 115309,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 115811,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 115824,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 115909,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 116017,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 116164,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 116893,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 117601,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 117757,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 117983,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 118354,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 118858,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 118940,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 119277,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 119384,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 119658,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 119858,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 120136,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 120285,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 120435,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 120665,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 121178,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 121275,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 121778,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 121803,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 121893,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 122139,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 122427,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 122523,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 122696,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 123388,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 123907,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 123987,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 124042,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 124433,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 124554,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 124592,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 124987,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 125037,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 126185,
+      "category": "plate",
+      "n_holes": 4
+    },
+    {
+      "index": 127034,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 127248,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 127307,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 127308,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 127399,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 127577,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 127986,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 128065,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 128085,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 129372,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 129598,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 130870,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 131225,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 131819,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 132324,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 132475,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 132489,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 132614,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 132939,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 133080,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 133085,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 133124,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 133537,
+      "category": "plate",
+      "n_holes": 1
+    },
+    {
+      "index": 133569,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 134001,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 134066,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 134782,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 135122,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 135679,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 135779,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 136293,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 136655,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 137044,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 138326,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 138658,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 138704,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 139029,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 139231,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 139233,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 139645,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 140017,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 140021,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 140565,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 140568,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 140584,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 140763,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 140937,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 141091,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 141151,
+      "category": "failed: mesh_invalid",
+      "n_holes": null
+    },
+    {
+      "index": 141289,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 141356,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 141373,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 141394,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 141597,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 141711,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 142133,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 142242,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 142401,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 142853,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 142964,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 143023,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 143165,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 143621,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 143638,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 144127,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 144264,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 144619,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 144714,
+      "category": "plate",
+      "n_holes": 4
+    },
+    {
+      "index": 144841,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 145024,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 145207,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 145335,
+      "category": "plate",
+      "n_holes": 1
+    },
+    {
+      "index": 145385,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 145691,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 146001,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 146120,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 146518,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 146770,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 147038,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 147127,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 147159,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 147585,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 148170,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 148682,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 148729,
+      "category": "plate",
+      "n_holes": 5
+    },
+    {
+      "index": 149187,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 149336,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 149695,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 150908,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 150913,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 151050,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 151149,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 151349,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 151760,
+      "category": "block",
+      "n_holes": 1
+    },
+    {
+      "index": 151828,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 152039,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 152198,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 152701,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 152969,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 153006,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 153112,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 153138,
+      "category": "failed: invalid_solid",
+      "n_holes": null
+    },
+    {
+      "index": 153245,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 154221,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 154256,
+      "category": "block",
+      "n_holes": 0
+    },
+    {
+      "index": 154472,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 154794,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 155161,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 155849,
+      "category": "round_part",
+      "n_holes": null
+    },
+    {
+      "index": 155984,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 156094,
+      "category": "plate",
+      "n_holes": 0
+    },
+    {
+      "index": 156208,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 156345,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 156387,
+      "category": "other_prismatic",
+      "n_holes": null
+    },
+    {
+      "index": 157009,
+      "category": "failed: syntax_error",
+      "n_holes": null
+    },
+    {
+      "index": 157815,
+      "category": "failed: syntax_error",
+      "n_holes": null
+    },
+    {
+      "index": 158139,
+      "category": "failed: syntax_error",
+      "n_holes": null
+    },
+    {
+      "index": 158263,
+      "category": "failed: syntax_error",
+      "n_holes": null
+    }
+  ]
+}
