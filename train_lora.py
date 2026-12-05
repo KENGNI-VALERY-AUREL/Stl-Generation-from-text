@@ -52,6 +52,8 @@ parser.add_argument("--save-every", type=int, default=50, help="optimizer steps 
 parser.add_argument("--log-every", type=int, default=5)
 parser.add_argument("--max-steps", type=int, default=None, help="stop early after N steps (tests)")
 parser.add_argument("--resume", action="store_true")
+parser.add_argument("--no-eval-at-start", action="store_true",
+                    help="skip the validation done before training (loss of the untrained model)")
 parser.add_argument("--out-dir", default=None, help="adapters (default: adapters/<name>)")
 parser.add_argument("--ckpt-dir", default=None, help="resume checkpoint (default: checkpoints/<name>)")
 args = parser.parse_args()
@@ -173,6 +175,7 @@ def validate() -> float:
 
 
 # ------------------------------------------------------------------ resume
+start_loss = None
 step, start_epoch, start_group = 0, 0, 0
 best_val, best_step, tokens_seen, sup_seen, train_time = float("inf"), 0, 0, 0, 0.0
 if args.resume and os.path.exists(ckpt_path):
@@ -202,15 +205,15 @@ def save_checkpoint(epoch, group):
     os.replace(ckpt_path + ".tmp", ckpt_path)
 
 
-def run_validation(epoch):
-    """Validate, log, and keep the adapter with the lowest validation loss."""
+def run_validation(epoch, keep=True):
+    """Validate, log, and (if keep) save the adapter when the validation loss is the lowest."""
     global best_val, best_step
     val_loss = validate()
     peak = torch.cuda.max_memory_allocated() / 1e9
     logger.log({"step": step, "epoch": epoch + 1, "train_loss": "", "val_loss": round(val_loss, 4),
                 "lr": "", "tokens_per_s": "", "peak_mem_gb": round(peak, 2)})
     print(f"step {step}: validation loss {val_loss:.4f} (best {min(best_val, val_loss):.4f})")
-    if val_loss < best_val:
+    if keep and val_loss < best_val:
         best_val, best_step = val_loss, step
         model.save_pretrained(os.path.join(out_dir, "best"))
     return val_loss
@@ -219,6 +222,8 @@ def run_validation(epoch):
 # ------------------------------------------------------------------ training
 torch.cuda.reset_peak_memory_stats()
 model.train()
+if step == 0 and not args.no_eval_at_start:
+    start_loss = run_validation(0, keep=False)       # reference: the untrained model (LoRA starts at zero)
 stop = False
 for epoch in range(start_epoch, args.epochs):
     groups = epoch_groups[epoch]
@@ -274,6 +279,7 @@ summary = {
     "n_train": len(train), "n_val": len(val), "train_rejected": train_rejected,
     "train_token_lengths": train_len, "trainable_parameters": n_trainable,
     "best_val_loss": best_val, "best_step": best_step,
+    "val_loss_before_training": start_loss,
     "train_time_s": train_time, "tokens_per_s": tokens_seen / max(train_time, 1e-9),
     "supervised_tokens_per_s": sup_seen / max(train_time, 1e-9),
     "peak_gpu_mem_gb": torch.cuda.max_memory_allocated() / 1e9,
