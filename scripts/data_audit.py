@@ -109,8 +109,11 @@ print("\n== Cleaning of the training split ==")
 print(json.dumps(report["train"], indent=2))
 
 # ------------------------------------------------------------------ 3) benchmark leakage
-with open(cfg["benchmark"]["path"]) as f:
-    bench = json.load(f)
+bench = []
+for path in (cfg["benchmark"]["path"], "benchmark/dev_200.json"):   # frozen test + development set
+    if os.path.exists(path):
+        with open(path) as f:
+            bench += json.load(f)
 bench_shingles = set().union(*(numeric_shingles(b["prompt"]) for b in bench))
 leaked = [i for i in kept if leaks_benchmark(get_text(messages["train"][i], "user"), bench_shingles)]
 report["leakage_vs_benchmark"] = {"benchmark_prompts": len(bench),

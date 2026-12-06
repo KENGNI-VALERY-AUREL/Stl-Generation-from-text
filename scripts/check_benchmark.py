@@ -7,6 +7,7 @@ to benchmark/plates_50.sha256. Later, `--check-hash` confirms the file was not m
 Usage (from the repository root, on a machine where CadQuery is installed, e.g. Colab):
     python scripts/check_benchmark.py              # verify references, then write the hash
     python scripts/check_benchmark.py --check-hash # only compare the file with the stored hash
+    python scripts/check_benchmark.py --path benchmark/dev_200.json   # same for the development set
 """
 import hashlib
 import json
@@ -20,8 +21,14 @@ from src.checker import check_spec
 from src.executor import run_code
 from src.utils import load_config
 
-PATH = "benchmark/plates_50.json"
-HASH_PATH = "benchmark/plates_50.sha256"
+def option(name: str, default: str) -> str:
+    """Value following a command-line option such as --path."""
+    return sys.argv[sys.argv.index(name) + 1] if name in sys.argv else default
+
+
+PATH = option("--path", "benchmark/plates_50.json")
+HASH_PATH = os.path.splitext(PATH)[0] + ".sha256"
+STEM = os.path.splitext(os.path.basename(PATH))[0]
 
 
 def file_hash() -> str:
@@ -44,7 +51,7 @@ with open(PATH) as f:
 
 def verify(rec):
     """Run the reference solution of one plate and check it against its specification."""
-    res = run_code(rec["reference"], out_dir="outputs/benchmark_refs", name=rec["id"],
+    res = run_code(rec["reference"], out_dir=f"outputs/benchmark_refs/{STEM}", name=rec["id"],
                    timeout_s=cfg["executor"]["timeout_s"])
     if not res["ok"]:
         return rec["id"], False, f"{res['stage']}: {res['message'][:100]}"

@@ -12,6 +12,7 @@ Usage (from the repository root, on a GPU runtime):
     python run_eval.py --name baseline_original
     python run_eval.py --name lora_v1 --adapter adapters/lora_v1
     python run_eval.py --name quick_test --limit 5
+    python run_eval.py --name dev_check --benchmark benchmark/dev_200.json   # development set
     python run_eval.py --name baseline_example --example   # original model, prompt with an example
 """
 import argparse
@@ -32,18 +33,20 @@ from src.prompt import (add_convention, build_messages, build_messages_with_exam
                         extract_code, prompt_fingerprint)
 from src.utils import get_device, load_config, set_seed
 
-BENCH = "benchmark/plates_50.json"
-BENCH_HASH = "benchmark/plates_50.sha256"
-
 parser = argparse.ArgumentParser()
 parser.add_argument("--name", default="baseline_original", help="run name (output files)")
 parser.add_argument("--adapter", default=None, help="path of a LoRA adapter (default: none)")
+parser.add_argument("--benchmark", default="benchmark/plates_50.json",
+                    help="benchmark file (its .sha256 hash file must sit next to it); "
+                         "benchmark/dev_200.json is the development set")
 parser.add_argument("--limit", type=int, default=None, help="use only the first N prompts")
 parser.add_argument("--workers", type=int, default=4, help="parallel code executions")
 parser.add_argument("--example", action="store_true",
                     help="put one example of valid CadQuery code in the prompt (configuration B)")
 parser.add_argument("--allow-cpu", action="store_true", help="run without a GPU (very slow)")
 args = parser.parse_args()
+BENCH = args.benchmark
+BENCH_HASH = os.path.splitext(BENCH)[0] + ".sha256"
 
 
 def sha256_bytes(data: bytes) -> str:
@@ -142,6 +145,7 @@ summary["meta"] = {
     "generation": cfg["generation"],
     "prompt_variant": "with_example" if args.example else "standard",
     "prompt_fingerprint": prompt_fingerprint(prefix, with_example=args.example),
+    "benchmark": BENCH,
     "benchmark_sha256": bench_hash,
     "git_commit": commit,
     # Two runs with identical settings must give the same hash (greedy decoding)

@@ -1,0 +1,5770 @@
+[
+  {
+    "id": "d001",
+    "category": "one_offset",
+    "prompt": "Make a 59 x 55 x 4 mm rectangular plate with one 3 mm through-hole. Put the hole center at (-25, 23) mm relative to the center of the plate.",
+    "spec": {
+      "length": 59,
+      "width": 55,
+      "thickness": 4,
+      "holes": [
+        {
+          "diameter": 3,
+          "center": [
+            -25,
+            23
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(59, 55, 4)\nr = r.faces(\">Z\").workplane().pushPoints([(-25, 23)]).hole(3)\n"
+  },
+  {
+    "id": "d002",
+    "category": "no_holes",
+    "prompt": "Create a rectangular plate that is 51 mm long, 47 mm wide and 10 mm thick without holes.",
+    "spec": {
+      "length": 51,
+      "width": 47,
+      "thickness": 10,
+      "holes": []
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(51, 47, 10)\n"
+  },
+  {
+    "id": "d003",
+    "category": "three_row",
+    "prompt": "Create a rectangular plate that is 74 mm long, 39 mm wide and 4 mm thick with 3 through-holes, each 4.5 mm in diameter. Put the hole centers at (-10, 0), (0, 0) and (10, 0) mm relative to the center of the plate.",
+    "spec": {
+      "length": 74,
+      "width": 39,
+      "thickness": 4,
+      "holes": [
+        {
+          "diameter": 4.5,
+          "center": [
+            -10,
+            0
+          ]
+        },
+        {
+          "diameter": 4.5,
+          "center": [
+            0,
+            0
+          ]
+        },
+        {
+          "diameter": 4.5,
+          "center": [
+            10,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(74, 39, 4)\nr = r.faces(\">Z\").workplane().pushPoints([(-10, 0), (0, 0), (10, 0)]).hole(4.5)\n"
+  },
+  {
+    "id": "d004",
+    "category": "four_corners",
+    "prompt": "I need a flat rectangular plate that is 79 mm by 66 mm and 4 mm thick with 4 through-holes, each 10 mm in diameter. The hole centers are located at (-25, -7), (25, -7), (-25, 7) and (25, 7) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 79,
+      "width": 66,
+      "thickness": 4,
+      "holes": [
+        {
+          "diameter": 10,
+          "center": [
+            -25,
+            -7
+          ]
+        },
+        {
+          "diameter": 10,
+          "center": [
+            25,
+            -7
+          ]
+        },
+        {
+          "diameter": 10,
+          "center": [
+            -25,
+            7
+          ]
+        },
+        {
+          "diameter": 10,
+          "center": [
+            25,
+            7
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(79, 66, 4)\nr = r.faces(\">Z\").workplane().pushPoints([(-25, -7), (25, -7), (-25, 7), (25, 7)]).hole(10)\n"
+  },
+  {
+    "id": "d005",
+    "category": "one_offset",
+    "prompt": "Design a 5 mm thick rectangular plate, 102 mm in length and 30 mm in width with one 4.5 mm through-hole. Put the hole center at (45, 4) mm relative to the center of the plate.",
+    "spec": {
+      "length": 102,
+      "width": 30,
+      "thickness": 5,
+      "holes": [
+        {
+          "diameter": 4.5,
+          "center": [
+            45,
+            4
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(102, 30, 5)\nr = r.faces(\">Z\").workplane().pushPoints([(45, 4)]).hole(4.5)\n"
+  },
+  {
+    "id": "d006",
+    "category": "no_holes",
+    "prompt": "Make a 83 x 29 x 12 mm rectangular plate with no holes at all.",
+    "spec": {
+      "length": 83,
+      "width": 29,
+      "thickness": 12,
+      "holes": []
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(83, 29, 12)\n"
+  },
+  {
+    "id": "d007",
+    "category": "four_corners",
+    "prompt": "Design a 6 mm thick rectangular plate, 111 mm in length and 27 mm in width with 4 through-holes, each 8 mm in diameter. Put the hole centers at (-19, -5), (19, -5), (-19, 5) and (19, 5) mm relative to the center of the plate.",
+    "spec": {
+      "length": 111,
+      "width": 27,
+      "thickness": 6,
+      "holes": [
+        {
+          "diameter": 8,
+          "center": [
+            -19,
+            -5
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            19,
+            -5
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            -19,
+            5
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            19,
+            5
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(111, 27, 6)\nr = r.faces(\">Z\").workplane().pushPoints([(-19, -5), (19, -5), (-19, 5), (19, 5)]).hole(8)\n"
+  },
+  {
+    "id": "d008",
+    "category": "one_offset",
+    "prompt": "Create a rectangular plate that is 114 mm long, 72 mm wide and 10 mm thick with one 12 mm through-hole. Put the hole center at (-32, 7) mm relative to the center of the plate.",
+    "spec": {
+      "length": 114,
+      "width": 72,
+      "thickness": 10,
+      "holes": [
+        {
+          "diameter": 12,
+          "center": [
+            -32,
+            7
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(114, 72, 10)\nr = r.faces(\">Z\").workplane().pushPoints([(-32, 7)]).hole(12)\n"
+  },
+  {
+    "id": "d009",
+    "category": "one_offset",
+    "prompt": "Create a rectangular plate that is 107 mm long, 67 mm wide and 4 mm thick with one 8 mm through-hole. Put the hole center at (-22, 26) mm relative to the center of the plate.",
+    "spec": {
+      "length": 107,
+      "width": 67,
+      "thickness": 4,
+      "holes": [
+        {
+          "diameter": 8,
+          "center": [
+            -22,
+            26
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(107, 67, 4)\nr = r.faces(\">Z\").workplane().pushPoints([(-22, 26)]).hole(8)\n"
+  },
+  {
+    "id": "d010",
+    "category": "two_x",
+    "prompt": "I need a flat rectangular plate that is 104 mm by 28 mm and 2 mm thick with 2 through-holes of 5 mm diameter. The hole centers are located at (-41, 0) and (-29, 0) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 104,
+      "width": 28,
+      "thickness": 2,
+      "holes": [
+        {
+          "diameter": 5,
+          "center": [
+            -41,
+            0
+          ]
+        },
+        {
+          "diameter": 5,
+          "center": [
+            -29,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(104, 28, 2)\nr = r.faces(\">Z\").workplane().pushPoints([(-41, 0), (-29, 0)]).hole(5)\n"
+  },
+  {
+    "id": "d011",
+    "category": "two_y",
+    "prompt": "I need a flat rectangular plate that is 104 mm by 78 mm and 12 mm thick with 2 through-holes, each 5 mm in diameter. Put the hole centers at (32, -3) and (32, 31) mm relative to the center of the plate.",
+    "spec": {
+      "length": 104,
+      "width": 78,
+      "thickness": 12,
+      "holes": [
+        {
+          "diameter": 5,
+          "center": [
+            32,
+            -3
+          ]
+        },
+        {
+          "diameter": 5,
+          "center": [
+            32,
+            31
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(104, 78, 12)\nr = r.faces(\">Z\").workplane().pushPoints([(32, -3), (32, 31)]).hole(5)\n"
+  },
+  {
+    "id": "d012",
+    "category": "two_x",
+    "prompt": "I need a flat rectangular plate that is 89 mm by 46 mm and 5 mm thick with 2 holes of 8 mm diameter drilled all the way through. The hole centers are located at (-30, 0) and (26, 0) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 89,
+      "width": 46,
+      "thickness": 5,
+      "holes": [
+        {
+          "diameter": 8,
+          "center": [
+            -30,
+            0
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            26,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(89, 46, 5)\nr = r.faces(\">Z\").workplane().pushPoints([(-30, 0), (26, 0)]).hole(8)\n"
+  },
+  {
+    "id": "d013",
+    "category": "six_grid",
+    "prompt": "Create a rectangular plate that is 73 mm long, 69 mm wide and 6 mm thick with 6 through-holes, each 8 mm in diameter. Put the hole centers at (-13, -19), (0, -19), (13, -19), (-13, 19), (0, 19) and (13, 19) mm relative to the center of the plate.",
+    "spec": {
+      "length": 73,
+      "width": 69,
+      "thickness": 6,
+      "holes": [
+        {
+          "diameter": 8,
+          "center": [
+            -13,
+            -19
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            0,
+            -19
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            13,
+            -19
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            -13,
+            19
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            0,
+            19
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            13,
+            19
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(73, 69, 6)\nr = r.faces(\">Z\").workplane().pushPoints([(-13, -19), (0, -19), (13, -19), (-13, 19), (0, 19), (13, 19)]).hole(8)\n"
+  },
+  {
+    "id": "d014",
+    "category": "six_grid",
+    "prompt": "Make a 57 x 48 x 3 mm rectangular plate with 6 through-holes, each 8 mm in diameter. The hole centers are located at (-10, -15), (0, -15), (10, -15), (-10, 15), (0, 15) and (10, 15) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 57,
+      "width": 48,
+      "thickness": 3,
+      "holes": [
+        {
+          "diameter": 8,
+          "center": [
+            -10,
+            -15
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            0,
+            -15
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            10,
+            -15
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            -10,
+            15
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            0,
+            15
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            10,
+            15
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(57, 48, 3)\nr = r.faces(\">Z\").workplane().pushPoints([(-10, -15), (0, -15), (10, -15), (-10, 15), (0, 15), (10, 15)]).hole(8)\n"
+  },
+  {
+    "id": "d015",
+    "category": "six_grid",
+    "prompt": "Make a 53 x 43 x 12 mm rectangular plate with 6 through-holes, each 4 mm in diameter. The hole centers are located at (-10, -8), (0, -8), (10, -8), (-10, 8), (0, 8) and (10, 8) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 53,
+      "width": 43,
+      "thickness": 12,
+      "holes": [
+        {
+          "diameter": 4,
+          "center": [
+            -10,
+            -8
+          ]
+        },
+        {
+          "diameter": 4,
+          "center": [
+            0,
+            -8
+          ]
+        },
+        {
+          "diameter": 4,
+          "center": [
+            10,
+            -8
+          ]
+        },
+        {
+          "diameter": 4,
+          "center": [
+            -10,
+            8
+          ]
+        },
+        {
+          "diameter": 4,
+          "center": [
+            0,
+            8
+          ]
+        },
+        {
+          "diameter": 4,
+          "center": [
+            10,
+            8
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(53, 43, 12)\nr = r.faces(\">Z\").workplane().pushPoints([(-10, -8), (0, -8), (10, -8), (-10, 8), (0, 8), (10, 8)]).hole(4)\n"
+  },
+  {
+    "id": "d016",
+    "category": "four_corners",
+    "prompt": "Make a 120 x 20 x 10 mm rectangular plate with 4 through-holes of 3 mm diameter. Put the hole centers at (-3, -5), (3, -5), (-3, 5) and (3, 5) mm relative to the center of the plate.",
+    "spec": {
+      "length": 120,
+      "width": 20,
+      "thickness": 10,
+      "holes": [
+        {
+          "diameter": 3,
+          "center": [
+            -3,
+            -5
+          ]
+        },
+        {
+          "diameter": 3,
+          "center": [
+            3,
+            -5
+          ]
+        },
+        {
+          "diameter": 3,
+          "center": [
+            -3,
+            5
+          ]
+        },
+        {
+          "diameter": 3,
+          "center": [
+            3,
+            5
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(120, 20, 10)\nr = r.faces(\">Z\").workplane().pushPoints([(-3, -5), (3, -5), (-3, 5), (3, 5)]).hole(3)\n"
+  },
+  {
+    "id": "d017",
+    "category": "two_x",
+    "prompt": "I need a flat rectangular plate that is 97 mm by 55 mm and 2 mm thick with 2 through-holes of 3 mm diameter. The hole centers are located at (-13, 20) and (18, 20) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 97,
+      "width": 55,
+      "thickness": 2,
+      "holes": [
+        {
+          "diameter": 3,
+          "center": [
+            -13,
+            20
+          ]
+        },
+        {
+          "diameter": 3,
+          "center": [
+            18,
+            20
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(97, 55, 2)\nr = r.faces(\">Z\").workplane().pushPoints([(-13, 20), (18, 20)]).hole(3)\n"
+  },
+  {
+    "id": "d018",
+    "category": "four_corners",
+    "prompt": "Make a 67 x 22 x 12 mm rectangular plate with 4 through-holes, each 4.5 mm in diameter. Put the hole centers at (-7, -4), (7, -4), (-7, 4) and (7, 4) mm relative to the center of the plate.",
+    "spec": {
+      "length": 67,
+      "width": 22,
+      "thickness": 12,
+      "holes": [
+        {
+          "diameter": 4.5,
+          "center": [
+            -7,
+            -4
+          ]
+        },
+        {
+          "diameter": 4.5,
+          "center": [
+            7,
+            -4
+          ]
+        },
+        {
+          "diameter": 4.5,
+          "center": [
+            -7,
+            4
+          ]
+        },
+        {
+          "diameter": 4.5,
+          "center": [
+            7,
+            4
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(67, 22, 12)\nr = r.faces(\">Z\").workplane().pushPoints([(-7, -4), (7, -4), (-7, 4), (7, 4)]).hole(4.5)\n"
+  },
+  {
+    "id": "d019",
+    "category": "four_corners",
+    "prompt": "I need a flat rectangular plate that is 79 mm by 58 mm and 2 mm thick with 4 holes of 8 mm diameter drilled all the way through. Put the hole centers at (-19, -11), (19, -11), (-19, 11) and (19, 11) mm relative to the center of the plate.",
+    "spec": {
+      "length": 79,
+      "width": 58,
+      "thickness": 2,
+      "holes": [
+        {
+          "diameter": 8,
+          "center": [
+            -19,
+            -11
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            19,
+            -11
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            -19,
+            11
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            19,
+            11
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(79, 58, 2)\nr = r.faces(\">Z\").workplane().pushPoints([(-19, -11), (19, -11), (-19, 11), (19, 11)]).hole(8)\n"
+  },
+  {
+    "id": "d020",
+    "category": "no_holes",
+    "prompt": "Design a 6 mm thick rectangular plate, 97 mm in length and 45 mm in width with no holes at all.",
+    "spec": {
+      "length": 97,
+      "width": 45,
+      "thickness": 6,
+      "holes": []
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(97, 45, 6)\n"
+  },
+  {
+    "id": "d021",
+    "category": "two_y",
+    "prompt": "Make a 106 x 58 x 10 mm rectangular plate with 2 holes of 4.5 mm diameter drilled all the way through. The hole centers are located at (-39, -4) and (-39, 17) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 106,
+      "width": 58,
+      "thickness": 10,
+      "holes": [
+        {
+          "diameter": 4.5,
+          "center": [
+            -39,
+            -4
+          ]
+        },
+        {
+          "diameter": 4.5,
+          "center": [
+            -39,
+            17
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(106, 58, 10)\nr = r.faces(\">Z\").workplane().pushPoints([(-39, -4), (-39, 17)]).hole(4.5)\n"
+  },
+  {
+    "id": "d022",
+    "category": "one_offset",
+    "prompt": "I need a flat rectangular plate that is 75 mm by 48 mm and 12 mm thick with one 12 mm through-hole. Put the hole center at (-13, 7) mm relative to the center of the plate.",
+    "spec": {
+      "length": 75,
+      "width": 48,
+      "thickness": 12,
+      "holes": [
+        {
+          "diameter": 12,
+          "center": [
+            -13,
+            7
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(75, 48, 12)\nr = r.faces(\">Z\").workplane().pushPoints([(-13, 7)]).hole(12)\n"
+  },
+  {
+    "id": "d023",
+    "category": "four_corners",
+    "prompt": "I need a flat rectangular plate that is 85 mm by 72 mm and 12 mm thick with 4 holes of 8 mm diameter drilled all the way through. The hole centers are located at (-15, -21), (15, -21), (-15, 21) and (15, 21) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 85,
+      "width": 72,
+      "thickness": 12,
+      "holes": [
+        {
+          "diameter": 8,
+          "center": [
+            -15,
+            -21
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            15,
+            -21
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            -15,
+            21
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            15,
+            21
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(85, 72, 12)\nr = r.faces(\">Z\").workplane().pushPoints([(-15, -21), (15, -21), (-15, 21), (15, 21)]).hole(8)\n"
+  },
+  {
+    "id": "d024",
+    "category": "two_y",
+    "prompt": "Make a 65 x 31 x 10 mm rectangular plate with 2 holes of 4.5 mm diameter drilled all the way through. The hole centers are located at (-10, -7) and (-10, 6) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 65,
+      "width": 31,
+      "thickness": 10,
+      "holes": [
+        {
+          "diameter": 4.5,
+          "center": [
+            -10,
+            -7
+          ]
+        },
+        {
+          "diameter": 4.5,
+          "center": [
+            -10,
+            6
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(65, 31, 10)\nr = r.faces(\">Z\").workplane().pushPoints([(-10, -7), (-10, 6)]).hole(4.5)\n"
+  },
+  {
+    "id": "d025",
+    "category": "two_x",
+    "prompt": "Make a 48 x 32 x 10 mm rectangular plate with 2 through-holes, each 4 mm in diameter. Put the hole centers at (-2, 0) and (8, 0) mm relative to the center of the plate.",
+    "spec": {
+      "length": 48,
+      "width": 32,
+      "thickness": 10,
+      "holes": [
+        {
+          "diameter": 4,
+          "center": [
+            -2,
+            0
+          ]
+        },
+        {
+          "diameter": 4,
+          "center": [
+            8,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(48, 32, 10)\nr = r.faces(\">Z\").workplane().pushPoints([(-2, 0), (8, 0)]).hole(4)\n"
+  },
+  {
+    "id": "d026",
+    "category": "two_y",
+    "prompt": "Create a rectangular plate that is 66 mm long, 51 mm wide and 5 mm thick with 2 through-holes, each 6 mm in diameter. The hole centers are located at (-15, -5) and (-15, 10) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 66,
+      "width": 51,
+      "thickness": 5,
+      "holes": [
+        {
+          "diameter": 6,
+          "center": [
+            -15,
+            -5
+          ]
+        },
+        {
+          "diameter": 6,
+          "center": [
+            -15,
+            10
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(66, 51, 5)\nr = r.faces(\">Z\").workplane().pushPoints([(-15, -5), (-15, 10)]).hole(6)\n"
+  },
+  {
+    "id": "d027",
+    "category": "two_x",
+    "prompt": "I need a flat rectangular plate that is 46 mm by 46 mm and 6 mm thick with 2 through-holes of 4.5 mm diameter. The hole centers are located at (0, 0) and (10, 0) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 46,
+      "width": 46,
+      "thickness": 6,
+      "holes": [
+        {
+          "diameter": 4.5,
+          "center": [
+            0,
+            0
+          ]
+        },
+        {
+          "diameter": 4.5,
+          "center": [
+            10,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(46, 46, 6)\nr = r.faces(\">Z\").workplane().pushPoints([(0, 0), (10, 0)]).hole(4.5)\n"
+  },
+  {
+    "id": "d028",
+    "category": "two_y",
+    "prompt": "Make a 103 x 57 x 8 mm rectangular plate with 2 holes of 12 mm diameter drilled all the way through. Put the hole centers at (0, -9) and (0, 12) mm relative to the center of the plate.",
+    "spec": {
+      "length": 103,
+      "width": 57,
+      "thickness": 8,
+      "holes": [
+        {
+          "diameter": 12,
+          "center": [
+            0,
+            -9
+          ]
+        },
+        {
+          "diameter": 12,
+          "center": [
+            0,
+            12
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(103, 57, 8)\nr = r.faces(\">Z\").workplane().pushPoints([(0, -9), (0, 12)]).hole(12)\n"
+  },
+  {
+    "id": "d029",
+    "category": "four_corners",
+    "prompt": "Create a rectangular plate that is 55 mm long, 28 mm wide and 12 mm thick with 4 through-holes, each 3 mm in diameter. Put the hole centers at (-11, -8), (11, -8), (-11, 8) and (11, 8) mm relative to the center of the plate.",
+    "spec": {
+      "length": 55,
+      "width": 28,
+      "thickness": 12,
+      "holes": [
+        {
+          "diameter": 3,
+          "center": [
+            -11,
+            -8
+          ]
+        },
+        {
+          "diameter": 3,
+          "center": [
+            11,
+            -8
+          ]
+        },
+        {
+          "diameter": 3,
+          "center": [
+            -11,
+            8
+          ]
+        },
+        {
+          "diameter": 3,
+          "center": [
+            11,
+            8
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(55, 28, 12)\nr = r.faces(\">Z\").workplane().pushPoints([(-11, -8), (11, -8), (-11, 8), (11, 8)]).hole(3)\n"
+  },
+  {
+    "id": "d030",
+    "category": "one_offset",
+    "prompt": "Create a rectangular plate that is 86 mm long, 25 mm wide and 5 mm thick with one 4 mm through-hole. Put the hole center at (-9, 0) mm relative to the center of the plate.",
+    "spec": {
+      "length": 86,
+      "width": 25,
+      "thickness": 5,
+      "holes": [
+        {
+          "diameter": 4,
+          "center": [
+            -9,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(86, 25, 5)\nr = r.faces(\">Z\").workplane().pushPoints([(-9, 0)]).hole(4)\n"
+  },
+  {
+    "id": "d031",
+    "category": "six_grid",
+    "prompt": "Make a 98 x 51 x 3 mm rectangular plate with 6 through-holes, each 8 mm in diameter. The hole centers are located at (-17, -16), (0, -16), (17, -16), (-17, 16), (0, 16) and (17, 16) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 98,
+      "width": 51,
+      "thickness": 3,
+      "holes": [
+        {
+          "diameter": 8,
+          "center": [
+            -17,
+            -16
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            0,
+            -16
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            17,
+            -16
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            -17,
+            16
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            0,
+            16
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            17,
+            16
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(98, 51, 3)\nr = r.faces(\">Z\").workplane().pushPoints([(-17, -16), (0, -16), (17, -16), (-17, 16), (0, 16), (17, 16)]).hole(8)\n"
+  },
+  {
+    "id": "d032",
+    "category": "six_grid",
+    "prompt": "Design a 3 mm thick rectangular plate, 112 mm in length and 34 mm in width with 6 through-holes of 12 mm diameter. The hole centers are located at (-39, -7), (0, -7), (39, -7), (-39, 7), (0, 7) and (39, 7) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 112,
+      "width": 34,
+      "thickness": 3,
+      "holes": [
+        {
+          "diameter": 12,
+          "center": [
+            -39,
+            -7
+          ]
+        },
+        {
+          "diameter": 12,
+          "center": [
+            0,
+            -7
+          ]
+        },
+        {
+          "diameter": 12,
+          "center": [
+            39,
+            -7
+          ]
+        },
+        {
+          "diameter": 12,
+          "center": [
+            -39,
+            7
+          ]
+        },
+        {
+          "diameter": 12,
+          "center": [
+            0,
+            7
+          ]
+        },
+        {
+          "diameter": 12,
+          "center": [
+            39,
+            7
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(112, 34, 3)\nr = r.faces(\">Z\").workplane().pushPoints([(-39, -7), (0, -7), (39, -7), (-39, 7), (0, 7), (39, 7)]).hole(12)\n"
+  },
+  {
+    "id": "d033",
+    "category": "six_grid",
+    "prompt": "Make a 83 x 32 x 4 mm rectangular plate with 6 through-holes of 8 mm diameter. The hole centers are located at (-12, -5), (0, -5), (12, -5), (-12, 5), (0, 5) and (12, 5) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 83,
+      "width": 32,
+      "thickness": 4,
+      "holes": [
+        {
+          "diameter": 8,
+          "center": [
+            -12,
+            -5
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            0,
+            -5
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            12,
+            -5
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            -12,
+            5
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            0,
+            5
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            12,
+            5
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(83, 32, 4)\nr = r.faces(\">Z\").workplane().pushPoints([(-12, -5), (0, -5), (12, -5), (-12, 5), (0, 5), (12, 5)]).hole(8)\n"
+  },
+  {
+    "id": "d034",
+    "category": "no_holes",
+    "prompt": "Design a 3 mm thick rectangular plate, 117 mm in length and 24 mm in width without holes.",
+    "spec": {
+      "length": 117,
+      "width": 24,
+      "thickness": 3,
+      "holes": []
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(117, 24, 3)\n"
+  },
+  {
+    "id": "d035",
+    "category": "one_offset",
+    "prompt": "Create a rectangular plate that is 68 mm long, 59 mm wide and 5 mm thick with one 5 mm through-hole. Put the hole center at (24, 1) mm relative to the center of the plate.",
+    "spec": {
+      "length": 68,
+      "width": 59,
+      "thickness": 5,
+      "holes": [
+        {
+          "diameter": 5,
+          "center": [
+            24,
+            1
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(68, 59, 5)\nr = r.faces(\">Z\").workplane().pushPoints([(24, 1)]).hole(5)\n"
+  },
+  {
+    "id": "d036",
+    "category": "one_offset",
+    "prompt": "I need a flat rectangular plate that is 67 mm by 62 mm and 6 mm thick with one 4 mm through-hole. Put the hole center at (21, -17) mm relative to the center of the plate.",
+    "spec": {
+      "length": 67,
+      "width": 62,
+      "thickness": 6,
+      "holes": [
+        {
+          "diameter": 4,
+          "center": [
+            21,
+            -17
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(67, 62, 6)\nr = r.faces(\">Z\").workplane().pushPoints([(21, -17)]).hole(4)\n"
+  },
+  {
+    "id": "d037",
+    "category": "three_row",
+    "prompt": "Create a rectangular plate that is 110 mm long, 61 mm wide and 4 mm thick with 3 through-holes, each 10 mm in diameter. The hole centers are located at (-12, 0), (0, 0) and (12, 0) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 110,
+      "width": 61,
+      "thickness": 4,
+      "holes": [
+        {
+          "diameter": 10,
+          "center": [
+            -12,
+            0
+          ]
+        },
+        {
+          "diameter": 10,
+          "center": [
+            0,
+            0
+          ]
+        },
+        {
+          "diameter": 10,
+          "center": [
+            12,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(110, 61, 4)\nr = r.faces(\">Z\").workplane().pushPoints([(-12, 0), (0, 0), (12, 0)]).hole(10)\n"
+  },
+  {
+    "id": "d038",
+    "category": "two_y",
+    "prompt": "Design a 12 mm thick rectangular plate, 119 mm in length and 69 mm in width with 2 through-holes, each 4.5 mm in diameter. Put the hole centers at (-3, -21) and (-3, -7) mm relative to the center of the plate.",
+    "spec": {
+      "length": 119,
+      "width": 69,
+      "thickness": 12,
+      "holes": [
+        {
+          "diameter": 4.5,
+          "center": [
+            -3,
+            -21
+          ]
+        },
+        {
+          "diameter": 4.5,
+          "center": [
+            -3,
+            -7
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(119, 69, 12)\nr = r.faces(\">Z\").workplane().pushPoints([(-3, -21), (-3, -7)]).hole(4.5)\n"
+  },
+  {
+    "id": "d039",
+    "category": "no_holes",
+    "prompt": "I need a flat rectangular plate that is 100 mm by 64 mm and 3 mm thick with no holes at all.",
+    "spec": {
+      "length": 100,
+      "width": 64,
+      "thickness": 3,
+      "holes": []
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(100, 64, 3)\n"
+  },
+  {
+    "id": "d040",
+    "category": "no_holes",
+    "prompt": "I need a flat rectangular plate that is 54 mm by 51 mm and 2 mm thick without holes.",
+    "spec": {
+      "length": 54,
+      "width": 51,
+      "thickness": 2,
+      "holes": []
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(54, 51, 2)\n"
+  },
+  {
+    "id": "d041",
+    "category": "six_grid",
+    "prompt": "I need a flat rectangular plate that is 81 mm by 72 mm and 5 mm thick with 6 through-holes of 10 mm diameter. The hole centers are located at (-15, -26), (0, -26), (15, -26), (-15, 26), (0, 26) and (15, 26) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 81,
+      "width": 72,
+      "thickness": 5,
+      "holes": [
+        {
+          "diameter": 10,
+          "center": [
+            -15,
+            -26
+          ]
+        },
+        {
+          "diameter": 10,
+          "center": [
+            0,
+            -26
+          ]
+        },
+        {
+          "diameter": 10,
+          "center": [
+            15,
+            -26
+          ]
+        },
+        {
+          "diameter": 10,
+          "center": [
+            -15,
+            26
+          ]
+        },
+        {
+          "diameter": 10,
+          "center": [
+            0,
+            26
+          ]
+        },
+        {
+          "diameter": 10,
+          "center": [
+            15,
+            26
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(81, 72, 5)\nr = r.faces(\">Z\").workplane().pushPoints([(-15, -26), (0, -26), (15, -26), (-15, 26), (0, 26), (15, 26)]).hole(10)\n"
+  },
+  {
+    "id": "d042",
+    "category": "four_corners",
+    "prompt": "Design a 2 mm thick rectangular plate, 56 mm in length and 25 mm in width with 4 through-holes, each 8 mm in diameter. Put the hole centers at (-17, -5), (17, -5), (-17, 5) and (17, 5) mm relative to the center of the plate.",
+    "spec": {
+      "length": 56,
+      "width": 25,
+      "thickness": 2,
+      "holes": [
+        {
+          "diameter": 8,
+          "center": [
+            -17,
+            -5
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            17,
+            -5
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            -17,
+            5
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            17,
+            5
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(56, 25, 2)\nr = r.faces(\">Z\").workplane().pushPoints([(-17, -5), (17, -5), (-17, 5), (17, 5)]).hole(8)\n"
+  },
+  {
+    "id": "d043",
+    "category": "three_row",
+    "prompt": "Make a 92 x 67 x 12 mm rectangular plate with 3 holes of 5 mm diameter drilled all the way through. The hole centers are located at (-8, 0), (0, 0) and (8, 0) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 92,
+      "width": 67,
+      "thickness": 12,
+      "holes": [
+        {
+          "diameter": 5,
+          "center": [
+            -8,
+            0
+          ]
+        },
+        {
+          "diameter": 5,
+          "center": [
+            0,
+            0
+          ]
+        },
+        {
+          "diameter": 5,
+          "center": [
+            8,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(92, 67, 12)\nr = r.faces(\">Z\").workplane().pushPoints([(-8, 0), (0, 0), (8, 0)]).hole(5)\n"
+  },
+  {
+    "id": "d044",
+    "category": "two_y",
+    "prompt": "Make a 86 x 41 x 3 mm rectangular plate with 2 holes of 10 mm diameter drilled all the way through. Put the hole centers at (0, -2) and (0, 11) mm relative to the center of the plate.",
+    "spec": {
+      "length": 86,
+      "width": 41,
+      "thickness": 3,
+      "holes": [
+        {
+          "diameter": 10,
+          "center": [
+            0,
+            -2
+          ]
+        },
+        {
+          "diameter": 10,
+          "center": [
+            0,
+            11
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(86, 41, 3)\nr = r.faces(\">Z\").workplane().pushPoints([(0, -2), (0, 11)]).hole(10)\n"
+  },
+  {
+    "id": "d045",
+    "category": "three_row",
+    "prompt": "I need a flat rectangular plate that is 72 mm by 47 mm and 4 mm thick with 3 through-holes, each 10 mm in diameter. Put the hole centers at (-12, 0), (0, 0) and (12, 0) mm relative to the center of the plate.",
+    "spec": {
+      "length": 72,
+      "width": 47,
+      "thickness": 4,
+      "holes": [
+        {
+          "diameter": 10,
+          "center": [
+            -12,
+            0
+          ]
+        },
+        {
+          "diameter": 10,
+          "center": [
+            0,
+            0
+          ]
+        },
+        {
+          "diameter": 10,
+          "center": [
+            12,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(72, 47, 4)\nr = r.faces(\">Z\").workplane().pushPoints([(-12, 0), (0, 0), (12, 0)]).hole(10)\n"
+  },
+  {
+    "id": "d046",
+    "category": "no_holes",
+    "prompt": "Design a 4 mm thick rectangular plate, 45 mm in length and 37 mm in width without holes.",
+    "spec": {
+      "length": 45,
+      "width": 37,
+      "thickness": 4,
+      "holes": []
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(45, 37, 4)\n"
+  },
+  {
+    "id": "d047",
+    "category": "one_offset",
+    "prompt": "Create a rectangular plate that is 82 mm long, 53 mm wide and 6 mm thick with one 12 mm through-hole. Put the hole center at (-24, -10) mm relative to the center of the plate.",
+    "spec": {
+      "length": 82,
+      "width": 53,
+      "thickness": 6,
+      "holes": [
+        {
+          "diameter": 12,
+          "center": [
+            -24,
+            -10
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(82, 53, 6)\nr = r.faces(\">Z\").workplane().pushPoints([(-24, -10)]).hole(12)\n"
+  },
+  {
+    "id": "d048",
+    "category": "four_corners",
+    "prompt": "I need a flat rectangular plate that is 41 mm by 31 mm and 4 mm thick with 4 through-holes, each 6 mm in diameter. Put the hole centers at (-12, -9), (12, -9), (-12, 9) and (12, 9) mm relative to the center of the plate.",
+    "spec": {
+      "length": 41,
+      "width": 31,
+      "thickness": 4,
+      "holes": [
+        {
+          "diameter": 6,
+          "center": [
+            -12,
+            -9
+          ]
+        },
+        {
+          "diameter": 6,
+          "center": [
+            12,
+            -9
+          ]
+        },
+        {
+          "diameter": 6,
+          "center": [
+            -12,
+            9
+          ]
+        },
+        {
+          "diameter": 6,
+          "center": [
+            12,
+            9
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(41, 31, 4)\nr = r.faces(\">Z\").workplane().pushPoints([(-12, -9), (12, -9), (-12, 9), (12, 9)]).hole(6)\n"
+  },
+  {
+    "id": "d049",
+    "category": "two_x",
+    "prompt": "Create a rectangular plate that is 110 mm long, 34 mm wide and 12 mm thick with 2 through-holes of 6.5 mm diameter. Put the hole centers at (-31, 4) and (6, 4) mm relative to the center of the plate.",
+    "spec": {
+      "length": 110,
+      "width": 34,
+      "thickness": 12,
+      "holes": [
+        {
+          "diameter": 6.5,
+          "center": [
+            -31,
+            4
+          ]
+        },
+        {
+          "diameter": 6.5,
+          "center": [
+            6,
+            4
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(110, 34, 12)\nr = r.faces(\">Z\").workplane().pushPoints([(-31, 4), (6, 4)]).hole(6.5)\n"
+  },
+  {
+    "id": "d050",
+    "category": "two_x",
+    "prompt": "Create a rectangular plate that is 116 mm long, 44 mm wide and 8 mm thick with 2 through-holes of 10 mm diameter. The hole centers are located at (29, 0) and (42, 0) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 116,
+      "width": 44,
+      "thickness": 8,
+      "holes": [
+        {
+          "diameter": 10,
+          "center": [
+            29,
+            0
+          ]
+        },
+        {
+          "diameter": 10,
+          "center": [
+            42,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(116, 44, 8)\nr = r.faces(\">Z\").workplane().pushPoints([(29, 0), (42, 0)]).hole(10)\n"
+  },
+  {
+    "id": "d051",
+    "category": "one_center",
+    "prompt": "Make a 72 x 42 x 8 mm rectangular plate with one 10 mm through-hole at its center.",
+    "spec": {
+      "length": 72,
+      "width": 42,
+      "thickness": 8,
+      "holes": [
+        {
+          "diameter": 10,
+          "center": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(72, 42, 8)\nr = r.faces(\">Z\").workplane().pushPoints([(0, 0)]).hole(10)\n"
+  },
+  {
+    "id": "d052",
+    "category": "two_x",
+    "prompt": "I need a flat rectangular plate that is 66 mm by 34 mm and 12 mm thick with 2 through-holes of 10 mm diameter. Put the hole centers at (5, -7) and (18, -7) mm relative to the center of the plate.",
+    "spec": {
+      "length": 66,
+      "width": 34,
+      "thickness": 12,
+      "holes": [
+        {
+          "diameter": 10,
+          "center": [
+            5,
+            -7
+          ]
+        },
+        {
+          "diameter": 10,
+          "center": [
+            18,
+            -7
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(66, 34, 12)\nr = r.faces(\">Z\").workplane().pushPoints([(5, -7), (18, -7)]).hole(10)\n"
+  },
+  {
+    "id": "d053",
+    "category": "one_center",
+    "prompt": "Create a rectangular plate that is 49 mm long, 47 mm wide and 5 mm thick with one 8 mm through-hole at its center.",
+    "spec": {
+      "length": 49,
+      "width": 47,
+      "thickness": 5,
+      "holes": [
+        {
+          "diameter": 8,
+          "center": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(49, 47, 5)\nr = r.faces(\">Z\").workplane().pushPoints([(0, 0)]).hole(8)\n"
+  },
+  {
+    "id": "d054",
+    "category": "one_center",
+    "prompt": "Make a 90 x 26 x 12 mm rectangular plate with one 8 mm through-hole at its center.",
+    "spec": {
+      "length": 90,
+      "width": 26,
+      "thickness": 12,
+      "holes": [
+        {
+          "diameter": 8,
+          "center": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(90, 26, 12)\nr = r.faces(\">Z\").workplane().pushPoints([(0, 0)]).hole(8)\n"
+  },
+  {
+    "id": "d055",
+    "category": "four_corners",
+    "prompt": "Make a 76 x 47 x 8 mm rectangular plate with 4 through-holes, each 8 mm in diameter. The hole centers are located at (-13, -13), (13, -13), (-13, 13) and (13, 13) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 76,
+      "width": 47,
+      "thickness": 8,
+      "holes": [
+        {
+          "diameter": 8,
+          "center": [
+            -13,
+            -13
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            13,
+            -13
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            -13,
+            13
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            13,
+            13
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(76, 47, 8)\nr = r.faces(\">Z\").workplane().pushPoints([(-13, -13), (13, -13), (-13, 13), (13, 13)]).hole(8)\n"
+  },
+  {
+    "id": "d056",
+    "category": "four_corners",
+    "prompt": "Make a 93 x 63 x 3 mm rectangular plate with 4 through-holes of 4.5 mm diameter. Put the hole centers at (-27, -24), (27, -24), (-27, 24) and (27, 24) mm relative to the center of the plate.",
+    "spec": {
+      "length": 93,
+      "width": 63,
+      "thickness": 3,
+      "holes": [
+        {
+          "diameter": 4.5,
+          "center": [
+            -27,
+            -24
+          ]
+        },
+        {
+          "diameter": 4.5,
+          "center": [
+            27,
+            -24
+          ]
+        },
+        {
+          "diameter": 4.5,
+          "center": [
+            -27,
+            24
+          ]
+        },
+        {
+          "diameter": 4.5,
+          "center": [
+            27,
+            24
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(93, 63, 3)\nr = r.faces(\">Z\").workplane().pushPoints([(-27, -24), (27, -24), (-27, 24), (27, 24)]).hole(4.5)\n"
+  },
+  {
+    "id": "d057",
+    "category": "six_grid",
+    "prompt": "Create a rectangular plate that is 89 mm long, 49 mm wide and 3 mm thick with 6 through-holes, each 12 mm in diameter. The hole centers are located at (-25, -8), (0, -8), (25, -8), (-25, 8), (0, 8) and (25, 8) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 89,
+      "width": 49,
+      "thickness": 3,
+      "holes": [
+        {
+          "diameter": 12,
+          "center": [
+            -25,
+            -8
+          ]
+        },
+        {
+          "diameter": 12,
+          "center": [
+            0,
+            -8
+          ]
+        },
+        {
+          "diameter": 12,
+          "center": [
+            25,
+            -8
+          ]
+        },
+        {
+          "diameter": 12,
+          "center": [
+            -25,
+            8
+          ]
+        },
+        {
+          "diameter": 12,
+          "center": [
+            0,
+            8
+          ]
+        },
+        {
+          "diameter": 12,
+          "center": [
+            25,
+            8
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(89, 49, 3)\nr = r.faces(\">Z\").workplane().pushPoints([(-25, -8), (0, -8), (25, -8), (-25, 8), (0, 8), (25, 8)]).hole(12)\n"
+  },
+  {
+    "id": "d058",
+    "category": "three_row",
+    "prompt": "Create a rectangular plate that is 114 mm long, 34 mm wide and 4 mm thick with 3 holes of 6.5 mm diameter drilled all the way through. Put the hole centers at (-9, 0), (0, 0) and (9, 0) mm relative to the center of the plate.",
+    "spec": {
+      "length": 114,
+      "width": 34,
+      "thickness": 4,
+      "holes": [
+        {
+          "diameter": 6.5,
+          "center": [
+            -9,
+            0
+          ]
+        },
+        {
+          "diameter": 6.5,
+          "center": [
+            0,
+            0
+          ]
+        },
+        {
+          "diameter": 6.5,
+          "center": [
+            9,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(114, 34, 4)\nr = r.faces(\">Z\").workplane().pushPoints([(-9, 0), (0, 0), (9, 0)]).hole(6.5)\n"
+  },
+  {
+    "id": "d059",
+    "category": "no_holes",
+    "prompt": "Create a rectangular plate that is 84 mm long, 21 mm wide and 12 mm thick with no holes at all.",
+    "spec": {
+      "length": 84,
+      "width": 21,
+      "thickness": 12,
+      "holes": []
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(84, 21, 12)\n"
+  },
+  {
+    "id": "d060",
+    "category": "no_holes",
+    "prompt": "Create a rectangular plate that is 110 mm long, 47 mm wide and 2 mm thick with no holes at all.",
+    "spec": {
+      "length": 110,
+      "width": 47,
+      "thickness": 2,
+      "holes": []
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(110, 47, 2)\n"
+  },
+  {
+    "id": "d061",
+    "category": "four_corners",
+    "prompt": "Design a 10 mm thick rectangular plate, 55 mm in length and 46 mm in width with 4 holes of 10 mm diameter drilled all the way through. Put the hole centers at (-7, -6), (7, -6), (-7, 6) and (7, 6) mm relative to the center of the plate.",
+    "spec": {
+      "length": 55,
+      "width": 46,
+      "thickness": 10,
+      "holes": [
+        {
+          "diameter": 10,
+          "center": [
+            -7,
+            -6
+          ]
+        },
+        {
+          "diameter": 10,
+          "center": [
+            7,
+            -6
+          ]
+        },
+        {
+          "diameter": 10,
+          "center": [
+            -7,
+            6
+          ]
+        },
+        {
+          "diameter": 10,
+          "center": [
+            7,
+            6
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(55, 46, 10)\nr = r.faces(\">Z\").workplane().pushPoints([(-7, -6), (7, -6), (-7, 6), (7, 6)]).hole(10)\n"
+  },
+  {
+    "id": "d062",
+    "category": "four_corners",
+    "prompt": "Create a rectangular plate that is 114 mm long, 29 mm wide and 5 mm thick with 4 through-holes of 4.5 mm diameter. The hole centers are located at (-32, -6), (32, -6), (-32, 6) and (32, 6) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 114,
+      "width": 29,
+      "thickness": 5,
+      "holes": [
+        {
+          "diameter": 4.5,
+          "center": [
+            -32,
+            -6
+          ]
+        },
+        {
+          "diameter": 4.5,
+          "center": [
+            32,
+            -6
+          ]
+        },
+        {
+          "diameter": 4.5,
+          "center": [
+            -32,
+            6
+          ]
+        },
+        {
+          "diameter": 4.5,
+          "center": [
+            32,
+            6
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(114, 29, 5)\nr = r.faces(\">Z\").workplane().pushPoints([(-32, -6), (32, -6), (-32, 6), (32, 6)]).hole(4.5)\n"
+  },
+  {
+    "id": "d063",
+    "category": "two_y",
+    "prompt": "I need a flat rectangular plate that is 83 mm by 65 mm and 10 mm thick with 2 holes of 6.5 mm diameter drilled all the way through. Put the hole centers at (-10, -26) and (-10, 25) mm relative to the center of the plate.",
+    "spec": {
+      "length": 83,
+      "width": 65,
+      "thickness": 10,
+      "holes": [
+        {
+          "diameter": 6.5,
+          "center": [
+            -10,
+            -26
+          ]
+        },
+        {
+          "diameter": 6.5,
+          "center": [
+            -10,
+            25
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(83, 65, 10)\nr = r.faces(\">Z\").workplane().pushPoints([(-10, -26), (-10, 25)]).hole(6.5)\n"
+  },
+  {
+    "id": "d064",
+    "category": "one_offset",
+    "prompt": "I need a flat rectangular plate that is 115 mm by 77 mm and 12 mm thick with one 4.5 mm through-hole. Put the hole center at (26, 27) mm relative to the center of the plate.",
+    "spec": {
+      "length": 115,
+      "width": 77,
+      "thickness": 12,
+      "holes": [
+        {
+          "diameter": 4.5,
+          "center": [
+            26,
+            27
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(115, 77, 12)\nr = r.faces(\">Z\").workplane().pushPoints([(26, 27)]).hole(4.5)\n"
+  },
+  {
+    "id": "d065",
+    "category": "three_row",
+    "prompt": "Make a 78 x 40 x 12 mm rectangular plate with 3 holes of 10 mm diameter drilled all the way through. The hole centers are located at (-12, 0), (0, 0) and (12, 0) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 78,
+      "width": 40,
+      "thickness": 12,
+      "holes": [
+        {
+          "diameter": 10,
+          "center": [
+            -12,
+            0
+          ]
+        },
+        {
+          "diameter": 10,
+          "center": [
+            0,
+            0
+          ]
+        },
+        {
+          "diameter": 10,
+          "center": [
+            12,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(78, 40, 12)\nr = r.faces(\">Z\").workplane().pushPoints([(-12, 0), (0, 0), (12, 0)]).hole(10)\n"
+  },
+  {
+    "id": "d066",
+    "category": "two_x",
+    "prompt": "Make a 99 x 69 x 3 mm rectangular plate with 2 through-holes, each 12 mm in diameter. The hole centers are located at (-30, 0) and (20, 0) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 99,
+      "width": 69,
+      "thickness": 3,
+      "holes": [
+        {
+          "diameter": 12,
+          "center": [
+            -30,
+            0
+          ]
+        },
+        {
+          "diameter": 12,
+          "center": [
+            20,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(99, 69, 3)\nr = r.faces(\">Z\").workplane().pushPoints([(-30, 0), (20, 0)]).hole(12)\n"
+  },
+  {
+    "id": "d067",
+    "category": "two_x",
+    "prompt": "I need a flat rectangular plate that is 86 mm by 41 mm and 8 mm thick with 2 through-holes of 5 mm diameter. Put the hole centers at (-10, 0) and (2, 0) mm relative to the center of the plate.",
+    "spec": {
+      "length": 86,
+      "width": 41,
+      "thickness": 8,
+      "holes": [
+        {
+          "diameter": 5,
+          "center": [
+            -10,
+            0
+          ]
+        },
+        {
+          "diameter": 5,
+          "center": [
+            2,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(86, 41, 8)\nr = r.faces(\">Z\").workplane().pushPoints([(-10, 0), (2, 0)]).hole(5)\n"
+  },
+  {
+    "id": "d068",
+    "category": "no_holes",
+    "prompt": "Make a 103 x 57 x 12 mm rectangular plate with no holes.",
+    "spec": {
+      "length": 103,
+      "width": 57,
+      "thickness": 12,
+      "holes": []
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(103, 57, 12)\n"
+  },
+  {
+    "id": "d069",
+    "category": "no_holes",
+    "prompt": "Design a 8 mm thick rectangular plate, 108 mm in length and 47 mm in width with no holes.",
+    "spec": {
+      "length": 108,
+      "width": 47,
+      "thickness": 8,
+      "holes": []
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(108, 47, 8)\n"
+  },
+  {
+    "id": "d070",
+    "category": "one_offset",
+    "prompt": "I need a flat rectangular plate that is 63 mm by 47 mm and 3 mm thick with one 6 mm through-hole. Put the hole center at (-24, -12) mm relative to the center of the plate.",
+    "spec": {
+      "length": 63,
+      "width": 47,
+      "thickness": 3,
+      "holes": [
+        {
+          "diameter": 6,
+          "center": [
+            -24,
+            -12
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(63, 47, 3)\nr = r.faces(\">Z\").workplane().pushPoints([(-24, -12)]).hole(6)\n"
+  },
+  {
+    "id": "d071",
+    "category": "one_offset",
+    "prompt": "Make a 64 x 37 x 2 mm rectangular plate with one 4 mm through-hole. Put the hole center at (5, 1) mm relative to the center of the plate.",
+    "spec": {
+      "length": 64,
+      "width": 37,
+      "thickness": 2,
+      "holes": [
+        {
+          "diameter": 4,
+          "center": [
+            5,
+            1
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(64, 37, 2)\nr = r.faces(\">Z\").workplane().pushPoints([(5, 1)]).hole(4)\n"
+  },
+  {
+    "id": "d072",
+    "category": "two_x",
+    "prompt": "Create a rectangular plate that is 83 mm long, 38 mm wide and 6 mm thick with 2 through-holes, each 6 mm in diameter. The hole centers are located at (-2, 7) and (16, 7) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 83,
+      "width": 38,
+      "thickness": 6,
+      "holes": [
+        {
+          "diameter": 6,
+          "center": [
+            -2,
+            7
+          ]
+        },
+        {
+          "diameter": 6,
+          "center": [
+            16,
+            7
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(83, 38, 6)\nr = r.faces(\">Z\").workplane().pushPoints([(-2, 7), (16, 7)]).hole(6)\n"
+  },
+  {
+    "id": "d073",
+    "category": "one_offset",
+    "prompt": "Create a rectangular plate that is 50 mm long, 46 mm wide and 3 mm thick with one 8 mm through-hole. Put the hole center at (-6, 14) mm relative to the center of the plate.",
+    "spec": {
+      "length": 50,
+      "width": 46,
+      "thickness": 3,
+      "holes": [
+        {
+          "diameter": 8,
+          "center": [
+            -6,
+            14
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(50, 46, 3)\nr = r.faces(\">Z\").workplane().pushPoints([(-6, 14)]).hole(8)\n"
+  },
+  {
+    "id": "d074",
+    "category": "three_row",
+    "prompt": "Make a 91 x 65 x 4 mm rectangular plate with 3 holes of 6 mm diameter drilled all the way through. The hole centers are located at (-9, 0), (0, 0) and (9, 0) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 91,
+      "width": 65,
+      "thickness": 4,
+      "holes": [
+        {
+          "diameter": 6,
+          "center": [
+            -9,
+            0
+          ]
+        },
+        {
+          "diameter": 6,
+          "center": [
+            0,
+            0
+          ]
+        },
+        {
+          "diameter": 6,
+          "center": [
+            9,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(91, 65, 4)\nr = r.faces(\">Z\").workplane().pushPoints([(-9, 0), (0, 0), (9, 0)]).hole(6)\n"
+  },
+  {
+    "id": "d075",
+    "category": "three_row",
+    "prompt": "Create a rectangular plate that is 40 mm long, 27 mm wide and 10 mm thick with 3 holes of 8 mm diameter drilled all the way through. Put the hole centers at (-13, 0), (0, 0) and (13, 0) mm relative to the center of the plate.",
+    "spec": {
+      "length": 40,
+      "width": 27,
+      "thickness": 10,
+      "holes": [
+        {
+          "diameter": 8,
+          "center": [
+            -13,
+            0
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            0,
+            0
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            13,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(40, 27, 10)\nr = r.faces(\">Z\").workplane().pushPoints([(-13, 0), (0, 0), (13, 0)]).hole(8)\n"
+  },
+  {
+    "id": "d076",
+    "category": "three_row",
+    "prompt": "I need a flat rectangular plate that is 104 mm by 60 mm and 6 mm thick with 3 holes of 10 mm diameter drilled all the way through. The hole centers are located at (-12, 0), (0, 0) and (12, 0) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 104,
+      "width": 60,
+      "thickness": 6,
+      "holes": [
+        {
+          "diameter": 10,
+          "center": [
+            -12,
+            0
+          ]
+        },
+        {
+          "diameter": 10,
+          "center": [
+            0,
+            0
+          ]
+        },
+        {
+          "diameter": 10,
+          "center": [
+            12,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(104, 60, 6)\nr = r.faces(\">Z\").workplane().pushPoints([(-12, 0), (0, 0), (12, 0)]).hole(10)\n"
+  },
+  {
+    "id": "d077",
+    "category": "no_holes",
+    "prompt": "Make a 71 x 45 x 10 mm rectangular plate without holes.",
+    "spec": {
+      "length": 71,
+      "width": 45,
+      "thickness": 10,
+      "holes": []
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(71, 45, 10)\n"
+  },
+  {
+    "id": "d078",
+    "category": "three_row",
+    "prompt": "Create a rectangular plate that is 107 mm long, 34 mm wide and 10 mm thick with 3 through-holes of 10 mm diameter. Put the hole centers at (-12, 0), (0, 0) and (12, 0) mm relative to the center of the plate.",
+    "spec": {
+      "length": 107,
+      "width": 34,
+      "thickness": 10,
+      "holes": [
+        {
+          "diameter": 10,
+          "center": [
+            -12,
+            0
+          ]
+        },
+        {
+          "diameter": 10,
+          "center": [
+            0,
+            0
+          ]
+        },
+        {
+          "diameter": 10,
+          "center": [
+            12,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(107, 34, 10)\nr = r.faces(\">Z\").workplane().pushPoints([(-12, 0), (0, 0), (12, 0)]).hole(10)\n"
+  },
+  {
+    "id": "d079",
+    "category": "three_row",
+    "prompt": "Design a 3 mm thick rectangular plate, 102 mm in length and 70 mm in width with 3 through-holes, each 6.5 mm in diameter. Put the hole centers at (-9, 0), (0, 0) and (9, 0) mm relative to the center of the plate.",
+    "spec": {
+      "length": 102,
+      "width": 70,
+      "thickness": 3,
+      "holes": [
+        {
+          "diameter": 6.5,
+          "center": [
+            -9,
+            0
+          ]
+        },
+        {
+          "diameter": 6.5,
+          "center": [
+            0,
+            0
+          ]
+        },
+        {
+          "diameter": 6.5,
+          "center": [
+            9,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(102, 70, 3)\nr = r.faces(\">Z\").workplane().pushPoints([(-9, 0), (0, 0), (9, 0)]).hole(6.5)\n"
+  },
+  {
+    "id": "d080",
+    "category": "two_x",
+    "prompt": "Make a 50 x 39 x 5 mm rectangular plate with 2 through-holes, each 4 mm in diameter. The hole centers are located at (-13, 0) and (9, 0) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 50,
+      "width": 39,
+      "thickness": 5,
+      "holes": [
+        {
+          "diameter": 4,
+          "center": [
+            -13,
+            0
+          ]
+        },
+        {
+          "diameter": 4,
+          "center": [
+            9,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(50, 39, 5)\nr = r.faces(\">Z\").workplane().pushPoints([(-13, 0), (9, 0)]).hole(4)\n"
+  },
+  {
+    "id": "d081",
+    "category": "no_holes",
+    "prompt": "Create a rectangular plate that is 59 mm long, 25 mm wide and 4 mm thick with no holes at all.",
+    "spec": {
+      "length": 59,
+      "width": 25,
+      "thickness": 4,
+      "holes": []
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(59, 25, 4)\n"
+  },
+  {
+    "id": "d082",
+    "category": "one_center",
+    "prompt": "Make a 112 x 29 x 3 mm rectangular plate with one 6.5 mm through-hole at its center.",
+    "spec": {
+      "length": 112,
+      "width": 29,
+      "thickness": 3,
+      "holes": [
+        {
+          "diameter": 6.5,
+          "center": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(112, 29, 3)\nr = r.faces(\">Z\").workplane().pushPoints([(0, 0)]).hole(6.5)\n"
+  },
+  {
+    "id": "d083",
+    "category": "one_center",
+    "prompt": "Design a 12 mm thick rectangular plate, 54 mm in length and 51 mm in width with one 10 mm through-hole at its center.",
+    "spec": {
+      "length": 54,
+      "width": 51,
+      "thickness": 12,
+      "holes": [
+        {
+          "diameter": 10,
+          "center": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(54, 51, 12)\nr = r.faces(\">Z\").workplane().pushPoints([(0, 0)]).hole(10)\n"
+  },
+  {
+    "id": "d084",
+    "category": "three_row",
+    "prompt": "Make a 78 x 66 x 6 mm rectangular plate with 3 holes of 8 mm diameter drilled all the way through. Put the hole centers at (-10, 0), (0, 0) and (10, 0) mm relative to the center of the plate.",
+    "spec": {
+      "length": 78,
+      "width": 66,
+      "thickness": 6,
+      "holes": [
+        {
+          "diameter": 8,
+          "center": [
+            -10,
+            0
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            0,
+            0
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            10,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(78, 66, 6)\nr = r.faces(\">Z\").workplane().pushPoints([(-10, 0), (0, 0), (10, 0)]).hole(8)\n"
+  },
+  {
+    "id": "d085",
+    "category": "four_corners",
+    "prompt": "Create a rectangular plate that is 101 mm long, 49 mm wide and 4 mm thick with 4 holes of 10 mm diameter drilled all the way through. Put the hole centers at (-21, -13), (21, -13), (-21, 13) and (21, 13) mm relative to the center of the plate.",
+    "spec": {
+      "length": 101,
+      "width": 49,
+      "thickness": 4,
+      "holes": [
+        {
+          "diameter": 10,
+          "center": [
+            -21,
+            -13
+          ]
+        },
+        {
+          "diameter": 10,
+          "center": [
+            21,
+            -13
+          ]
+        },
+        {
+          "diameter": 10,
+          "center": [
+            -21,
+            13
+          ]
+        },
+        {
+          "diameter": 10,
+          "center": [
+            21,
+            13
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(101, 49, 4)\nr = r.faces(\">Z\").workplane().pushPoints([(-21, -13), (21, -13), (-21, 13), (21, 13)]).hole(10)\n"
+  },
+  {
+    "id": "d086",
+    "category": "two_x",
+    "prompt": "Make a 94 x 76 x 2 mm rectangular plate with 2 holes of 8 mm diameter drilled all the way through. The hole centers are located at (-30, 29) and (-14, 29) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 94,
+      "width": 76,
+      "thickness": 2,
+      "holes": [
+        {
+          "diameter": 8,
+          "center": [
+            -30,
+            29
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            -14,
+            29
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(94, 76, 2)\nr = r.faces(\">Z\").workplane().pushPoints([(-30, 29), (-14, 29)]).hole(8)\n"
+  },
+  {
+    "id": "d087",
+    "category": "two_x",
+    "prompt": "Create a rectangular plate that is 62 mm long, 41 mm wide and 3 mm thick with 2 through-holes of 6.5 mm diameter. The hole centers are located at (-8, 0) and (12, 0) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 62,
+      "width": 41,
+      "thickness": 3,
+      "holes": [
+        {
+          "diameter": 6.5,
+          "center": [
+            -8,
+            0
+          ]
+        },
+        {
+          "diameter": 6.5,
+          "center": [
+            12,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(62, 41, 3)\nr = r.faces(\">Z\").workplane().pushPoints([(-8, 0), (12, 0)]).hole(6.5)\n"
+  },
+  {
+    "id": "d088",
+    "category": "two_y",
+    "prompt": "I need a flat rectangular plate that is 97 mm by 55 mm and 3 mm thick with 2 holes of 6 mm diameter drilled all the way through. Put the hole centers at (38, -5) and (38, 3) mm relative to the center of the plate.",
+    "spec": {
+      "length": 97,
+      "width": 55,
+      "thickness": 3,
+      "holes": [
+        {
+          "diameter": 6,
+          "center": [
+            38,
+            -5
+          ]
+        },
+        {
+          "diameter": 6,
+          "center": [
+            38,
+            3
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(97, 55, 3)\nr = r.faces(\">Z\").workplane().pushPoints([(38, -5), (38, 3)]).hole(6)\n"
+  },
+  {
+    "id": "d089",
+    "category": "four_corners",
+    "prompt": "Design a 4 mm thick rectangular plate, 46 mm in length and 31 mm in width with 4 holes of 4 mm diameter drilled all the way through. The hole centers are located at (-12, -10), (12, -10), (-12, 10) and (12, 10) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 46,
+      "width": 31,
+      "thickness": 4,
+      "holes": [
+        {
+          "diameter": 4,
+          "center": [
+            -12,
+            -10
+          ]
+        },
+        {
+          "diameter": 4,
+          "center": [
+            12,
+            -10
+          ]
+        },
+        {
+          "diameter": 4,
+          "center": [
+            -12,
+            10
+          ]
+        },
+        {
+          "diameter": 4,
+          "center": [
+            12,
+            10
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(46, 31, 4)\nr = r.faces(\">Z\").workplane().pushPoints([(-12, -10), (12, -10), (-12, 10), (12, 10)]).hole(4)\n"
+  },
+  {
+    "id": "d090",
+    "category": "four_corners",
+    "prompt": "Make a 46 x 42 x 2 mm rectangular plate with 4 through-holes, each 3 mm in diameter. The hole centers are located at (-4, -3), (4, -3), (-4, 3) and (4, 3) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 46,
+      "width": 42,
+      "thickness": 2,
+      "holes": [
+        {
+          "diameter": 3,
+          "center": [
+            -4,
+            -3
+          ]
+        },
+        {
+          "diameter": 3,
+          "center": [
+            4,
+            -3
+          ]
+        },
+        {
+          "diameter": 3,
+          "center": [
+            -4,
+            3
+          ]
+        },
+        {
+          "diameter": 3,
+          "center": [
+            4,
+            3
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(46, 42, 2)\nr = r.faces(\">Z\").workplane().pushPoints([(-4, -3), (4, -3), (-4, 3), (4, 3)]).hole(3)\n"
+  },
+  {
+    "id": "d091",
+    "category": "three_row",
+    "prompt": "Design a 5 mm thick rectangular plate, 100 mm in length and 61 mm in width with 3 through-holes, each 4.5 mm in diameter. The hole centers are located at (-7, 0), (0, 0) and (7, 0) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 100,
+      "width": 61,
+      "thickness": 5,
+      "holes": [
+        {
+          "diameter": 4.5,
+          "center": [
+            -7,
+            0
+          ]
+        },
+        {
+          "diameter": 4.5,
+          "center": [
+            0,
+            0
+          ]
+        },
+        {
+          "diameter": 4.5,
+          "center": [
+            7,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(100, 61, 5)\nr = r.faces(\">Z\").workplane().pushPoints([(-7, 0), (0, 0), (7, 0)]).hole(4.5)\n"
+  },
+  {
+    "id": "d092",
+    "category": "four_corners",
+    "prompt": "I need a flat rectangular plate that is 119 mm by 61 mm and 8 mm thick with 4 holes of 3 mm diameter drilled all the way through. The hole centers are located at (-12, -22), (12, -22), (-12, 22) and (12, 22) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 119,
+      "width": 61,
+      "thickness": 8,
+      "holes": [
+        {
+          "diameter": 3,
+          "center": [
+            -12,
+            -22
+          ]
+        },
+        {
+          "diameter": 3,
+          "center": [
+            12,
+            -22
+          ]
+        },
+        {
+          "diameter": 3,
+          "center": [
+            -12,
+            22
+          ]
+        },
+        {
+          "diameter": 3,
+          "center": [
+            12,
+            22
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(119, 61, 8)\nr = r.faces(\">Z\").workplane().pushPoints([(-12, -22), (12, -22), (-12, 22), (12, 22)]).hole(3)\n"
+  },
+  {
+    "id": "d093",
+    "category": "one_offset",
+    "prompt": "I need a flat rectangular plate that is 83 mm by 33 mm and 12 mm thick with one 3 mm through-hole. Put the hole center at (24, 8) mm relative to the center of the plate.",
+    "spec": {
+      "length": 83,
+      "width": 33,
+      "thickness": 12,
+      "holes": [
+        {
+          "diameter": 3,
+          "center": [
+            24,
+            8
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(83, 33, 12)\nr = r.faces(\">Z\").workplane().pushPoints([(24, 8)]).hole(3)\n"
+  },
+  {
+    "id": "d094",
+    "category": "six_grid",
+    "prompt": "I need a flat rectangular plate that is 46 mm by 28 mm and 12 mm thick with 6 through-holes of 3 mm diameter. Put the hole centers at (-6, -4), (0, -4), (6, -4), (-6, 4), (0, 4) and (6, 4) mm relative to the center of the plate.",
+    "spec": {
+      "length": 46,
+      "width": 28,
+      "thickness": 12,
+      "holes": [
+        {
+          "diameter": 3,
+          "center": [
+            -6,
+            -4
+          ]
+        },
+        {
+          "diameter": 3,
+          "center": [
+            0,
+            -4
+          ]
+        },
+        {
+          "diameter": 3,
+          "center": [
+            6,
+            -4
+          ]
+        },
+        {
+          "diameter": 3,
+          "center": [
+            -6,
+            4
+          ]
+        },
+        {
+          "diameter": 3,
+          "center": [
+            0,
+            4
+          ]
+        },
+        {
+          "diameter": 3,
+          "center": [
+            6,
+            4
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(46, 28, 12)\nr = r.faces(\">Z\").workplane().pushPoints([(-6, -4), (0, -4), (6, -4), (-6, 4), (0, 4), (6, 4)]).hole(3)\n"
+  },
+  {
+    "id": "d095",
+    "category": "no_holes",
+    "prompt": "Make a 114 x 56 x 5 mm rectangular plate with no holes at all.",
+    "spec": {
+      "length": 114,
+      "width": 56,
+      "thickness": 5,
+      "holes": []
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(114, 56, 5)\n"
+  },
+  {
+    "id": "d096",
+    "category": "three_row",
+    "prompt": "Design a 10 mm thick rectangular plate, 75 mm in length and 33 mm in width with 3 through-holes, each 10 mm in diameter. Put the hole centers at (-12, 0), (0, 0) and (12, 0) mm relative to the center of the plate.",
+    "spec": {
+      "length": 75,
+      "width": 33,
+      "thickness": 10,
+      "holes": [
+        {
+          "diameter": 10,
+          "center": [
+            -12,
+            0
+          ]
+        },
+        {
+          "diameter": 10,
+          "center": [
+            0,
+            0
+          ]
+        },
+        {
+          "diameter": 10,
+          "center": [
+            12,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(75, 33, 10)\nr = r.faces(\">Z\").workplane().pushPoints([(-12, 0), (0, 0), (12, 0)]).hole(10)\n"
+  },
+  {
+    "id": "d097",
+    "category": "one_offset",
+    "prompt": "Design a 10 mm thick rectangular plate, 73 mm in length and 54 mm in width with one 4.5 mm through-hole. Put the hole center at (-28, 1) mm relative to the center of the plate.",
+    "spec": {
+      "length": 73,
+      "width": 54,
+      "thickness": 10,
+      "holes": [
+        {
+          "diameter": 4.5,
+          "center": [
+            -28,
+            1
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(73, 54, 10)\nr = r.faces(\">Z\").workplane().pushPoints([(-28, 1)]).hole(4.5)\n"
+  },
+  {
+    "id": "d098",
+    "category": "four_corners",
+    "prompt": "Design a 12 mm thick rectangular plate, 60 mm in length and 40 mm in width with 4 through-holes, each 10 mm in diameter. The hole centers are located at (-15, -12), (15, -12), (-15, 12) and (15, 12) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 60,
+      "width": 40,
+      "thickness": 12,
+      "holes": [
+        {
+          "diameter": 10,
+          "center": [
+            -15,
+            -12
+          ]
+        },
+        {
+          "diameter": 10,
+          "center": [
+            15,
+            -12
+          ]
+        },
+        {
+          "diameter": 10,
+          "center": [
+            -15,
+            12
+          ]
+        },
+        {
+          "diameter": 10,
+          "center": [
+            15,
+            12
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(60, 40, 12)\nr = r.faces(\">Z\").workplane().pushPoints([(-15, -12), (15, -12), (-15, 12), (15, 12)]).hole(10)\n"
+  },
+  {
+    "id": "d099",
+    "category": "two_y",
+    "prompt": "Design a 6 mm thick rectangular plate, 118 mm in length and 68 mm in width with 2 through-holes of 4.5 mm diameter. The hole centers are located at (0, -11) and (0, 11) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 118,
+      "width": 68,
+      "thickness": 6,
+      "holes": [
+        {
+          "diameter": 4.5,
+          "center": [
+            0,
+            -11
+          ]
+        },
+        {
+          "diameter": 4.5,
+          "center": [
+            0,
+            11
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(118, 68, 6)\nr = r.faces(\">Z\").workplane().pushPoints([(0, -11), (0, 11)]).hole(4.5)\n"
+  },
+  {
+    "id": "d100",
+    "category": "two_x",
+    "prompt": "I need a flat rectangular plate that is 47 mm by 35 mm and 6 mm thick with 2 through-holes, each 4 mm in diameter. The hole centers are located at (0, 9) and (13, 9) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 47,
+      "width": 35,
+      "thickness": 6,
+      "holes": [
+        {
+          "diameter": 4,
+          "center": [
+            0,
+            9
+          ]
+        },
+        {
+          "diameter": 4,
+          "center": [
+            13,
+            9
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(47, 35, 6)\nr = r.faces(\">Z\").workplane().pushPoints([(0, 9), (13, 9)]).hole(4)\n"
+  },
+  {
+    "id": "d101",
+    "category": "no_holes",
+    "prompt": "Design a 2 mm thick rectangular plate, 48 mm in length and 38 mm in width with no holes at all.",
+    "spec": {
+      "length": 48,
+      "width": 38,
+      "thickness": 2,
+      "holes": []
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(48, 38, 2)\n"
+  },
+  {
+    "id": "d102",
+    "category": "no_holes",
+    "prompt": "Create a rectangular plate that is 108 mm long, 26 mm wide and 8 mm thick without holes.",
+    "spec": {
+      "length": 108,
+      "width": 26,
+      "thickness": 8,
+      "holes": []
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(108, 26, 8)\n"
+  },
+  {
+    "id": "d103",
+    "category": "two_y",
+    "prompt": "Make a 117 x 79 x 12 mm rectangular plate with 2 through-holes, each 5 mm in diameter. Put the hole centers at (0, -27) and (0, 34) mm relative to the center of the plate.",
+    "spec": {
+      "length": 117,
+      "width": 79,
+      "thickness": 12,
+      "holes": [
+        {
+          "diameter": 5,
+          "center": [
+            0,
+            -27
+          ]
+        },
+        {
+          "diameter": 5,
+          "center": [
+            0,
+            34
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(117, 79, 12)\nr = r.faces(\">Z\").workplane().pushPoints([(0, -27), (0, 34)]).hole(5)\n"
+  },
+  {
+    "id": "d104",
+    "category": "four_corners",
+    "prompt": "Design a 10 mm thick rectangular plate, 100 mm in length and 69 mm in width with 4 through-holes of 12 mm diameter. Put the hole centers at (-13, -9), (13, -9), (-13, 9) and (13, 9) mm relative to the center of the plate.",
+    "spec": {
+      "length": 100,
+      "width": 69,
+      "thickness": 10,
+      "holes": [
+        {
+          "diameter": 12,
+          "center": [
+            -13,
+            -9
+          ]
+        },
+        {
+          "diameter": 12,
+          "center": [
+            13,
+            -9
+          ]
+        },
+        {
+          "diameter": 12,
+          "center": [
+            -13,
+            9
+          ]
+        },
+        {
+          "diameter": 12,
+          "center": [
+            13,
+            9
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(100, 69, 10)\nr = r.faces(\">Z\").workplane().pushPoints([(-13, -9), (13, -9), (-13, 9), (13, 9)]).hole(12)\n"
+  },
+  {
+    "id": "d105",
+    "category": "four_corners",
+    "prompt": "I need a flat rectangular plate that is 114 mm by 20 mm and 2 mm thick with 4 holes of 5 mm diameter drilled all the way through. Put the hole centers at (-8, -4), (8, -4), (-8, 4) and (8, 4) mm relative to the center of the plate.",
+    "spec": {
+      "length": 114,
+      "width": 20,
+      "thickness": 2,
+      "holes": [
+        {
+          "diameter": 5,
+          "center": [
+            -8,
+            -4
+          ]
+        },
+        {
+          "diameter": 5,
+          "center": [
+            8,
+            -4
+          ]
+        },
+        {
+          "diameter": 5,
+          "center": [
+            -8,
+            4
+          ]
+        },
+        {
+          "diameter": 5,
+          "center": [
+            8,
+            4
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(114, 20, 2)\nr = r.faces(\">Z\").workplane().pushPoints([(-8, -4), (8, -4), (-8, 4), (8, 4)]).hole(5)\n"
+  },
+  {
+    "id": "d106",
+    "category": "four_corners",
+    "prompt": "Design a 12 mm thick rectangular plate, 78 mm in length and 32 mm in width with 4 holes of 5 mm diameter drilled all the way through. Put the hole centers at (-20, -4), (20, -4), (-20, 4) and (20, 4) mm relative to the center of the plate.",
+    "spec": {
+      "length": 78,
+      "width": 32,
+      "thickness": 12,
+      "holes": [
+        {
+          "diameter": 5,
+          "center": [
+            -20,
+            -4
+          ]
+        },
+        {
+          "diameter": 5,
+          "center": [
+            20,
+            -4
+          ]
+        },
+        {
+          "diameter": 5,
+          "center": [
+            -20,
+            4
+          ]
+        },
+        {
+          "diameter": 5,
+          "center": [
+            20,
+            4
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(78, 32, 12)\nr = r.faces(\">Z\").workplane().pushPoints([(-20, -4), (20, -4), (-20, 4), (20, 4)]).hole(5)\n"
+  },
+  {
+    "id": "d107",
+    "category": "two_x",
+    "prompt": "Design a 5 mm thick rectangular plate, 56 mm in length and 52 mm in width with 2 holes of 4 mm diameter drilled all the way through. The hole centers are located at (-8, 0) and (1, 0) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 56,
+      "width": 52,
+      "thickness": 5,
+      "holes": [
+        {
+          "diameter": 4,
+          "center": [
+            -8,
+            0
+          ]
+        },
+        {
+          "diameter": 4,
+          "center": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(56, 52, 5)\nr = r.faces(\">Z\").workplane().pushPoints([(-8, 0), (1, 0)]).hole(4)\n"
+  },
+  {
+    "id": "d108",
+    "category": "two_x",
+    "prompt": "Make a 82 x 44 x 3 mm rectangular plate with 2 through-holes, each 10 mm in diameter. Put the hole centers at (-33, 0) and (31, 0) mm relative to the center of the plate.",
+    "spec": {
+      "length": 82,
+      "width": 44,
+      "thickness": 3,
+      "holes": [
+        {
+          "diameter": 10,
+          "center": [
+            -33,
+            0
+          ]
+        },
+        {
+          "diameter": 10,
+          "center": [
+            31,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(82, 44, 3)\nr = r.faces(\">Z\").workplane().pushPoints([(-33, 0), (31, 0)]).hole(10)\n"
+  },
+  {
+    "id": "d109",
+    "category": "two_x",
+    "prompt": "Make a 49 x 46 x 12 mm rectangular plate with 2 through-holes of 6 mm diameter. The hole centers are located at (-14, 0) and (-5, 0) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 49,
+      "width": 46,
+      "thickness": 12,
+      "holes": [
+        {
+          "diameter": 6,
+          "center": [
+            -14,
+            0
+          ]
+        },
+        {
+          "diameter": 6,
+          "center": [
+            -5,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(49, 46, 12)\nr = r.faces(\">Z\").workplane().pushPoints([(-14, 0), (-5, 0)]).hole(6)\n"
+  },
+  {
+    "id": "d110",
+    "category": "four_corners",
+    "prompt": "Design a 10 mm thick rectangular plate, 71 mm in length and 44 mm in width with 4 through-holes, each 8 mm in diameter. Put the hole centers at (-24, -8), (24, -8), (-24, 8) and (24, 8) mm relative to the center of the plate.",
+    "spec": {
+      "length": 71,
+      "width": 44,
+      "thickness": 10,
+      "holes": [
+        {
+          "diameter": 8,
+          "center": [
+            -24,
+            -8
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            24,
+            -8
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            -24,
+            8
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            24,
+            8
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(71, 44, 10)\nr = r.faces(\">Z\").workplane().pushPoints([(-24, -8), (24, -8), (-24, 8), (24, 8)]).hole(8)\n"
+  },
+  {
+    "id": "d111",
+    "category": "two_x",
+    "prompt": "Design a 6 mm thick rectangular plate, 116 mm in length and 35 mm in width with 2 through-holes of 3 mm diameter. The hole centers are located at (-33, 0) and (-19, 0) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 116,
+      "width": 35,
+      "thickness": 6,
+      "holes": [
+        {
+          "diameter": 3,
+          "center": [
+            -33,
+            0
+          ]
+        },
+        {
+          "diameter": 3,
+          "center": [
+            -19,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(116, 35, 6)\nr = r.faces(\">Z\").workplane().pushPoints([(-33, 0), (-19, 0)]).hole(3)\n"
+  },
+  {
+    "id": "d112",
+    "category": "no_holes",
+    "prompt": "Design a 12 mm thick rectangular plate, 113 mm in length and 63 mm in width with no holes at all.",
+    "spec": {
+      "length": 113,
+      "width": 63,
+      "thickness": 12,
+      "holes": []
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(113, 63, 12)\n"
+  },
+  {
+    "id": "d113",
+    "category": "one_center",
+    "prompt": "Make a 118 x 56 x 8 mm rectangular plate with one 4.5 mm through-hole at its center.",
+    "spec": {
+      "length": 118,
+      "width": 56,
+      "thickness": 8,
+      "holes": [
+        {
+          "diameter": 4.5,
+          "center": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(118, 56, 8)\nr = r.faces(\">Z\").workplane().pushPoints([(0, 0)]).hole(4.5)\n"
+  },
+  {
+    "id": "d114",
+    "category": "four_corners",
+    "prompt": "Create a rectangular plate that is 100 mm long, 63 mm wide and 4 mm thick with 4 holes of 4.5 mm diameter drilled all the way through. The hole centers are located at (-11, -15), (11, -15), (-11, 15) and (11, 15) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 100,
+      "width": 63,
+      "thickness": 4,
+      "holes": [
+        {
+          "diameter": 4.5,
+          "center": [
+            -11,
+            -15
+          ]
+        },
+        {
+          "diameter": 4.5,
+          "center": [
+            11,
+            -15
+          ]
+        },
+        {
+          "diameter": 4.5,
+          "center": [
+            -11,
+            15
+          ]
+        },
+        {
+          "diameter": 4.5,
+          "center": [
+            11,
+            15
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(100, 63, 4)\nr = r.faces(\">Z\").workplane().pushPoints([(-11, -15), (11, -15), (-11, 15), (11, 15)]).hole(4.5)\n"
+  },
+  {
+    "id": "d115",
+    "category": "three_row",
+    "prompt": "Make a 47 x 28 x 6 mm rectangular plate with 3 through-holes of 8 mm diameter. The hole centers are located at (-10, 0), (0, 0) and (10, 0) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 47,
+      "width": 28,
+      "thickness": 6,
+      "holes": [
+        {
+          "diameter": 8,
+          "center": [
+            -10,
+            0
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            0,
+            0
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            10,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(47, 28, 6)\nr = r.faces(\">Z\").workplane().pushPoints([(-10, 0), (0, 0), (10, 0)]).hole(8)\n"
+  },
+  {
+    "id": "d116",
+    "category": "two_x",
+    "prompt": "Create a rectangular plate that is 97 mm long, 59 mm wide and 4 mm thick with 2 through-holes, each 6 mm in diameter. The hole centers are located at (-26, 0) and (28, 0) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 97,
+      "width": 59,
+      "thickness": 4,
+      "holes": [
+        {
+          "diameter": 6,
+          "center": [
+            -26,
+            0
+          ]
+        },
+        {
+          "diameter": 6,
+          "center": [
+            28,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(97, 59, 4)\nr = r.faces(\">Z\").workplane().pushPoints([(-26, 0), (28, 0)]).hole(6)\n"
+  },
+  {
+    "id": "d117",
+    "category": "six_grid",
+    "prompt": "I need a flat rectangular plate that is 51 mm by 31 mm and 6 mm thick with 6 through-holes, each 6.5 mm in diameter. Put the hole centers at (-18, -9), (0, -9), (18, -9), (-18, 9), (0, 9) and (18, 9) mm relative to the center of the plate.",
+    "spec": {
+      "length": 51,
+      "width": 31,
+      "thickness": 6,
+      "holes": [
+        {
+          "diameter": 6.5,
+          "center": [
+            -18,
+            -9
+          ]
+        },
+        {
+          "diameter": 6.5,
+          "center": [
+            0,
+            -9
+          ]
+        },
+        {
+          "diameter": 6.5,
+          "center": [
+            18,
+            -9
+          ]
+        },
+        {
+          "diameter": 6.5,
+          "center": [
+            -18,
+            9
+          ]
+        },
+        {
+          "diameter": 6.5,
+          "center": [
+            0,
+            9
+          ]
+        },
+        {
+          "diameter": 6.5,
+          "center": [
+            18,
+            9
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(51, 31, 6)\nr = r.faces(\">Z\").workplane().pushPoints([(-18, -9), (0, -9), (18, -9), (-18, 9), (0, 9), (18, 9)]).hole(6.5)\n"
+  },
+  {
+    "id": "d118",
+    "category": "four_corners",
+    "prompt": "Create a rectangular plate that is 82 mm long, 71 mm wide and 3 mm thick with 4 through-holes of 12 mm diameter. Put the hole centers at (-22, -22), (22, -22), (-22, 22) and (22, 22) mm relative to the center of the plate.",
+    "spec": {
+      "length": 82,
+      "width": 71,
+      "thickness": 3,
+      "holes": [
+        {
+          "diameter": 12,
+          "center": [
+            -22,
+            -22
+          ]
+        },
+        {
+          "diameter": 12,
+          "center": [
+            22,
+            -22
+          ]
+        },
+        {
+          "diameter": 12,
+          "center": [
+            -22,
+            22
+          ]
+        },
+        {
+          "diameter": 12,
+          "center": [
+            22,
+            22
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(82, 71, 3)\nr = r.faces(\">Z\").workplane().pushPoints([(-22, -22), (22, -22), (-22, 22), (22, 22)]).hole(12)\n"
+  },
+  {
+    "id": "d119",
+    "category": "two_x",
+    "prompt": "Design a 6 mm thick rectangular plate, 41 mm in length and 22 mm in width with 2 holes of 8 mm diameter drilled all the way through. The hole centers are located at (-11, 0) and (8, 0) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 41,
+      "width": 22,
+      "thickness": 6,
+      "holes": [
+        {
+          "diameter": 8,
+          "center": [
+            -11,
+            0
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            8,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(41, 22, 6)\nr = r.faces(\">Z\").workplane().pushPoints([(-11, 0), (8, 0)]).hole(8)\n"
+  },
+  {
+    "id": "d120",
+    "category": "six_grid",
+    "prompt": "I need a flat rectangular plate that is 70 mm by 66 mm and 5 mm thick with 6 through-holes of 4.5 mm diameter. Put the hole centers at (-8, -12), (0, -12), (8, -12), (-8, 12), (0, 12) and (8, 12) mm relative to the center of the plate.",
+    "spec": {
+      "length": 70,
+      "width": 66,
+      "thickness": 5,
+      "holes": [
+        {
+          "diameter": 4.5,
+          "center": [
+            -8,
+            -12
+          ]
+        },
+        {
+          "diameter": 4.5,
+          "center": [
+            0,
+            -12
+          ]
+        },
+        {
+          "diameter": 4.5,
+          "center": [
+            8,
+            -12
+          ]
+        },
+        {
+          "diameter": 4.5,
+          "center": [
+            -8,
+            12
+          ]
+        },
+        {
+          "diameter": 4.5,
+          "center": [
+            0,
+            12
+          ]
+        },
+        {
+          "diameter": 4.5,
+          "center": [
+            8,
+            12
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(70, 66, 5)\nr = r.faces(\">Z\").workplane().pushPoints([(-8, -12), (0, -12), (8, -12), (-8, 12), (0, 12), (8, 12)]).hole(4.5)\n"
+  },
+  {
+    "id": "d121",
+    "category": "no_holes",
+    "prompt": "Design a 12 mm thick rectangular plate, 78 mm in length and 53 mm in width with no holes.",
+    "spec": {
+      "length": 78,
+      "width": 53,
+      "thickness": 12,
+      "holes": []
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(78, 53, 12)\n"
+  },
+  {
+    "id": "d122",
+    "category": "four_corners",
+    "prompt": "I need a flat rectangular plate that is 59 mm by 39 mm and 10 mm thick with 4 through-holes of 3 mm diameter. The hole centers are located at (-5, -12), (5, -12), (-5, 12) and (5, 12) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 59,
+      "width": 39,
+      "thickness": 10,
+      "holes": [
+        {
+          "diameter": 3,
+          "center": [
+            -5,
+            -12
+          ]
+        },
+        {
+          "diameter": 3,
+          "center": [
+            5,
+            -12
+          ]
+        },
+        {
+          "diameter": 3,
+          "center": [
+            -5,
+            12
+          ]
+        },
+        {
+          "diameter": 3,
+          "center": [
+            5,
+            12
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(59, 39, 10)\nr = r.faces(\">Z\").workplane().pushPoints([(-5, -12), (5, -12), (-5, 12), (5, 12)]).hole(3)\n"
+  },
+  {
+    "id": "d123",
+    "category": "three_row",
+    "prompt": "Make a 55 x 49 x 10 mm rectangular plate with 3 through-holes, each 6.5 mm in diameter. Put the hole centers at (-9, 0), (0, 0) and (9, 0) mm relative to the center of the plate.",
+    "spec": {
+      "length": 55,
+      "width": 49,
+      "thickness": 10,
+      "holes": [
+        {
+          "diameter": 6.5,
+          "center": [
+            -9,
+            0
+          ]
+        },
+        {
+          "diameter": 6.5,
+          "center": [
+            0,
+            0
+          ]
+        },
+        {
+          "diameter": 6.5,
+          "center": [
+            9,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(55, 49, 10)\nr = r.faces(\">Z\").workplane().pushPoints([(-9, 0), (0, 0), (9, 0)]).hole(6.5)\n"
+  },
+  {
+    "id": "d124",
+    "category": "two_x",
+    "prompt": "I need a flat rectangular plate that is 53 mm by 47 mm and 12 mm thick with 2 through-holes of 12 mm diameter. Put the hole centers at (-9, -2) and (8, -2) mm relative to the center of the plate.",
+    "spec": {
+      "length": 53,
+      "width": 47,
+      "thickness": 12,
+      "holes": [
+        {
+          "diameter": 12,
+          "center": [
+            -9,
+            -2
+          ]
+        },
+        {
+          "diameter": 12,
+          "center": [
+            8,
+            -2
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(53, 47, 12)\nr = r.faces(\">Z\").workplane().pushPoints([(-9, -2), (8, -2)]).hole(12)\n"
+  },
+  {
+    "id": "d125",
+    "category": "one_center",
+    "prompt": "I need a flat rectangular plate that is 76 mm by 20 mm and 4 mm thick with one 8 mm through-hole at its center.",
+    "spec": {
+      "length": 76,
+      "width": 20,
+      "thickness": 4,
+      "holes": [
+        {
+          "diameter": 8,
+          "center": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(76, 20, 4)\nr = r.faces(\">Z\").workplane().pushPoints([(0, 0)]).hole(8)\n"
+  },
+  {
+    "id": "d126",
+    "category": "no_holes",
+    "prompt": "Design a 10 mm thick rectangular plate, 75 mm in length and 65 mm in width without holes.",
+    "spec": {
+      "length": 75,
+      "width": 65,
+      "thickness": 10,
+      "holes": []
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(75, 65, 10)\n"
+  },
+  {
+    "id": "d127",
+    "category": "two_x",
+    "prompt": "Create a rectangular plate that is 86 mm long, 28 mm wide and 6 mm thick with 2 through-holes of 4 mm diameter. The hole centers are located at (-35, -2) and (12, -2) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 86,
+      "width": 28,
+      "thickness": 6,
+      "holes": [
+        {
+          "diameter": 4,
+          "center": [
+            -35,
+            -2
+          ]
+        },
+        {
+          "diameter": 4,
+          "center": [
+            12,
+            -2
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(86, 28, 6)\nr = r.faces(\">Z\").workplane().pushPoints([(-35, -2), (12, -2)]).hole(4)\n"
+  },
+  {
+    "id": "d128",
+    "category": "one_offset",
+    "prompt": "Create a rectangular plate that is 48 mm long, 34 mm wide and 8 mm thick with one 12 mm through-hole. Put the hole center at (4, 8) mm relative to the center of the plate.",
+    "spec": {
+      "length": 48,
+      "width": 34,
+      "thickness": 8,
+      "holes": [
+        {
+          "diameter": 12,
+          "center": [
+            4,
+            8
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(48, 34, 8)\nr = r.faces(\">Z\").workplane().pushPoints([(4, 8)]).hole(12)\n"
+  },
+  {
+    "id": "d129",
+    "category": "four_corners",
+    "prompt": "Create a rectangular plate that is 117 mm long, 69 mm wide and 2 mm thick with 4 holes of 12 mm diameter drilled all the way through. Put the hole centers at (-41, -19), (41, -19), (-41, 19) and (41, 19) mm relative to the center of the plate.",
+    "spec": {
+      "length": 117,
+      "width": 69,
+      "thickness": 2,
+      "holes": [
+        {
+          "diameter": 12,
+          "center": [
+            -41,
+            -19
+          ]
+        },
+        {
+          "diameter": 12,
+          "center": [
+            41,
+            -19
+          ]
+        },
+        {
+          "diameter": 12,
+          "center": [
+            -41,
+            19
+          ]
+        },
+        {
+          "diameter": 12,
+          "center": [
+            41,
+            19
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(117, 69, 2)\nr = r.faces(\">Z\").workplane().pushPoints([(-41, -19), (41, -19), (-41, 19), (41, 19)]).hole(12)\n"
+  },
+  {
+    "id": "d130",
+    "category": "three_row",
+    "prompt": "I need a flat rectangular plate that is 72 mm by 54 mm and 5 mm thick with 3 through-holes of 4.5 mm diameter. The hole centers are located at (-9, 0), (0, 0) and (9, 0) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 72,
+      "width": 54,
+      "thickness": 5,
+      "holes": [
+        {
+          "diameter": 4.5,
+          "center": [
+            -9,
+            0
+          ]
+        },
+        {
+          "diameter": 4.5,
+          "center": [
+            0,
+            0
+          ]
+        },
+        {
+          "diameter": 4.5,
+          "center": [
+            9,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(72, 54, 5)\nr = r.faces(\">Z\").workplane().pushPoints([(-9, 0), (0, 0), (9, 0)]).hole(4.5)\n"
+  },
+  {
+    "id": "d131",
+    "category": "six_grid",
+    "prompt": "Create a rectangular plate that is 55 mm long, 43 mm wide and 12 mm thick with 6 through-holes of 8 mm diameter. Put the hole centers at (-12, -12), (0, -12), (12, -12), (-12, 12), (0, 12) and (12, 12) mm relative to the center of the plate.",
+    "spec": {
+      "length": 55,
+      "width": 43,
+      "thickness": 12,
+      "holes": [
+        {
+          "diameter": 8,
+          "center": [
+            -12,
+            -12
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            0,
+            -12
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            12,
+            -12
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            -12,
+            12
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            0,
+            12
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            12,
+            12
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(55, 43, 12)\nr = r.faces(\">Z\").workplane().pushPoints([(-12, -12), (0, -12), (12, -12), (-12, 12), (0, 12), (12, 12)]).hole(8)\n"
+  },
+  {
+    "id": "d132",
+    "category": "one_offset",
+    "prompt": "Make a 91 x 29 x 12 mm rectangular plate with one 6.5 mm through-hole. Put the hole center at (-28, 0) mm relative to the center of the plate.",
+    "spec": {
+      "length": 91,
+      "width": 29,
+      "thickness": 12,
+      "holes": [
+        {
+          "diameter": 6.5,
+          "center": [
+            -28,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(91, 29, 12)\nr = r.faces(\">Z\").workplane().pushPoints([(-28, 0)]).hole(6.5)\n"
+  },
+  {
+    "id": "d133",
+    "category": "one_offset",
+    "prompt": "I need a flat rectangular plate that is 62 mm by 29 mm and 12 mm thick with one 4 mm through-hole. Put the hole center at (9, -8) mm relative to the center of the plate.",
+    "spec": {
+      "length": 62,
+      "width": 29,
+      "thickness": 12,
+      "holes": [
+        {
+          "diameter": 4,
+          "center": [
+            9,
+            -8
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(62, 29, 12)\nr = r.faces(\">Z\").workplane().pushPoints([(9, -8)]).hole(4)\n"
+  },
+  {
+    "id": "d134",
+    "category": "two_y",
+    "prompt": "Make a 95 x 39 x 2 mm rectangular plate with 2 through-holes, each 4.5 mm in diameter. The hole centers are located at (0, -14) and (0, 1) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 95,
+      "width": 39,
+      "thickness": 2,
+      "holes": [
+        {
+          "diameter": 4.5,
+          "center": [
+            0,
+            -14
+          ]
+        },
+        {
+          "diameter": 4.5,
+          "center": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(95, 39, 2)\nr = r.faces(\">Z\").workplane().pushPoints([(0, -14), (0, 1)]).hole(4.5)\n"
+  },
+  {
+    "id": "d135",
+    "category": "no_holes",
+    "prompt": "Make a 78 x 35 x 4 mm rectangular plate with no holes at all.",
+    "spec": {
+      "length": 78,
+      "width": 35,
+      "thickness": 4,
+      "holes": []
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(78, 35, 4)\n"
+  },
+  {
+    "id": "d136",
+    "category": "two_y",
+    "prompt": "I need a flat rectangular plate that is 90 mm by 36 mm and 5 mm thick with 2 through-holes of 12 mm diameter. The hole centers are located at (-24, -8) and (-24, 8) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 90,
+      "width": 36,
+      "thickness": 5,
+      "holes": [
+        {
+          "diameter": 12,
+          "center": [
+            -24,
+            -8
+          ]
+        },
+        {
+          "diameter": 12,
+          "center": [
+            -24,
+            8
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(90, 36, 5)\nr = r.faces(\">Z\").workplane().pushPoints([(-24, -8), (-24, 8)]).hole(12)\n"
+  },
+  {
+    "id": "d137",
+    "category": "two_x",
+    "prompt": "Make a 97 x 45 x 6 mm rectangular plate with 2 through-holes, each 4.5 mm in diameter. Put the hole centers at (-3, 0) and (5, 0) mm relative to the center of the plate.",
+    "spec": {
+      "length": 97,
+      "width": 45,
+      "thickness": 6,
+      "holes": [
+        {
+          "diameter": 4.5,
+          "center": [
+            -3,
+            0
+          ]
+        },
+        {
+          "diameter": 4.5,
+          "center": [
+            5,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(97, 45, 6)\nr = r.faces(\">Z\").workplane().pushPoints([(-3, 0), (5, 0)]).hole(4.5)\n"
+  },
+  {
+    "id": "d138",
+    "category": "one_offset",
+    "prompt": "Create a rectangular plate that is 50 mm long, 43 mm wide and 4 mm thick with one 4.5 mm through-hole. Put the hole center at (-11, -15) mm relative to the center of the plate.",
+    "spec": {
+      "length": 50,
+      "width": 43,
+      "thickness": 4,
+      "holes": [
+        {
+          "diameter": 4.5,
+          "center": [
+            -11,
+            -15
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(50, 43, 4)\nr = r.faces(\">Z\").workplane().pushPoints([(-11, -15)]).hole(4.5)\n"
+  },
+  {
+    "id": "d139",
+    "category": "four_corners",
+    "prompt": "I need a flat rectangular plate that is 66 mm by 61 mm and 12 mm thick with 4 holes of 4 mm diameter drilled all the way through. The hole centers are located at (-13, -9), (13, -9), (-13, 9) and (13, 9) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 66,
+      "width": 61,
+      "thickness": 12,
+      "holes": [
+        {
+          "diameter": 4,
+          "center": [
+            -13,
+            -9
+          ]
+        },
+        {
+          "diameter": 4,
+          "center": [
+            13,
+            -9
+          ]
+        },
+        {
+          "diameter": 4,
+          "center": [
+            -13,
+            9
+          ]
+        },
+        {
+          "diameter": 4,
+          "center": [
+            13,
+            9
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(66, 61, 12)\nr = r.faces(\">Z\").workplane().pushPoints([(-13, -9), (13, -9), (-13, 9), (13, 9)]).hole(4)\n"
+  },
+  {
+    "id": "d140",
+    "category": "three_row",
+    "prompt": "Design a 3 mm thick rectangular plate, 73 mm in length and 66 mm in width with 3 through-holes of 4.5 mm diameter. Put the hole centers at (-8, 0), (0, 0) and (8, 0) mm relative to the center of the plate.",
+    "spec": {
+      "length": 73,
+      "width": 66,
+      "thickness": 3,
+      "holes": [
+        {
+          "diameter": 4.5,
+          "center": [
+            -8,
+            0
+          ]
+        },
+        {
+          "diameter": 4.5,
+          "center": [
+            0,
+            0
+          ]
+        },
+        {
+          "diameter": 4.5,
+          "center": [
+            8,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(73, 66, 3)\nr = r.faces(\">Z\").workplane().pushPoints([(-8, 0), (0, 0), (8, 0)]).hole(4.5)\n"
+  },
+  {
+    "id": "d141",
+    "category": "no_holes",
+    "prompt": "Make a 81 x 80 x 4 mm rectangular plate without holes.",
+    "spec": {
+      "length": 81,
+      "width": 80,
+      "thickness": 4,
+      "holes": []
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(81, 80, 4)\n"
+  },
+  {
+    "id": "d142",
+    "category": "six_grid",
+    "prompt": "I need a flat rectangular plate that is 78 mm by 57 mm and 12 mm thick with 6 through-holes, each 4 mm in diameter. The hole centers are located at (-21, -13), (0, -13), (21, -13), (-21, 13), (0, 13) and (21, 13) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 78,
+      "width": 57,
+      "thickness": 12,
+      "holes": [
+        {
+          "diameter": 4,
+          "center": [
+            -21,
+            -13
+          ]
+        },
+        {
+          "diameter": 4,
+          "center": [
+            0,
+            -13
+          ]
+        },
+        {
+          "diameter": 4,
+          "center": [
+            21,
+            -13
+          ]
+        },
+        {
+          "diameter": 4,
+          "center": [
+            -21,
+            13
+          ]
+        },
+        {
+          "diameter": 4,
+          "center": [
+            0,
+            13
+          ]
+        },
+        {
+          "diameter": 4,
+          "center": [
+            21,
+            13
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(78, 57, 12)\nr = r.faces(\">Z\").workplane().pushPoints([(-21, -13), (0, -13), (21, -13), (-21, 13), (0, 13), (21, 13)]).hole(4)\n"
+  },
+  {
+    "id": "d143",
+    "category": "one_center",
+    "prompt": "I need a flat rectangular plate that is 79 mm by 25 mm and 4 mm thick with one 4 mm through-hole at its center.",
+    "spec": {
+      "length": 79,
+      "width": 25,
+      "thickness": 4,
+      "holes": [
+        {
+          "diameter": 4,
+          "center": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(79, 25, 4)\nr = r.faces(\">Z\").workplane().pushPoints([(0, 0)]).hole(4)\n"
+  },
+  {
+    "id": "d144",
+    "category": "three_row",
+    "prompt": "Make a 88 x 76 x 5 mm rectangular plate with 3 through-holes, each 10 mm in diameter. The hole centers are located at (-12, 0), (0, 0) and (12, 0) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 88,
+      "width": 76,
+      "thickness": 5,
+      "holes": [
+        {
+          "diameter": 10,
+          "center": [
+            -12,
+            0
+          ]
+        },
+        {
+          "diameter": 10,
+          "center": [
+            0,
+            0
+          ]
+        },
+        {
+          "diameter": 10,
+          "center": [
+            12,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(88, 76, 5)\nr = r.faces(\">Z\").workplane().pushPoints([(-12, 0), (0, 0), (12, 0)]).hole(10)\n"
+  },
+  {
+    "id": "d145",
+    "category": "two_x",
+    "prompt": "Create a rectangular plate that is 49 mm long, 39 mm wide and 4 mm thick with 2 through-holes of 6.5 mm diameter. The hole centers are located at (1, 0) and (18, 0) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 49,
+      "width": 39,
+      "thickness": 4,
+      "holes": [
+        {
+          "diameter": 6.5,
+          "center": [
+            1,
+            0
+          ]
+        },
+        {
+          "diameter": 6.5,
+          "center": [
+            18,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(49, 39, 4)\nr = r.faces(\">Z\").workplane().pushPoints([(1, 0), (18, 0)]).hole(6.5)\n"
+  },
+  {
+    "id": "d146",
+    "category": "three_row",
+    "prompt": "I need a flat rectangular plate that is 94 mm by 76 mm and 2 mm thick with 3 through-holes, each 6.5 mm in diameter. Put the hole centers at (-9, 0), (0, 0) and (9, 0) mm relative to the center of the plate.",
+    "spec": {
+      "length": 94,
+      "width": 76,
+      "thickness": 2,
+      "holes": [
+        {
+          "diameter": 6.5,
+          "center": [
+            -9,
+            0
+          ]
+        },
+        {
+          "diameter": 6.5,
+          "center": [
+            0,
+            0
+          ]
+        },
+        {
+          "diameter": 6.5,
+          "center": [
+            9,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(94, 76, 2)\nr = r.faces(\">Z\").workplane().pushPoints([(-9, 0), (0, 0), (9, 0)]).hole(6.5)\n"
+  },
+  {
+    "id": "d147",
+    "category": "two_y",
+    "prompt": "Design a 12 mm thick rectangular plate, 97 mm in length and 52 mm in width with 2 through-holes of 4.5 mm diameter. The hole centers are located at (0, 11) and (0, 19) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 97,
+      "width": 52,
+      "thickness": 12,
+      "holes": [
+        {
+          "diameter": 4.5,
+          "center": [
+            0,
+            11
+          ]
+        },
+        {
+          "diameter": 4.5,
+          "center": [
+            0,
+            19
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(97, 52, 12)\nr = r.faces(\">Z\").workplane().pushPoints([(0, 11), (0, 19)]).hole(4.5)\n"
+  },
+  {
+    "id": "d148",
+    "category": "no_holes",
+    "prompt": "Make a 120 x 57 x 2 mm rectangular plate without holes.",
+    "spec": {
+      "length": 120,
+      "width": 57,
+      "thickness": 2,
+      "holes": []
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(120, 57, 2)\n"
+  },
+  {
+    "id": "d149",
+    "category": "one_center",
+    "prompt": "Make a 73 x 50 x 4 mm rectangular plate with one 12 mm through-hole at its center.",
+    "spec": {
+      "length": 73,
+      "width": 50,
+      "thickness": 4,
+      "holes": [
+        {
+          "diameter": 12,
+          "center": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(73, 50, 4)\nr = r.faces(\">Z\").workplane().pushPoints([(0, 0)]).hole(12)\n"
+  },
+  {
+    "id": "d150",
+    "category": "four_corners",
+    "prompt": "Make a 81 x 36 x 6 mm rectangular plate with 4 through-holes, each 8 mm in diameter. Put the hole centers at (-10, -9), (10, -9), (-10, 9) and (10, 9) mm relative to the center of the plate.",
+    "spec": {
+      "length": 81,
+      "width": 36,
+      "thickness": 6,
+      "holes": [
+        {
+          "diameter": 8,
+          "center": [
+            -10,
+            -9
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            10,
+            -9
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            -10,
+            9
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            10,
+            9
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(81, 36, 6)\nr = r.faces(\">Z\").workplane().pushPoints([(-10, -9), (10, -9), (-10, 9), (10, 9)]).hole(8)\n"
+  },
+  {
+    "id": "d151",
+    "category": "four_corners",
+    "prompt": "Design a 8 mm thick rectangular plate, 93 mm in length and 22 mm in width with 4 holes of 3 mm diameter drilled all the way through. Put the hole centers at (-30, -3), (30, -3), (-30, 3) and (30, 3) mm relative to the center of the plate.",
+    "spec": {
+      "length": 93,
+      "width": 22,
+      "thickness": 8,
+      "holes": [
+        {
+          "diameter": 3,
+          "center": [
+            -30,
+            -3
+          ]
+        },
+        {
+          "diameter": 3,
+          "center": [
+            30,
+            -3
+          ]
+        },
+        {
+          "diameter": 3,
+          "center": [
+            -30,
+            3
+          ]
+        },
+        {
+          "diameter": 3,
+          "center": [
+            30,
+            3
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(93, 22, 8)\nr = r.faces(\">Z\").workplane().pushPoints([(-30, -3), (30, -3), (-30, 3), (30, 3)]).hole(3)\n"
+  },
+  {
+    "id": "d152",
+    "category": "one_offset",
+    "prompt": "Make a 65 x 53 x 12 mm rectangular plate with one 6.5 mm through-hole. Put the hole center at (20, -19) mm relative to the center of the plate.",
+    "spec": {
+      "length": 65,
+      "width": 53,
+      "thickness": 12,
+      "holes": [
+        {
+          "diameter": 6.5,
+          "center": [
+            20,
+            -19
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(65, 53, 12)\nr = r.faces(\">Z\").workplane().pushPoints([(20, -19)]).hole(6.5)\n"
+  },
+  {
+    "id": "d153",
+    "category": "two_y",
+    "prompt": "I need a flat rectangular plate that is 40 mm by 24 mm and 5 mm thick with 2 holes of 3 mm diameter drilled all the way through. The hole centers are located at (-6, -5) and (-6, 3) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 40,
+      "width": 24,
+      "thickness": 5,
+      "holes": [
+        {
+          "diameter": 3,
+          "center": [
+            -6,
+            -5
+          ]
+        },
+        {
+          "diameter": 3,
+          "center": [
+            -6,
+            3
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(40, 24, 5)\nr = r.faces(\">Z\").workplane().pushPoints([(-6, -5), (-6, 3)]).hole(3)\n"
+  },
+  {
+    "id": "d154",
+    "category": "two_x",
+    "prompt": "I need a flat rectangular plate that is 65 mm by 39 mm and 6 mm thick with 2 through-holes, each 12 mm in diameter. Put the hole centers at (-12, -1) and (20, -1) mm relative to the center of the plate.",
+    "spec": {
+      "length": 65,
+      "width": 39,
+      "thickness": 6,
+      "holes": [
+        {
+          "diameter": 12,
+          "center": [
+            -12,
+            -1
+          ]
+        },
+        {
+          "diameter": 12,
+          "center": [
+            20,
+            -1
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(65, 39, 6)\nr = r.faces(\">Z\").workplane().pushPoints([(-12, -1), (20, -1)]).hole(12)\n"
+  },
+  {
+    "id": "d155",
+    "category": "two_x",
+    "prompt": "Create a rectangular plate that is 111 mm long, 62 mm wide and 10 mm thick with 2 holes of 4 mm diameter drilled all the way through. The hole centers are located at (-41, 0) and (-30, 0) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 111,
+      "width": 62,
+      "thickness": 10,
+      "holes": [
+        {
+          "diameter": 4,
+          "center": [
+            -41,
+            0
+          ]
+        },
+        {
+          "diameter": 4,
+          "center": [
+            -30,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(111, 62, 10)\nr = r.faces(\">Z\").workplane().pushPoints([(-41, 0), (-30, 0)]).hole(4)\n"
+  },
+  {
+    "id": "d156",
+    "category": "one_center",
+    "prompt": "I need a flat rectangular plate that is 69 mm by 20 mm and 12 mm thick with one 4.5 mm through-hole at its center.",
+    "spec": {
+      "length": 69,
+      "width": 20,
+      "thickness": 12,
+      "holes": [
+        {
+          "diameter": 4.5,
+          "center": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(69, 20, 12)\nr = r.faces(\">Z\").workplane().pushPoints([(0, 0)]).hole(4.5)\n"
+  },
+  {
+    "id": "d157",
+    "category": "one_offset",
+    "prompt": "Make a 111 x 77 x 5 mm rectangular plate with one 10 mm through-hole. Put the hole center at (-30, -4) mm relative to the center of the plate.",
+    "spec": {
+      "length": 111,
+      "width": 77,
+      "thickness": 5,
+      "holes": [
+        {
+          "diameter": 10,
+          "center": [
+            -30,
+            -4
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(111, 77, 5)\nr = r.faces(\">Z\").workplane().pushPoints([(-30, -4)]).hole(10)\n"
+  },
+  {
+    "id": "d158",
+    "category": "one_offset",
+    "prompt": "Make a 90 x 48 x 8 mm rectangular plate with one 4 mm through-hole. Put the hole center at (-10, 8) mm relative to the center of the plate.",
+    "spec": {
+      "length": 90,
+      "width": 48,
+      "thickness": 8,
+      "holes": [
+        {
+          "diameter": 4,
+          "center": [
+            -10,
+            8
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(90, 48, 8)\nr = r.faces(\">Z\").workplane().pushPoints([(-10, 8)]).hole(4)\n"
+  },
+  {
+    "id": "d159",
+    "category": "four_corners",
+    "prompt": "I need a flat rectangular plate that is 101 mm by 44 mm and 12 mm thick with 4 through-holes, each 6 mm in diameter. Put the hole centers at (-40, -9), (40, -9), (-40, 9) and (40, 9) mm relative to the center of the plate.",
+    "spec": {
+      "length": 101,
+      "width": 44,
+      "thickness": 12,
+      "holes": [
+        {
+          "diameter": 6,
+          "center": [
+            -40,
+            -9
+          ]
+        },
+        {
+          "diameter": 6,
+          "center": [
+            40,
+            -9
+          ]
+        },
+        {
+          "diameter": 6,
+          "center": [
+            -40,
+            9
+          ]
+        },
+        {
+          "diameter": 6,
+          "center": [
+            40,
+            9
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(101, 44, 12)\nr = r.faces(\">Z\").workplane().pushPoints([(-40, -9), (40, -9), (-40, 9), (40, 9)]).hole(6)\n"
+  },
+  {
+    "id": "d160",
+    "category": "two_y",
+    "prompt": "Create a rectangular plate that is 53 mm long, 51 mm wide and 4 mm thick with 2 through-holes, each 5 mm in diameter. Put the hole centers at (0, -17) and (0, 18) mm relative to the center of the plate.",
+    "spec": {
+      "length": 53,
+      "width": 51,
+      "thickness": 4,
+      "holes": [
+        {
+          "diameter": 5,
+          "center": [
+            0,
+            -17
+          ]
+        },
+        {
+          "diameter": 5,
+          "center": [
+            0,
+            18
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(53, 51, 4)\nr = r.faces(\">Z\").workplane().pushPoints([(0, -17), (0, 18)]).hole(5)\n"
+  },
+  {
+    "id": "d161",
+    "category": "two_x",
+    "prompt": "I need a flat rectangular plate that is 81 mm by 68 mm and 8 mm thick with 2 through-holes, each 8 mm in diameter. The hole centers are located at (-32, 0) and (-8, 0) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 81,
+      "width": 68,
+      "thickness": 8,
+      "holes": [
+        {
+          "diameter": 8,
+          "center": [
+            -32,
+            0
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            -8,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(81, 68, 8)\nr = r.faces(\">Z\").workplane().pushPoints([(-32, 0), (-8, 0)]).hole(8)\n"
+  },
+  {
+    "id": "d162",
+    "category": "one_offset",
+    "prompt": "I need a flat rectangular plate that is 43 mm by 28 mm and 5 mm thick with one 6 mm through-hole. Put the hole center at (1, -1) mm relative to the center of the plate.",
+    "spec": {
+      "length": 43,
+      "width": 28,
+      "thickness": 5,
+      "holes": [
+        {
+          "diameter": 6,
+          "center": [
+            1,
+            -1
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(43, 28, 5)\nr = r.faces(\">Z\").workplane().pushPoints([(1, -1)]).hole(6)\n"
+  },
+  {
+    "id": "d163",
+    "category": "one_offset",
+    "prompt": "I need a flat rectangular plate that is 83 mm by 46 mm and 5 mm thick with one 6.5 mm through-hole. Put the hole center at (5, -11) mm relative to the center of the plate.",
+    "spec": {
+      "length": 83,
+      "width": 46,
+      "thickness": 5,
+      "holes": [
+        {
+          "diameter": 6.5,
+          "center": [
+            5,
+            -11
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(83, 46, 5)\nr = r.faces(\">Z\").workplane().pushPoints([(5, -11)]).hole(6.5)\n"
+  },
+  {
+    "id": "d164",
+    "category": "one_center",
+    "prompt": "Make a 54 x 41 x 2 mm rectangular plate with one 4 mm through-hole at its center.",
+    "spec": {
+      "length": 54,
+      "width": 41,
+      "thickness": 2,
+      "holes": [
+        {
+          "diameter": 4,
+          "center": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(54, 41, 2)\nr = r.faces(\">Z\").workplane().pushPoints([(0, 0)]).hole(4)\n"
+  },
+  {
+    "id": "d165",
+    "category": "two_x",
+    "prompt": "I need a flat rectangular plate that is 74 mm by 59 mm and 4 mm thick with 2 through-holes of 3 mm diameter. Put the hole centers at (-18, -10) and (-12, -10) mm relative to the center of the plate.",
+    "spec": {
+      "length": 74,
+      "width": 59,
+      "thickness": 4,
+      "holes": [
+        {
+          "diameter": 3,
+          "center": [
+            -18,
+            -10
+          ]
+        },
+        {
+          "diameter": 3,
+          "center": [
+            -12,
+            -10
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(74, 59, 4)\nr = r.faces(\">Z\").workplane().pushPoints([(-18, -10), (-12, -10)]).hole(3)\n"
+  },
+  {
+    "id": "d166",
+    "category": "two_y",
+    "prompt": "Create a rectangular plate that is 68 mm long, 29 mm wide and 6 mm thick with 2 holes of 8 mm diameter drilled all the way through. Put the hole centers at (0, -7) and (0, 7) mm relative to the center of the plate.",
+    "spec": {
+      "length": 68,
+      "width": 29,
+      "thickness": 6,
+      "holes": [
+        {
+          "diameter": 8,
+          "center": [
+            0,
+            -7
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            0,
+            7
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(68, 29, 6)\nr = r.faces(\">Z\").workplane().pushPoints([(0, -7), (0, 7)]).hole(8)\n"
+  },
+  {
+    "id": "d167",
+    "category": "three_row",
+    "prompt": "I need a flat rectangular plate that is 109 mm by 33 mm and 12 mm thick with 3 holes of 12 mm diameter drilled all the way through. The hole centers are located at (-14, 0), (0, 0) and (14, 0) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 109,
+      "width": 33,
+      "thickness": 12,
+      "holes": [
+        {
+          "diameter": 12,
+          "center": [
+            -14,
+            0
+          ]
+        },
+        {
+          "diameter": 12,
+          "center": [
+            0,
+            0
+          ]
+        },
+        {
+          "diameter": 12,
+          "center": [
+            14,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(109, 33, 12)\nr = r.faces(\">Z\").workplane().pushPoints([(-14, 0), (0, 0), (14, 0)]).hole(12)\n"
+  },
+  {
+    "id": "d168",
+    "category": "one_offset",
+    "prompt": "Create a rectangular plate that is 107 mm long, 52 mm wide and 2 mm thick with one 10 mm through-hole. Put the hole center at (-22, -18) mm relative to the center of the plate.",
+    "spec": {
+      "length": 107,
+      "width": 52,
+      "thickness": 2,
+      "holes": [
+        {
+          "diameter": 10,
+          "center": [
+            -22,
+            -18
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(107, 52, 2)\nr = r.faces(\">Z\").workplane().pushPoints([(-22, -18)]).hole(10)\n"
+  },
+  {
+    "id": "d169",
+    "category": "four_corners",
+    "prompt": "I need a flat rectangular plate that is 93 mm by 60 mm and 4 mm thick with 4 through-holes, each 6.5 mm in diameter. Put the hole centers at (-11, -16), (11, -16), (-11, 16) and (11, 16) mm relative to the center of the plate.",
+    "spec": {
+      "length": 93,
+      "width": 60,
+      "thickness": 4,
+      "holes": [
+        {
+          "diameter": 6.5,
+          "center": [
+            -11,
+            -16
+          ]
+        },
+        {
+          "diameter": 6.5,
+          "center": [
+            11,
+            -16
+          ]
+        },
+        {
+          "diameter": 6.5,
+          "center": [
+            -11,
+            16
+          ]
+        },
+        {
+          "diameter": 6.5,
+          "center": [
+            11,
+            16
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(93, 60, 4)\nr = r.faces(\">Z\").workplane().pushPoints([(-11, -16), (11, -16), (-11, 16), (11, 16)]).hole(6.5)\n"
+  },
+  {
+    "id": "d170",
+    "category": "six_grid",
+    "prompt": "Make a 99 x 65 x 5 mm rectangular plate with 6 holes of 3 mm diameter drilled all the way through. The hole centers are located at (-15, -10), (0, -10), (15, -10), (-15, 10), (0, 10) and (15, 10) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 99,
+      "width": 65,
+      "thickness": 5,
+      "holes": [
+        {
+          "diameter": 3,
+          "center": [
+            -15,
+            -10
+          ]
+        },
+        {
+          "diameter": 3,
+          "center": [
+            0,
+            -10
+          ]
+        },
+        {
+          "diameter": 3,
+          "center": [
+            15,
+            -10
+          ]
+        },
+        {
+          "diameter": 3,
+          "center": [
+            -15,
+            10
+          ]
+        },
+        {
+          "diameter": 3,
+          "center": [
+            0,
+            10
+          ]
+        },
+        {
+          "diameter": 3,
+          "center": [
+            15,
+            10
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(99, 65, 5)\nr = r.faces(\">Z\").workplane().pushPoints([(-15, -10), (0, -10), (15, -10), (-15, 10), (0, 10), (15, 10)]).hole(3)\n"
+  },
+  {
+    "id": "d171",
+    "category": "three_row",
+    "prompt": "Design a 12 mm thick rectangular plate, 106 mm in length and 29 mm in width with 3 holes of 12 mm diameter drilled all the way through. The hole centers are located at (-15, 0), (0, 0) and (15, 0) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 106,
+      "width": 29,
+      "thickness": 12,
+      "holes": [
+        {
+          "diameter": 12,
+          "center": [
+            -15,
+            0
+          ]
+        },
+        {
+          "diameter": 12,
+          "center": [
+            0,
+            0
+          ]
+        },
+        {
+          "diameter": 12,
+          "center": [
+            15,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(106, 29, 12)\nr = r.faces(\">Z\").workplane().pushPoints([(-15, 0), (0, 0), (15, 0)]).hole(12)\n"
+  },
+  {
+    "id": "d172",
+    "category": "six_grid",
+    "prompt": "Create a rectangular plate that is 106 mm long, 40 mm wide and 12 mm thick with 6 through-holes of 12 mm diameter. Put the hole centers at (-32, -8), (0, -8), (32, -8), (-32, 8), (0, 8) and (32, 8) mm relative to the center of the plate.",
+    "spec": {
+      "length": 106,
+      "width": 40,
+      "thickness": 12,
+      "holes": [
+        {
+          "diameter": 12,
+          "center": [
+            -32,
+            -8
+          ]
+        },
+        {
+          "diameter": 12,
+          "center": [
+            0,
+            -8
+          ]
+        },
+        {
+          "diameter": 12,
+          "center": [
+            32,
+            -8
+          ]
+        },
+        {
+          "diameter": 12,
+          "center": [
+            -32,
+            8
+          ]
+        },
+        {
+          "diameter": 12,
+          "center": [
+            0,
+            8
+          ]
+        },
+        {
+          "diameter": 12,
+          "center": [
+            32,
+            8
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(106, 40, 12)\nr = r.faces(\">Z\").workplane().pushPoints([(-32, -8), (0, -8), (32, -8), (-32, 8), (0, 8), (32, 8)]).hole(12)\n"
+  },
+  {
+    "id": "d173",
+    "category": "one_center",
+    "prompt": "Create a rectangular plate that is 64 mm long, 24 mm wide and 5 mm thick with one 10 mm through-hole at its center.",
+    "spec": {
+      "length": 64,
+      "width": 24,
+      "thickness": 5,
+      "holes": [
+        {
+          "diameter": 10,
+          "center": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(64, 24, 5)\nr = r.faces(\">Z\").workplane().pushPoints([(0, 0)]).hole(10)\n"
+  },
+  {
+    "id": "d174",
+    "category": "two_y",
+    "prompt": "I need a flat rectangular plate that is 97 mm by 26 mm and 3 mm thick with 2 holes of 4.5 mm diameter drilled all the way through. The hole centers are located at (-9, -7) and (-9, 3) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 97,
+      "width": 26,
+      "thickness": 3,
+      "holes": [
+        {
+          "diameter": 4.5,
+          "center": [
+            -9,
+            -7
+          ]
+        },
+        {
+          "diameter": 4.5,
+          "center": [
+            -9,
+            3
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(97, 26, 3)\nr = r.faces(\">Z\").workplane().pushPoints([(-9, -7), (-9, 3)]).hole(4.5)\n"
+  },
+  {
+    "id": "d175",
+    "category": "two_y",
+    "prompt": "Create a rectangular plate that is 57 mm long, 21 mm wide and 3 mm thick with 2 through-holes of 4 mm diameter. The hole centers are located at (0, -3) and (0, 5) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 57,
+      "width": 21,
+      "thickness": 3,
+      "holes": [
+        {
+          "diameter": 4,
+          "center": [
+            0,
+            -3
+          ]
+        },
+        {
+          "diameter": 4,
+          "center": [
+            0,
+            5
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(57, 21, 3)\nr = r.faces(\">Z\").workplane().pushPoints([(0, -3), (0, 5)]).hole(4)\n"
+  },
+  {
+    "id": "d176",
+    "category": "two_x",
+    "prompt": "Create a rectangular plate that is 58 mm long, 45 mm wide and 2 mm thick with 2 through-holes of 8 mm diameter. Put the hole centers at (-3, 0) and (18, 0) mm relative to the center of the plate.",
+    "spec": {
+      "length": 58,
+      "width": 45,
+      "thickness": 2,
+      "holes": [
+        {
+          "diameter": 8,
+          "center": [
+            -3,
+            0
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            18,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(58, 45, 2)\nr = r.faces(\">Z\").workplane().pushPoints([(-3, 0), (18, 0)]).hole(8)\n"
+  },
+  {
+    "id": "d177",
+    "category": "one_center",
+    "prompt": "Design a 10 mm thick rectangular plate, 98 mm in length and 77 mm in width with one 8 mm through-hole at its center.",
+    "spec": {
+      "length": 98,
+      "width": 77,
+      "thickness": 10,
+      "holes": [
+        {
+          "diameter": 8,
+          "center": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(98, 77, 10)\nr = r.faces(\">Z\").workplane().pushPoints([(0, 0)]).hole(8)\n"
+  },
+  {
+    "id": "d178",
+    "category": "two_y",
+    "prompt": "Create a rectangular plate that is 70 mm long, 30 mm wide and 2 mm thick with 2 through-holes, each 4 mm in diameter. Put the hole centers at (0, -4) and (0, 7) mm relative to the center of the plate.",
+    "spec": {
+      "length": 70,
+      "width": 30,
+      "thickness": 2,
+      "holes": [
+        {
+          "diameter": 4,
+          "center": [
+            0,
+            -4
+          ]
+        },
+        {
+          "diameter": 4,
+          "center": [
+            0,
+            7
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(70, 30, 2)\nr = r.faces(\">Z\").workplane().pushPoints([(0, -4), (0, 7)]).hole(4)\n"
+  },
+  {
+    "id": "d179",
+    "category": "one_offset",
+    "prompt": "Design a 12 mm thick rectangular plate, 42 mm in length and 30 mm in width with one 10 mm through-hole. Put the hole center at (9, -7) mm relative to the center of the plate.",
+    "spec": {
+      "length": 42,
+      "width": 30,
+      "thickness": 12,
+      "holes": [
+        {
+          "diameter": 10,
+          "center": [
+            9,
+            -7
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(42, 30, 12)\nr = r.faces(\">Z\").workplane().pushPoints([(9, -7)]).hole(10)\n"
+  },
+  {
+    "id": "d180",
+    "category": "one_offset",
+    "prompt": "I need a flat rectangular plate that is 75 mm by 50 mm and 6 mm thick with one 5 mm through-hole. Put the hole center at (12, 9) mm relative to the center of the plate.",
+    "spec": {
+      "length": 75,
+      "width": 50,
+      "thickness": 6,
+      "holes": [
+        {
+          "diameter": 5,
+          "center": [
+            12,
+            9
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(75, 50, 6)\nr = r.faces(\">Z\").workplane().pushPoints([(12, 9)]).hole(5)\n"
+  },
+  {
+    "id": "d181",
+    "category": "two_x",
+    "prompt": "Make a 48 x 43 x 3 mm rectangular plate with 2 through-holes, each 12 mm in diameter. Put the hole centers at (-7, 0) and (10, 0) mm relative to the center of the plate.",
+    "spec": {
+      "length": 48,
+      "width": 43,
+      "thickness": 3,
+      "holes": [
+        {
+          "diameter": 12,
+          "center": [
+            -7,
+            0
+          ]
+        },
+        {
+          "diameter": 12,
+          "center": [
+            10,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(48, 43, 3)\nr = r.faces(\">Z\").workplane().pushPoints([(-7, 0), (10, 0)]).hole(12)\n"
+  },
+  {
+    "id": "d182",
+    "category": "two_x",
+    "prompt": "Design a 2 mm thick rectangular plate, 72 mm in length and 22 mm in width with 2 through-holes of 3 mm diameter. The hole centers are located at (-19, 2) and (31, 2) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 72,
+      "width": 22,
+      "thickness": 2,
+      "holes": [
+        {
+          "diameter": 3,
+          "center": [
+            -19,
+            2
+          ]
+        },
+        {
+          "diameter": 3,
+          "center": [
+            31,
+            2
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(72, 22, 2)\nr = r.faces(\">Z\").workplane().pushPoints([(-19, 2), (31, 2)]).hole(3)\n"
+  },
+  {
+    "id": "d183",
+    "category": "three_row",
+    "prompt": "I need a flat rectangular plate that is 93 mm by 60 mm and 8 mm thick with 3 holes of 6 mm diameter drilled all the way through. The hole centers are located at (-8, 0), (0, 0) and (8, 0) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 93,
+      "width": 60,
+      "thickness": 8,
+      "holes": [
+        {
+          "diameter": 6,
+          "center": [
+            -8,
+            0
+          ]
+        },
+        {
+          "diameter": 6,
+          "center": [
+            0,
+            0
+          ]
+        },
+        {
+          "diameter": 6,
+          "center": [
+            8,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(93, 60, 8)\nr = r.faces(\">Z\").workplane().pushPoints([(-8, 0), (0, 0), (8, 0)]).hole(6)\n"
+  },
+  {
+    "id": "d184",
+    "category": "one_offset",
+    "prompt": "I need a flat rectangular plate that is 74 mm by 68 mm and 4 mm thick with one 8 mm through-hole. Put the hole center at (24, 16) mm relative to the center of the plate.",
+    "spec": {
+      "length": 74,
+      "width": 68,
+      "thickness": 4,
+      "holes": [
+        {
+          "diameter": 8,
+          "center": [
+            24,
+            16
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(74, 68, 4)\nr = r.faces(\">Z\").workplane().pushPoints([(24, 16)]).hole(8)\n"
+  },
+  {
+    "id": "d185",
+    "category": "no_holes",
+    "prompt": "Create a rectangular plate that is 109 mm long, 27 mm wide and 6 mm thick without holes.",
+    "spec": {
+      "length": 109,
+      "width": 27,
+      "thickness": 6,
+      "holes": []
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(109, 27, 6)\n"
+  },
+  {
+    "id": "d186",
+    "category": "one_center",
+    "prompt": "I need a flat rectangular plate that is 61 mm by 42 mm and 5 mm thick with one 12 mm through-hole at its center.",
+    "spec": {
+      "length": 61,
+      "width": 42,
+      "thickness": 5,
+      "holes": [
+        {
+          "diameter": 12,
+          "center": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(61, 42, 5)\nr = r.faces(\">Z\").workplane().pushPoints([(0, 0)]).hole(12)\n"
+  },
+  {
+    "id": "d187",
+    "category": "one_offset",
+    "prompt": "Design a 4 mm thick rectangular plate, 58 mm in length and 36 mm in width with one 10 mm through-hole. Put the hole center at (-7, -7) mm relative to the center of the plate.",
+    "spec": {
+      "length": 58,
+      "width": 36,
+      "thickness": 4,
+      "holes": [
+        {
+          "diameter": 10,
+          "center": [
+            -7,
+            -7
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(58, 36, 4)\nr = r.faces(\">Z\").workplane().pushPoints([(-7, -7)]).hole(10)\n"
+  },
+  {
+    "id": "d188",
+    "category": "two_y",
+    "prompt": "Design a 3 mm thick rectangular plate, 97 mm in length and 35 mm in width with 2 through-holes of 5 mm diameter. Put the hole centers at (0, -9) and (0, 11) mm relative to the center of the plate.",
+    "spec": {
+      "length": 97,
+      "width": 35,
+      "thickness": 3,
+      "holes": [
+        {
+          "diameter": 5,
+          "center": [
+            0,
+            -9
+          ]
+        },
+        {
+          "diameter": 5,
+          "center": [
+            0,
+            11
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(97, 35, 3)\nr = r.faces(\">Z\").workplane().pushPoints([(0, -9), (0, 11)]).hole(5)\n"
+  },
+  {
+    "id": "d189",
+    "category": "two_y",
+    "prompt": "Create a rectangular plate that is 54 mm long, 26 mm wide and 3 mm thick with 2 through-holes, each 6 mm in diameter. Put the hole centers at (16, -2) and (16, 7) mm relative to the center of the plate.",
+    "spec": {
+      "length": 54,
+      "width": 26,
+      "thickness": 3,
+      "holes": [
+        {
+          "diameter": 6,
+          "center": [
+            16,
+            -2
+          ]
+        },
+        {
+          "diameter": 6,
+          "center": [
+            16,
+            7
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(54, 26, 3)\nr = r.faces(\">Z\").workplane().pushPoints([(16, -2), (16, 7)]).hole(6)\n"
+  },
+  {
+    "id": "d190",
+    "category": "one_offset",
+    "prompt": "Create a rectangular plate that is 53 mm long, 25 mm wide and 6 mm thick with one 6 mm through-hole. Put the hole center at (-18, 6) mm relative to the center of the plate.",
+    "spec": {
+      "length": 53,
+      "width": 25,
+      "thickness": 6,
+      "holes": [
+        {
+          "diameter": 6,
+          "center": [
+            -18,
+            6
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(53, 25, 6)\nr = r.faces(\">Z\").workplane().pushPoints([(-18, 6)]).hole(6)\n"
+  },
+  {
+    "id": "d191",
+    "category": "one_center",
+    "prompt": "I need a flat rectangular plate that is 107 mm by 39 mm and 3 mm thick with one 6 mm through-hole at its center.",
+    "spec": {
+      "length": 107,
+      "width": 39,
+      "thickness": 3,
+      "holes": [
+        {
+          "diameter": 6,
+          "center": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(107, 39, 3)\nr = r.faces(\">Z\").workplane().pushPoints([(0, 0)]).hole(6)\n"
+  },
+  {
+    "id": "d192",
+    "category": "two_y",
+    "prompt": "Design a 6 mm thick rectangular plate, 116 mm in length and 49 mm in width with 2 holes of 8 mm diameter drilled all the way through. The hole centers are located at (0, -2) and (0, 10) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 116,
+      "width": 49,
+      "thickness": 6,
+      "holes": [
+        {
+          "diameter": 8,
+          "center": [
+            0,
+            -2
+          ]
+        },
+        {
+          "diameter": 8,
+          "center": [
+            0,
+            10
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(116, 49, 6)\nr = r.faces(\">Z\").workplane().pushPoints([(0, -2), (0, 10)]).hole(8)\n"
+  },
+  {
+    "id": "d193",
+    "category": "one_center",
+    "prompt": "Make a 66 x 53 x 8 mm rectangular plate with one 4.5 mm through-hole at its center.",
+    "spec": {
+      "length": 66,
+      "width": 53,
+      "thickness": 8,
+      "holes": [
+        {
+          "diameter": 4.5,
+          "center": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(66, 53, 8)\nr = r.faces(\">Z\").workplane().pushPoints([(0, 0)]).hole(4.5)\n"
+  },
+  {
+    "id": "d194",
+    "category": "three_row",
+    "prompt": "Design a 4 mm thick rectangular plate, 106 mm in length and 63 mm in width with 3 through-holes of 6.5 mm diameter. Put the hole centers at (-10, 0), (0, 0) and (10, 0) mm relative to the center of the plate.",
+    "spec": {
+      "length": 106,
+      "width": 63,
+      "thickness": 4,
+      "holes": [
+        {
+          "diameter": 6.5,
+          "center": [
+            -10,
+            0
+          ]
+        },
+        {
+          "diameter": 6.5,
+          "center": [
+            0,
+            0
+          ]
+        },
+        {
+          "diameter": 6.5,
+          "center": [
+            10,
+            0
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(106, 63, 4)\nr = r.faces(\">Z\").workplane().pushPoints([(-10, 0), (0, 0), (10, 0)]).hole(6.5)\n"
+  },
+  {
+    "id": "d195",
+    "category": "two_y",
+    "prompt": "Make a 96 x 52 x 2 mm rectangular plate with 2 through-holes of 3 mm diameter. The hole centers are located at (-33, -1) and (-33, 11) mm, measured from the center of the plate.",
+    "spec": {
+      "length": 96,
+      "width": 52,
+      "thickness": 2,
+      "holes": [
+        {
+          "diameter": 3,
+          "center": [
+            -33,
+            -1
+          ]
+        },
+        {
+          "diameter": 3,
+          "center": [
+            -33,
+            11
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(96, 52, 2)\nr = r.faces(\">Z\").workplane().pushPoints([(-33, -1), (-33, 11)]).hole(3)\n"
+  },
+  {
+    "id": "d196",
+    "category": "four_corners",
+    "prompt": "Design a 3 mm thick rectangular plate, 103 mm in length and 42 mm in width with 4 through-holes of 12 mm diameter. Put the hole centers at (-42, -10), (42, -10), (-42, 10) and (42, 10) mm relative to the center of the plate.",
+    "spec": {
+      "length": 103,
+      "width": 42,
+      "thickness": 3,
+      "holes": [
+        {
+          "diameter": 12,
+          "center": [
+            -42,
+            -10
+          ]
+        },
+        {
+          "diameter": 12,
+          "center": [
+            42,
+            -10
+          ]
+        },
+        {
+          "diameter": 12,
+          "center": [
+            -42,
+            10
+          ]
+        },
+        {
+          "diameter": 12,
+          "center": [
+            42,
+            10
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(103, 42, 3)\nr = r.faces(\">Z\").workplane().pushPoints([(-42, -10), (42, -10), (-42, 10), (42, 10)]).hole(12)\n"
+  },
+  {
+    "id": "d197",
+    "category": "one_offset",
+    "prompt": "Design a 8 mm thick rectangular plate, 95 mm in length and 70 mm in width with one 4 mm through-hole. Put the hole center at (8, -1) mm relative to the center of the plate.",
+    "spec": {
+      "length": 95,
+      "width": 70,
+      "thickness": 8,
+      "holes": [
+        {
+          "diameter": 4,
+          "center": [
+            8,
+            -1
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(95, 70, 8)\nr = r.faces(\">Z\").workplane().pushPoints([(8, -1)]).hole(4)\n"
+  },
+  {
+    "id": "d198",
+    "category": "no_holes",
+    "prompt": "I need a flat rectangular plate that is 49 mm by 44 mm and 8 mm thick with no holes at all.",
+    "spec": {
+      "length": 49,
+      "width": 44,
+      "thickness": 8,
+      "holes": []
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(49, 44, 8)\n"
+  },
+  {
+    "id": "d199",
+    "category": "six_grid",
+    "prompt": "Design a 2 mm thick rectangular plate, 106 mm in length and 58 mm in width with 6 holes of 4 mm diameter drilled all the way through. Put the hole centers at (-8, -9), (0, -9), (8, -9), (-8, 9), (0, 9) and (8, 9) mm relative to the center of the plate.",
+    "spec": {
+      "length": 106,
+      "width": 58,
+      "thickness": 2,
+      "holes": [
+        {
+          "diameter": 4,
+          "center": [
+            -8,
+            -9
+          ]
+        },
+        {
+          "diameter": 4,
+          "center": [
+            0,
+            -9
+          ]
+        },
+        {
+          "diameter": 4,
+          "center": [
+            8,
+            -9
+          ]
+        },
+        {
+          "diameter": 4,
+          "center": [
+            -8,
+            9
+          ]
+        },
+        {
+          "diameter": 4,
+          "center": [
+            0,
+            9
+          ]
+        },
+        {
+          "diameter": 4,
+          "center": [
+            8,
+            9
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(106, 58, 2)\nr = r.faces(\">Z\").workplane().pushPoints([(-8, -9), (0, -9), (8, -9), (-8, 9), (0, 9), (8, 9)]).hole(4)\n"
+  },
+  {
+    "id": "d200",
+    "category": "one_offset",
+    "prompt": "Create a rectangular plate that is 106 mm long, 53 mm wide and 12 mm thick with one 4 mm through-hole. Put the hole center at (23, -18) mm relative to the center of the plate.",
+    "spec": {
+      "length": 106,
+      "width": 53,
+      "thickness": 12,
+      "holes": [
+        {
+          "diameter": 4,
+          "center": [
+            23,
+            -18
+          ]
+        }
+      ]
+    },
+    "reference": "import cadquery as cq\n\nr = cq.Workplane(\"XY\").box(106, 53, 12)\nr = r.faces(\">Z\").workplane().pushPoints([(23, -18)]).hole(4)\n"
+  }
+]
