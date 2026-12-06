@@ -1,0 +1,163 @@
+{
+  "n_prompts": 200,
+  "valid_stl_rate": {
+    "count": 198,
+    "n": 200,
+    "rate": 0.99,
+    "ci95": [
+      0.9642775148038205,
+      0.9972533993962251
+    ]
+  },
+  "exact_spec_rate": {
+    "count": 176,
+    "n": 200,
+    "rate": 0.88,
+    "ci95": [
+      0.8276563857409517,
+      0.9180206497611246
+    ]
+  },
+  "failure_stages": {
+    "runtime_error": 2
+  },
+  "property_pass_rate_among_valid": {
+    "length_ok": {
+      "count": 198,
+      "n": 198,
+      "rate": 1.0,
+      "ci95": [
+        0.9809672535295005,
+        1.0
+      ]
+    },
+    "width_ok": {
+      "count": 198,
+      "n": 198,
+      "rate": 1.0,
+      "ci95": [
+        0.9809672535295005,
+        1.0
+      ]
+    },
+    "thickness_ok": {
+      "count": 198,
+      "n": 198,
+      "rate": 1.0,
+      "ci95": [
+        0.9809672535295005,
+        1.0
+      ]
+    },
+    "hole_count_ok": {
+      "count": 178,
+      "n": 198,
+      "rate": 0.898989898989899,
+      "ci95": [
+        0.849135231789492,
+        0.933656819006776
+      ]
+    },
+    "diameter_ok": {
+      "count": 178,
+      "n": 198,
+      "rate": 0.898989898989899,
+      "ci95": [
+        0.849135231789492,
+        0.933656819006776
+      ]
+    },
+    "position_ok": {
+      "count": 178,
+      "n": 198,
+      "rate": 0.898989898989899,
+      "ci95": [
+        0.849135231789492,
+        0.933656819006776
+      ]
+    },
+    "through_ok": {
+      "count": 176,
+      "n": 198,
+      "rate": 0.8888888888888888,
+      "ci95": [
+        0.8375036153275812,
+        0.9254709151953635
+      ]
+    }
+  },
+  "per_category": {
+    "four_corners": {
+      "n": 32,
+      "valid": 32,
+      "exact": 31
+    },
+    "no_holes": {
+      "n": 24,
+      "valid": 22,
+      "exact": 3
+    },
+    "one_center": {
+      "n": 16,
+      "valid": 16,
+      "exact": 15
+    },
+    "one_offset": {
+      "n": 32,
+      "valid": 32,
+      "exact": 32
+    },
+    "six_grid": {
+      "n": 16,
+      "valid": 16,
+      "exact": 15
+    },
+    "three_row": {
+      "n": 24,
+      "valid": 24,
+      "exact": 24
+    },
+    "two_x": {
+      "n": 32,
+      "valid": 32,
+      "exact": 32
+    },
+    "two_y": {
+      "n": 24,
+      "valid": 24,
+      "exact": 24
+    }
+  },
+  "generation_time": {
+    "mean_s": 2.851057960987091,
+    "median_s": 2.7556146383285522,
+    "mean_new_tokens": 77.58,
+    "tokens_per_s": 27.2109515350366
+  },
+  "meta": {
+    "name": "dev_baseline_example",
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+    "adapter": null,
+    "device": "Tesla T4",
+    "dtype": "float16",
+    "versions": {
+      "torch": "2.14.1+cu130",
+      "transformers": "5.24.0",
+      "cadquery": "2.8.0",
+      "peft": "0.22.0",
+      "trimesh": "5.2.2"
+    },
+    "generation": {
+      "do_sample": false,
+      "max_new_tokens": 512,
+      "repetition_penalty": 1.0
+    },
+    "prompt_variant": "with_example",
+    "prompt_fingerprint": "e52603e9d5ca",
+    "benchmark": "benchmark/dev_200.json",
+    "benchmark_sha256": "754661acf0c63712248f1614655064d45ef80bae9a3e5f772cea6e9e2699fa55",
+    "git_commit": "b8935be",
+    "outputs_hash": "68ed5aebc7713308",
+    "peak_gpu_mem_gb": 3.128694784
+  }
+}

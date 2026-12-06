@@ -1,0 +1,160 @@
+{
+  "n_prompts": 50,
+  "valid_stl_rate": {
+    "count": 50,
+    "n": 50,
+    "rate": 1.0,
+    "ci95": [
+      0.9286499658256813,
+      1.0
+    ]
+  },
+  "exact_spec_rate": {
+    "count": 42,
+    "n": 50,
+    "rate": 0.84,
+    "ci95": [
+      0.7148551903823401,
+      0.9166267863791231
+    ]
+  },
+  "failure_stages": {},
+  "property_pass_rate_among_valid": {
+    "length_ok": {
+      "count": 50,
+      "n": 50,
+      "rate": 1.0,
+      "ci95": [
+        0.9286499658256813,
+        1.0
+      ]
+    },
+    "width_ok": {
+      "count": 50,
+      "n": 50,
+      "rate": 1.0,
+      "ci95": [
+        0.9286499658256813,
+        1.0
+      ]
+    },
+    "thickness_ok": {
+      "count": 50,
+      "n": 50,
+      "rate": 1.0,
+      "ci95": [
+        0.9286499658256813,
+        1.0
+      ]
+    },
+    "hole_count_ok": {
+      "count": 44,
+      "n": 50,
+      "rate": 0.88,
+      "ci95": [
+        0.7619492111337642,
+        0.9438247628937535
+      ]
+    },
+    "diameter_ok": {
+      "count": 44,
+      "n": 50,
+      "rate": 0.88,
+      "ci95": [
+        0.7619492111337642,
+        0.9438247628937535
+      ]
+    },
+    "position_ok": {
+      "count": 44,
+      "n": 50,
+      "rate": 0.88,
+      "ci95": [
+        0.7619492111337642,
+        0.9438247628937535
+      ]
+    },
+    "through_ok": {
+      "count": 42,
+      "n": 50,
+      "rate": 0.84,
+      "ci95": [
+        0.7148551903823401,
+        0.9166267863791231
+      ]
+    }
+  },
+  "per_category": {
+    "four_corners": {
+      "n": 8,
+      "valid": 8,
+      "exact": 8
+    },
+    "no_holes": {
+      "n": 6,
+      "valid": 6,
+      "exact": 0
+    },
+    "one_center": {
+      "n": 4,
+      "valid": 4,
+      "exact": 4
+    },
+    "one_offset": {
+      "n": 8,
+      "valid": 8,
+      "exact": 8
+    },
+    "six_grid": {
+      "n": 4,
+      "valid": 4,
+      "exact": 3
+    },
+    "three_row": {
+      "n": 6,
+      "valid": 6,
+      "exact": 6
+    },
+    "two_x": {
+      "n": 8,
+      "valid": 8,
+      "exact": 7
+    },
+    "two_y": {
+      "n": 6,
+      "valid": 6,
+      "exact": 6
+    }
+  },
+  "generation_time": {
+    "mean_s": 2.793964161872864,
+    "median_s": 2.6754969358444214,
+    "mean_new_tokens": 77.76,
+    "tokens_per_s": 27.831423559805266
+  },
+  "meta": {
+    "name": "baseline_example",
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+    "adapter": null,
+    "device": "Tesla T4",
+    "dtype": "float16",
+    "versions": {
+      "torch": "2.14.1+cu130",
+      "transformers": "5.24.0",
+      "cadquery": "2.8.0",
+      "peft": "0.22.0",
+      "trimesh": "5.2.2"
+    },
+    "generation": {
+      "do_sample": false,
+      "max_new_tokens": 512,
+      "repetition_penalty": 1.0
+    },
+    "prompt_variant": "with_example",
+    "prompt_fingerprint": "e52603e9d5ca",
+    "benchmark_sha256": "71da091e1853fb63c988521595021279aa9ebb187284680ee922500e391aa6a0",
+    "git_commit": "5ff02df",
+    "outputs_hash": "d0d793007a6baf64",
+    "peak_gpu_mem_gb": 3.128336384
+  }
+}
