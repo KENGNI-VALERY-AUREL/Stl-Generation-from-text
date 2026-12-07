@@ -4,18 +4,19 @@ import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
 
-def load_model(name: str, device: str = "cuda", adapter_path: str = None):
-    """Load Qwen (and optionally a LoRA adapter) in half precision on GPU."""
+def load_model(name: str, device: str = "cuda", adapter_path: str = None, merge: bool = False):
+    """Load Qwen (and optionally a LoRA adapter, merged into the weights if merge=True)."""
     tokenizer = AutoTokenizer.from_pretrained(name)
     dtype = torch.float16 if device == "cuda" else torch.float32
     model = AutoModelForCausalLM.from_pretrained(name, dtype=dtype)
     if adapter_path:
         from peft import PeftModel
         model = PeftModel.from_pretrained(model, adapter_path)
+        if merge:
+            model = model.merge_and_unload()     # no adapter overhead at generation time
     model.to(device)
     model.eval()
     return model, tokenizer
-
 
 def generate_one(model, tokenizer, messages: list, gen_cfg: dict, device: str) -> dict:
     """Generate one answer (batch size 1, so the time is the time of one prompt)."""

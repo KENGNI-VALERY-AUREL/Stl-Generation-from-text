@@ -36,6 +36,8 @@ from src.utils import get_device, load_config, set_seed
 parser = argparse.ArgumentParser()
 parser.add_argument("--name", default="baseline_original", help="run name (output files)")
 parser.add_argument("--adapter", default=None, help="path of a LoRA adapter (default: none)")
+parser.add_argument("--merge", action="store_true",
+                    help="merge the adapter into the model before generating (faster; outputs may differ slightly)")
 parser.add_argument("--benchmark", default="benchmark/plates_50.json",
                     help="benchmark file (its .sha256 hash file must sit next to it); "
                          "benchmark/dev_200.json is the development set")
@@ -85,7 +87,7 @@ if args.limit:
 
 prefix = cfg["prompt"]["prefix"]
 build = build_messages_with_example if args.example else build_messages
-model, tokenizer = load_model(cfg["model"]["name"], device, args.adapter)
+model, tokenizer = load_model(cfg["model"]["name"], device, args.adapter, merge=args.merge)
 
 # Warm-up on a prompt that is not in the benchmark, so GPU initialization is not timed
 warm = build_messages("Make a 20 x 20 x 2 mm rectangular plate without holes.", prefix)
@@ -139,6 +141,7 @@ summary["meta"] = {
     "name": args.name,
     "model": cfg["model"]["name"],
     "adapter": args.adapter,
+    "adapter_merged": bool(args.adapter and args.merge),
     "device": torch.cuda.get_device_name(0) if device == "cuda" else "cpu",
     "dtype": "float16" if device == "cuda" else "float32",
     "versions": library_versions(),
