@@ -50,11 +50,21 @@ pipeline and final results.
 
 ### Benchmark results
 
-| Model | Exact specifications | Mean generation time | Peak GPU memory |
-|---|---:|---:|---:|
-| Base Qwen, FP16 | 43/50 (86%) | 2.15 s | 2.938 GB |
-| LoRA, FP16 | 50/50 (100%) | 2.51 s | 2.942 GB |
-| LoRA, 4-bit NF4 | 50/50 (100%) | 3.90 s | 1.148 GB |
+| Variante | Spécifications exactes | Temps moyen | Médiane | Mémoire maximale |
+|---|---:|---:|---:|---:|
+| Qwen base, FP16 | 43/50 (86%) | 2,15 s | 2,20 s | 2,938 GB |
+| Qwen base, 4-bit | 41/50 (82%) | 6,52 s | 6,79 s | 1,144 GB |
+| LoRA, FP16 | 50/50 (100%) | 2,51 s | 2,58 s | 2,942 GB |
+| LoRA, 4-bit | 50/50 (100%) | 3,90 s | 4,00 s | 1,148 GB |
+
+On this 50-prompt benchmark, LoRA increased exact-specification accuracy from
+86% to 100%. Four-bit quantization reduced peak GPU memory by about 61% for
+both the base and LoRA models, while increasing generation latency. The
+fine-tuned 4-bit model retained 100% exact accuracy in this benchmark.
+
+The complexity plot groups results by the number of through-holes. The valid
+STL rate was identical to the exact-specification rate in every group. Results
+are specific to this plate benchmark and the NVIDIA RTX 5050 Laptop GPU.
 
 LoRA improved exact-specification accuracy by 14 percentage points on this benchmark.
 Compared with FP16 LoRA, 4-bit NF4 preserved the 50/50 score and reduced peak GPU
