@@ -1,0 +1,49 @@
+{
+  "programs": 158457,
+  "usable_after_basic_filters": 154613,
+  "mode": "plates",
+  "args": {
+    "mode": "plates",
+    "path": "data/train_clean.jsonl",
+    "out": "data/train_subset.jsonl",
+    "total": 10000,
+    "n_nohole": 1500,
+    "max_candidates": 12000,
+    "max_minutes": 60.0,
+    "workers": 2,
+    "timeout": 20,
+    "any_axis": false,
+    "no_verify_filler": false,
+    "calibrate": false,
+    "show_missed": 0
+  },
+  "hole_candidates": 12143,
+  "plain_candidates": 50633,
+  "executed": {
+    "hole_candidates": 12000,
+    "plain_candidates": 4500
+  },
+  "hole_candidates_outcome": {
+    "invalid_solid": 1414,
+    "block": 636,
+    "other_prismatic": 6943,
+    "plate": 2692,
+    "round_part": 196,
+    "curved": 82,
+    "error": 30,
+    "invalid": 7
+  },
+  "filler_outcome": {
+    "success": 7027,
+    "invalid_solid": 1720,
+    "error": 53
+  },
+  "selected": {
+    "plates_with_holes": 1890,
+    "plain_plates": 1084,
+    "filler": 7026
+  },
+  "selected_total": 10000,
+  "unverified_filler": 0,
+  "elapsed_min": 24.3
+}
