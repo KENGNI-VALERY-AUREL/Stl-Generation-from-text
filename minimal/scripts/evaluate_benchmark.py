@@ -9,12 +9,12 @@ from pathlib import Path
 
 
 MINIMAL_DIR = Path(__file__).resolve().parents[1]
-INPUT_PATH = MINIMAL_DIR / "results" / "baseline_base_1p5b_memory.jsonl"
+INPUT_PATH = MINIMAL_DIR / "results" / "finetuned_lora_1p5b_4bit.jsonl"
 PROMPTS_PATH = MINIMAL_DIR.parent / "benchmark" / "plates_50.json"
 TOLERANCE_MM = 0.1
 RESULTS_DIR = MINIMAL_DIR / "results"
-STL_DIR = RESULTS_DIR / "benchmark_base_1p5b_memory_cad"
-OUTPUT_PATH = RESULTS_DIR / "baseline_base_1p5b_memory_eval.jsonl"
+STL_DIR = MINIMAL_DIR / "results" / "finetuned_lora_1p5b_4bit_stl"
+OUTPUT_PATH = MINIMAL_DIR / "results" / "finetuned_lora_1p5b_4bit_eval.jsonl"
 WORKER_TIMEOUT_SECONDS = 30
 
 ALLOWED_NODES = (

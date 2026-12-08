@@ -1,7 +1,7 @@
 import json
 import time
 from pathlib import Path
-
+from peft import PeftModel
 import torch
 import yaml
 from transformers import AutoModelForCausalLM, AutoTokenizer
@@ -28,9 +28,11 @@ model = AutoModelForCausalLM.from_pretrained(
     dtype=dtype,
 )
 model.to(device)
+adapter_path = MINIMAL_DIR / "adapters" / "qwen_plate_lora"
+model = PeftModel.from_pretrained(model, str(adapter_path))
 model.eval()
 
-output_path = MINIMAL_DIR / "results" / "baseline_base_1p5b_memory.jsonl"
+output_path = MINIMAL_DIR / "results" / "finetuned_lora_1p5b.jsonl"
 output_path.parent.mkdir(parents=True, exist_ok=True)
 
 with open(output_path, "w", encoding="utf-8") as output_file:

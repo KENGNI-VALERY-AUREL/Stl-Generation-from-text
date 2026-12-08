@@ -39,3 +39,26 @@ Use the same prompts and generation settings for comparable runs.
 We will share one codebase and review each other's work.
 Each member may lead an experiment, but everyone should understand the
 pipeline and final results.
+## Results
+
+### Setup
+- Base model: Qwen/Qwen2.5-Coder-1.5B-Instruct
+- Fine-tuning: LoRA, rank 8, 3 epochs, learning rate 1e-4
+- Fine-tuning data: 500 synthetic plate examples; 100 validation examples
+- Evaluation: frozen, held-out benchmark of 50 plate prompts
+- Generation: greedy decoding, maximum 512 new tokens
+
+### Benchmark results
+
+| Model | Exact specifications | Mean generation time | Peak GPU memory |
+|---|---:|---:|---:|
+| Base Qwen, FP16 | 43/50 (86%) | 2.15 s | 2.938 GB |
+| LoRA, FP16 | 50/50 (100%) | 2.51 s | 2.942 GB |
+| LoRA, 4-bit NF4 | 50/50 (100%) | 3.90 s | 1.148 GB |
+
+LoRA improved exact-specification accuracy by 14 percentage points on this benchmark.
+Compared with FP16 LoRA, 4-bit NF4 preserved the 50/50 score and reduced peak GPU
+memory by about 61%, while increasing mean generation time by about 55%.
+
+These results apply to the held-out plate benchmark used in this project; they do
+not establish performance on other CAD tasks.
