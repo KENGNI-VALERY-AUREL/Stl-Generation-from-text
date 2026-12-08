@@ -13,6 +13,7 @@ runtime (no GPU needed).
 
 Usage (from the repository root):
     python scripts/select_plates.py --calibrate              # fast: how good are the text rules?
+    python scripts/select_plates.py --calibrate --show-missed 2   # also print plates the rule misses
     python scripts/select_plates.py --mode plates --total 10000 --max-minutes 60
     python scripts/select_plates.py --mode random --total 10000
 """
@@ -28,7 +29,8 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from src.batch_executor import BatchExecutor
 from src.metrics import wilson
-from src.selection import basic_ok, is_hole_candidate, is_nohole_candidate
+from src.selection import (DEFAULT_RULE, HOLE_RULES, basic_ok, is_hole_candidate,
+                           is_nohole_candidate)
 from src.utils import load_config
 
 
@@ -38,20 +40,21 @@ def read_codes(path: str) -> list:
         return [json.loads(line)["messages"][1]["content"] for line in f]
 
 
-def calibrate(codes: list, survey_path: str) -> None:
+def calibrate(codes: list, survey_path: str, show_missed: int = 0) -> None:
     """Compare the text rules with the plates found by the earlier 600-program survey."""
     ok = [i for i, c in enumerate(codes) if basic_ok(c)]
-    n_hole = sum(is_hole_candidate(codes[i]) for i in ok)
     n_plain = sum(is_nohole_candidate(codes[i]) for i in ok)
     print(f"{len(codes)} programs | usable after basic filters: {len(ok)}")
-    print(f"Candidates by the text rules: with holes {n_hole} | plain plates {n_plain}")
+    print("Candidates in the whole file by rule (plates with holes):")
+    for name in HOLE_RULES:
+        print(f"  {name:28s} {sum(is_hole_candidate(codes[i], name) for i in ok):7d}")
+    print(f"Candidates (plain plates): {n_plain}")
     if not os.path.exists(survey_path):
         return
     with open(survey_path) as f:
         rows = json.load(f)["rows"]
-    for label, rule, wanted in (
-            ("plates with holes", is_hole_candidate, lambda r: r["category"] == "plate" and (r["n_holes"] or 0) >= 1),
-            ("plain plates", is_nohole_candidate, lambda r: r["category"] == "plate" and r["n_holes"] == 0)):
+
+    def report(label, rule, wanted):
         positives = {r["index"] for r in rows if wanted(r)}
         picked = {r["index"] for r in rows if basic_ok(codes[r["index"]]) and rule(codes[r["index"]])}
         hit = len(positives & picked)
@@ -59,6 +62,20 @@ def calibrate(codes: list, survey_path: str) -> None:
         print(f"{label}: {len(positives)} in the survey | rule keeps {hit} "
               f"(recall {hit / max(len(positives), 1):.0%}, 95% CI {lo:.0%}-{hi:.0%}) | "
               f"precision {hit / max(len(picked), 1):.0%} ({len(picked)} candidates in the survey)")
+        return positives - picked
+
+    is_hole_plate = lambda r: r["category"] == "plate" and (r["n_holes"] or 0) >= 1
+    print("\nPlates with holes, by rule:")
+    missed = None
+    for name in HOLE_RULES:
+        left = report(f"  {name}", lambda c, n=name: is_hole_candidate(c, n), is_hole_plate)
+        if name == DEFAULT_RULE:
+            missed = left
+    print("\nPlain plates:")
+    report("  plain rule", is_nohole_candidate, lambda r: r["category"] == "plate" and r["n_holes"] == 0)
+    for i in sorted(missed or [])[:show_missed]:
+        print(f"\n--- plate with holes missed by the default rule (program {i}) ---")
+        print("\n".join(codes[i].splitlines()[:40]))
 
 
 def run_chunked(pool, codes, indices, deadline, label, stop_when=None, chunk=200):
@@ -91,7 +108,9 @@ def main():
     parser.add_argument("--timeout", type=float, default=20, help="seconds per program")
     parser.add_argument("--any-axis", action="store_true", help="keep plates whose thickness is not along Z")
     parser.add_argument("--no-verify-filler", action="store_true", help="do not execute the filler programs")
-    parser.add_argument("--calibrate", action="store_true")
+    parser.add_argument("--calibrate", action="store_true", help="compare the text rules with the survey, then stop")
+    parser.add_argument("--show-missed", type=int, default=0,
+                        help="with --calibrate: print N plates with holes that the default rule misses")
     parser.add_argument("--task", default="src.select_task:run_program", help=argparse.SUPPRESS)  # for tests
     args = parser.parse_args()
 
@@ -99,7 +118,7 @@ def main():
     rng = random.Random(cfg["seed"])
     codes = read_codes(args.path)
     if args.calibrate:
-        return calibrate(codes, os.path.join(cfg["results_dir"], "cadcoder_shapes.json"))
+        return calibrate(codes, os.path.join(cfg["results_dir"], "cadcoder_shapes.json"), args.show_missed)
 
     t0 = time.time()
     deadline = t0 + 60 * args.max_minutes
