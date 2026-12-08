@@ -61,8 +61,8 @@
     "rows_final": 158457
   },
   "leakage_vs_benchmark": {
-    "benchmark_prompts": 50,
-    "numeric_5grams_checked": 999,
+    "benchmark_prompts": 250,
+    "numeric_5grams_checked": 3459,
     "training_rows_flagged_and_removed": 0
   }
 }
