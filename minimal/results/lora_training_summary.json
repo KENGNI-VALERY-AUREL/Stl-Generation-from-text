@@ -1,0 +1,12 @@
+{
+  "base_model": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+  "train_examples": 500,
+  "validation_examples": 100,
+  "epochs": 3,
+  "lora_rank": 8,
+  "learning_rate": 0.0001,
+  "train_runtime_seconds": 1632.39,
+  "validation_loss": 0.00013416132424026728,
+  "peak_gpu_memory_gb": 3.907,
+  "adapter_path": "C:\\Users\\farah\\Stl-Generation-from-text\\minimal\\adapters\\qwen_plate_lora"
+}
