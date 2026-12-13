@@ -149,7 +149,7 @@ for ax, model_name in zip(axes, RUNS):
         xs,
         ys,
         yerr=[lower_errors, upper_errors],
-        fmt="o-",
+        fmt="o",
         capsize=4,
         linewidth=2,
         markersize=6,
@@ -162,7 +162,7 @@ for ax, model_name in zip(axes, RUNS):
     ax.set_ylabel("Exact-specification accuracy")
     ax.grid(True, alpha=0.3)
 
-fig.suptitle("Exact accuracy by plate complexity (95% Wilson intervals)")
+fig.suptitle("Exact specification accuracy by number of through-holes")
 fig.tight_layout()
 fig.savefig(PLOT_PATH, dpi=200, bbox_inches="tight")
 
